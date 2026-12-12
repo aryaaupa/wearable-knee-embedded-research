@@ -1,0 +1,18 @@
+{
+  "evidence_class": "native_host_correctness",
+  "seed": 20261212,
+  "sequences": 1400,
+  "quantities": "already estimated unwrapped tilt; millidegrees",
+  "max_mean_truncation_mdeg": 0.9899999999997817,
+  "max_conservative_halfwidth_excess_mdeg": 4.774594234426331,
+  "compiler": "cc (Debian 14.2.0-19) 14.2.0",
+  "python": "3.12.14",
+  "unit_tests": 8,
+  "status": "passed",
+  "limitations": [
+    "No raw-IMU fusion or dataset validation",
+    "No target execution, hardware timing or energy measurement",
+    "Conditional Gaussian uncertainty with externally specified variances",
+    "No originality or clinical-validity inference"
+  ]
+}

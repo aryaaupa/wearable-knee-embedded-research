@@ -1,0 +1,398 @@
+{
+  "host": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "targets": [
+    {
+      "cpu": "cortex-m0plus",
+      "mode": "mean_only",
+      "compiler": "arm-none-eabi-gcc (xPack GNU Arm Embedded GCC x86_64) 14.2.1 20241119",
+      "evidence_class": "compiler_derived_only",
+      "text_bytes": 1088,
+      "data_bytes": 0,
+      "bss_bytes": 40,
+      "flash_section_bytes": 1088,
+      "static_ram_section_bytes": 40,
+      "application_stack_frames": {
+        "wear_reset": {
+          "bytes": 0,
+          "kind": "static"
+        },
+        "wear_push": {
+          "bytes": 16,
+          "kind": "static"
+        },
+        "wear_mean": {
+          "bytes": 16,
+          "kind": "static"
+        },
+        "wear_query": {
+          "bytes": 72,
+          "kind": "static"
+        },
+        "_start": {
+          "bytes": 24,
+          "kind": "static"
+        }
+      },
+      "linked_runtime_helpers_have_no_stack_certificate": true,
+      "unresolved_symbols": false,
+      "elf_sha256": "f7ceedcc42262f398b6213d7a2010c037e203f313be72c9a6139fff7bd5ea6ec",
+      "commands": [
+        [
+          "/workspace/research_project/.toolchains/xpack-arm-none-eabi-gcc-14.2.1-1.1/bin/arm-none-eabi-gcc",
+          "-std=c11",
+          "-Os",
+          "-g0",
+          "-mthumb",
+          "-mcpu=cortex-m0plus",
+          "-mfloat-abi=soft",
+          "-ffreestanding",
+          "-fno-builtin",
+          "-ffunction-sections",
+          "-fdata-sections",
+          "-fstack-usage",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-Ifirmware/include",
+          "-DMEAN_ONLY",
+          "-c",
+          "firmware/src/wearable.c",
+          "-o",
+          "/workspace/research_project/build/cortex-m0plus/mean_only/wearable.o"
+        ],
+        [
+          "/workspace/research_project/.toolchains/xpack-arm-none-eabi-gcc-14.2.1-1.1/bin/arm-none-eabi-gcc",
+          "-std=c11",
+          "-Os",
+          "-g0",
+          "-mthumb",
+          "-mcpu=cortex-m0plus",
+          "-mfloat-abi=soft",
+          "-ffreestanding",
+          "-fno-builtin",
+          "-ffunction-sections",
+          "-fdata-sections",
+          "-fstack-usage",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-Ifirmware/include",
+          "-DMEAN_ONLY",
+          "-c",
+          "firmware/src/harness.c",
+          "-o",
+          "/workspace/research_project/build/cortex-m0plus/mean_only/harness.o"
+        ],
+        [
+          "/workspace/research_project/.toolchains/xpack-arm-none-eabi-gcc-14.2.1-1.1/bin/arm-none-eabi-gcc",
+          "-mthumb",
+          "-mcpu=cortex-m0plus",
+          "-mfloat-abi=soft",
+          "-nostdlib",
+          "-Wl,--gc-sections",
+          "-Wl,-Map=/workspace/research_project/build/cortex-m0plus/mean_only/harness.map",
+          "-Tfirmware/linker.ld",
+          "/workspace/research_project/build/cortex-m0plus/mean_only/wearable.o",
+          "/workspace/research_project/build/cortex-m0plus/mean_only/harness.o",
+          "-lgcc",
+          "-o",
+          "/workspace/research_project/build/cortex-m0plus/mean_only/harness.elf"
+        ]
+      ]
+    },
+    {
+      "cpu": "cortex-m0plus",
+      "mode": "conditional_interval",
+      "compiler": "arm-none-eabi-gcc (xPack GNU Arm Embedded GCC x86_64) 14.2.1 20241119",
+      "evidence_class": "compiler_derived_only",
+      "text_bytes": 1908,
+      "data_bytes": 0,
+      "bss_bytes": 40,
+      "flash_section_bytes": 1908,
+      "static_ram_section_bytes": 40,
+      "application_stack_frames": {
+        "wear_reset": {
+          "bytes": 0,
+          "kind": "static"
+        },
+        "wear_push": {
+          "bytes": 16,
+          "kind": "static"
+        },
+        "wear_mean": {
+          "bytes": 16,
+          "kind": "static"
+        },
+        "wear_query": {
+          "bytes": 72,
+          "kind": "static"
+        },
+        "_start": {
+          "bytes": 40,
+          "kind": "static"
+        }
+      },
+      "linked_runtime_helpers_have_no_stack_certificate": true,
+      "unresolved_symbols": false,
+      "elf_sha256": "28ba6f936aeb491de36afd14e5a572baaaaa17bb94fab078d636f02cec782f2a",
+      "commands": [
+        [
+          "/workspace/research_project/.toolchains/xpack-arm-none-eabi-gcc-14.2.1-1.1/bin/arm-none-eabi-gcc",
+          "-std=c11",
+          "-Os",
+          "-g0",
+          "-mthumb",
+          "-mcpu=cortex-m0plus",
+          "-mfloat-abi=soft",
+          "-ffreestanding",
+          "-fno-builtin",
+          "-ffunction-sections",
+          "-fdata-sections",
+          "-fstack-usage",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-Ifirmware/include",
+          "-c",
+          "firmware/src/wearable.c",
+          "-o",
+          "/workspace/research_project/build/cortex-m0plus/conditional_interval/wearable.o"
+        ],
+        [
+          "/workspace/research_project/.toolchains/xpack-arm-none-eabi-gcc-14.2.1-1.1/bin/arm-none-eabi-gcc",
+          "-std=c11",
+          "-Os",
+          "-g0",
+          "-mthumb",
+          "-mcpu=cortex-m0plus",
+          "-mfloat-abi=soft",
+          "-ffreestanding",
+          "-fno-builtin",
+          "-ffunction-sections",
+          "-fdata-sections",
+          "-fstack-usage",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-Ifirmware/include",
+          "-c",
+          "firmware/src/harness.c",
+          "-o",
+          "/workspace/research_project/build/cortex-m0plus/conditional_interval/harness.o"
+        ],
+        [
+          "/workspace/research_project/.toolchains/xpack-arm-none-eabi-gcc-14.2.1-1.1/bin/arm-none-eabi-gcc",
+          "-mthumb",
+          "-mcpu=cortex-m0plus",
+          "-mfloat-abi=soft",
+          "-nostdlib",
+          "-Wl,--gc-sections",
+          "-Wl,-Map=/workspace/research_project/build/cortex-m0plus/conditional_interval/harness.map",
+          "-Tfirmware/linker.ld",
+          "/workspace/research_project/build/cortex-m0plus/conditional_interval/wearable.o",
+          "/workspace/research_project/build/cortex-m0plus/conditional_interval/harness.o",
+          "-lgcc",
+          "-o",
+          "/workspace/research_project/build/cortex-m0plus/conditional_interval/harness.elf"
+        ]
+      ]
+    },
+    {
+      "cpu": "cortex-m4",
+      "mode": "mean_only",
+      "compiler": "arm-none-eabi-gcc (xPack GNU Arm Embedded GCC x86_64) 14.2.1 20241119",
+      "evidence_class": "compiler_derived_only",
+      "text_bytes": 1188,
+      "data_bytes": 0,
+      "bss_bytes": 40,
+      "flash_section_bytes": 1188,
+      "static_ram_section_bytes": 40,
+      "application_stack_frames": {
+        "wear_reset": {
+          "bytes": 0,
+          "kind": "static"
+        },
+        "wear_push": {
+          "bytes": 12,
+          "kind": "static"
+        },
+        "wear_mean": {
+          "bytes": 16,
+          "kind": "static"
+        },
+        "wear_query": {
+          "bytes": 56,
+          "kind": "static"
+        },
+        "_start": {
+          "bytes": 16,
+          "kind": "static"
+        }
+      },
+      "linked_runtime_helpers_have_no_stack_certificate": true,
+      "unresolved_symbols": false,
+      "elf_sha256": "0f1824c282fda8a08b9ccfecf73aa405180c15a0ccf09b33862a60c48ecb48c1",
+      "commands": [
+        [
+          "/workspace/research_project/.toolchains/xpack-arm-none-eabi-gcc-14.2.1-1.1/bin/arm-none-eabi-gcc",
+          "-std=c11",
+          "-Os",
+          "-g0",
+          "-mthumb",
+          "-mcpu=cortex-m4",
+          "-mfloat-abi=soft",
+          "-ffreestanding",
+          "-fno-builtin",
+          "-ffunction-sections",
+          "-fdata-sections",
+          "-fstack-usage",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-Ifirmware/include",
+          "-DMEAN_ONLY",
+          "-c",
+          "firmware/src/wearable.c",
+          "-o",
+          "/workspace/research_project/build/cortex-m4/mean_only/wearable.o"
+        ],
+        [
+          "/workspace/research_project/.toolchains/xpack-arm-none-eabi-gcc-14.2.1-1.1/bin/arm-none-eabi-gcc",
+          "-std=c11",
+          "-Os",
+          "-g0",
+          "-mthumb",
+          "-mcpu=cortex-m4",
+          "-mfloat-abi=soft",
+          "-ffreestanding",
+          "-fno-builtin",
+          "-ffunction-sections",
+          "-fdata-sections",
+          "-fstack-usage",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-Ifirmware/include",
+          "-DMEAN_ONLY",
+          "-c",
+          "firmware/src/harness.c",
+          "-o",
+          "/workspace/research_project/build/cortex-m4/mean_only/harness.o"
+        ],
+        [
+          "/workspace/research_project/.toolchains/xpack-arm-none-eabi-gcc-14.2.1-1.1/bin/arm-none-eabi-gcc",
+          "-mthumb",
+          "-mcpu=cortex-m4",
+          "-mfloat-abi=soft",
+          "-nostdlib",
+          "-Wl,--gc-sections",
+          "-Wl,-Map=/workspace/research_project/build/cortex-m4/mean_only/harness.map",
+          "-Tfirmware/linker.ld",
+          "/workspace/research_project/build/cortex-m4/mean_only/wearable.o",
+          "/workspace/research_project/build/cortex-m4/mean_only/harness.o",
+          "-lgcc",
+          "-o",
+          "/workspace/research_project/build/cortex-m4/mean_only/harness.elf"
+        ]
+      ]
+    },
+    {
+      "cpu": "cortex-m4",
+      "mode": "conditional_interval",
+      "compiler": "arm-none-eabi-gcc (xPack GNU Arm Embedded GCC x86_64) 14.2.1 20241119",
+      "evidence_class": "compiler_derived_only",
+      "text_bytes": 1504,
+      "data_bytes": 0,
+      "bss_bytes": 40,
+      "flash_section_bytes": 1504,
+      "static_ram_section_bytes": 40,
+      "application_stack_frames": {
+        "wear_reset": {
+          "bytes": 0,
+          "kind": "static"
+        },
+        "wear_push": {
+          "bytes": 12,
+          "kind": "static"
+        },
+        "wear_mean": {
+          "bytes": 16,
+          "kind": "static"
+        },
+        "wear_query": {
+          "bytes": 56,
+          "kind": "static"
+        },
+        "_start": {
+          "bytes": 24,
+          "kind": "static"
+        }
+      },
+      "linked_runtime_helpers_have_no_stack_certificate": true,
+      "unresolved_symbols": false,
+      "elf_sha256": "36f07e8ab10d311aaee46453a99bb47a85de39c54d47fb010c98a4a8d845f757",
+      "commands": [
+        [
+          "/workspace/research_project/.toolchains/xpack-arm-none-eabi-gcc-14.2.1-1.1/bin/arm-none-eabi-gcc",
+          "-std=c11",
+          "-Os",
+          "-g0",
+          "-mthumb",
+          "-mcpu=cortex-m4",
+          "-mfloat-abi=soft",
+          "-ffreestanding",
+          "-fno-builtin",
+          "-ffunction-sections",
+          "-fdata-sections",
+          "-fstack-usage",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-Ifirmware/include",
+          "-c",
+          "firmware/src/wearable.c",
+          "-o",
+          "/workspace/research_project/build/cortex-m4/conditional_interval/wearable.o"
+        ],
+        [
+          "/workspace/research_project/.toolchains/xpack-arm-none-eabi-gcc-14.2.1-1.1/bin/arm-none-eabi-gcc",
+          "-std=c11",
+          "-Os",
+          "-g0",
+          "-mthumb",
+          "-mcpu=cortex-m4",
+          "-mfloat-abi=soft",
+          "-ffreestanding",
+          "-fno-builtin",
+          "-ffunction-sections",
+          "-fdata-sections",
+          "-fstack-usage",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-Ifirmware/include",
+          "-c",
+          "firmware/src/harness.c",
+          "-o",
+          "/workspace/research_project/build/cortex-m4/conditional_interval/harness.o"
+        ],
+        [
+          "/workspace/research_project/.toolchains/xpack-arm-none-eabi-gcc-14.2.1-1.1/bin/arm-none-eabi-gcc",
+          "-mthumb",
+          "-mcpu=cortex-m4",
+          "-mfloat-abi=soft",
+          "-nostdlib",
+          "-Wl,--gc-sections",
+          "-Wl,-Map=/workspace/research_project/build/cortex-m4/conditional_interval/harness.map",
+          "-Tfirmware/linker.ld",
+          "/workspace/research_project/build/cortex-m4/conditional_interval/wearable.o",
+          "/workspace/research_project/build/cortex-m4/conditional_interval/harness.o",
+          "-lgcc",
+          "-o",
+          "/workspace/research_project/build/cortex-m4/conditional_interval/harness.elf"
+        ]
+      ]
+    }
+  ],
+  "interpretation": "Common 128 KiB flash / 32 KiB SRAM compiler envelope; neither target is board-ready acquisition firmware. Stack frames are per application function, not whole-program peak RAM. No measured/emulated cycles, latency, energy or MCU execution."
+}

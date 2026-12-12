@@ -1,0 +1,11 @@
+# Firmware arithmetic and uncertainty assumptions
+
+Inputs are round-to-nearest millidegree representations of pre-estimated, unwrapped planar tilts. Each is restricted to [-180000,180000]. Their difference need not lie in a clinical knee-angle range. No raw IMU fusion, anatomical sign convention, bias calibration or soft tissue model is implemented.
+
+The sample-mean estimate subtracts an externally supplied mounting-difference correction. Residual calibration error is represented by a separately supplied difference variance. Difference-noise variance includes both sensors and is assumed independent across samples; calibration variance is fixed within a session. Variances are expressed in squared millidegrees. These are external model assumptions, not quantities identified by this code.
+
+The interval width uses a conservative integer evaluation of 1.96 * sqrt(v_noise/N + v_cal). Ceiling steps avoid understating the supplied variance and square root. Two additional millidegrees cover less than one millidegree mean truncation plus at most one millidegree differential input quantization, provided both input angles were rounded to nearest. This does not account for unmodelled bias, anatomical calibration errors outside the supplied distribution, unknown covariance, wrapping or dynamic acceleration errors. A nominal 95% interpretation requires the underlying Gaussian/noise assumptions. Wider arithmetic rounding does not make those assumptions true.
+
+The accept flag compares this conditional width to a supplied budget. It is a policy signal, not a clinical classification or a detector of a wrong variance model. The flag's utility must be compared with the same simple analytic threshold/lookup baseline before any algorithmic advantage is claimed. The caller must handle rejected estimates and missing frames explicitly; the code has no acquisition timestamp model.
+
+Sum bounds are 360000 * (2^32−1) < 2^51. Input range/count guards prevent overflow when state is manipulated only through the API. Mean quotient fits int32 under that invariant. The two supplied uint32 variances sum safely in uint64. No floating point or heap is used by the core. Public state objects must not be externally corrupted; the library is not a memory-safety or fault-tolerant containment mechanism.

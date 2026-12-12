@@ -1,0 +1,45 @@
+name: Verify embedded core
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  host:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: make test
+      - uses: actions/upload-artifact@v4
+        with:
+          name: native-host-verification
+          path: results/host_validation.json
+  arm-compilation:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Download pinned toolchain and verify checksum
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p .toolchains/downloads
+          gh release download v14.2.1-1.1 --repo xpack-dev-tools/arm-none-eabi-gcc-xpack --pattern 'xpack-arm-none-eabi-gcc-14.2.1-1.1-linux-x64.tar.gz*' --dir .toolchains/downloads
+          cd .toolchains/downloads
+          sha256sum --check xpack-arm-none-eabi-gcc-14.2.1-1.1-linux-x64.tar.gz.sha
+          cd ..
+          tar -xzf downloads/xpack-arm-none-eabi-gcc-14.2.1-1.1-linux-x64.tar.gz
+      - run: python experiments/compile_targets.py --toolchain .toolchains/xpack-arm-none-eabi-gcc-14.2.1-1.1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: compiler-only-arm-evidence
+          path: |
+            results/target_compilation.json
+            reports/TARGET_COMPILATION.md
+            build/cortex-m0plus/
+            build/cortex-m4/

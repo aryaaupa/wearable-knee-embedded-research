@@ -1,0 +1,4 @@
+cortex-m0plus mean_only text 1088 BSS 40
+cortex-m0plus conditional_interval text 1908 BSS 40
+cortex-m4 mean_only text 1188 BSS 40
+cortex-m4 conditional_interval text 1504 BSS 40
