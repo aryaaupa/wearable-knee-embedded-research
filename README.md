@@ -1,8 +1,12 @@
 # Calibration-aware wearable inference on constrained microcontrollers
 
+[![Verify embedded core](https://github.com/aryaaupa/wearable-knee-embedded-research/actions/workflows/verify.yml/badge.svg)](https://github.com/aryaaupa/wearable-knee-embedded-research/actions/workflows/verify.yml)
+
 Research software for developing an embedded-systems paper on sparse wearable knee assessment. Intended targets are the MSPM0G3507 (Cortex-M0+) and an explicitly identified Cortex-M4 device. **This is work in progress, not a validated ACL-monitoring system or a submission-ready paper.**
 
 ## Current status
+
+The available embedded extension is uploaded to this public repository with the user's explicit approval. GitHub-hosted CI verifies the host tests and Cortex-M0+/M4 cross-compilation; this badge indicates software checks, not scientific or clinical validation.
 
 The previous feasibility archive is absent from this new cloud workspace. See [ARCHIVE_RECOVERY.md](ARCHIVE_RECOVERY.md). Its PDFs, bibliography and prior results are **not yet restored or uploaded**. The importer will preserve them under `research_checkpoint/` once the exact ZIP is available.
 

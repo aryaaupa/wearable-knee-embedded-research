@@ -6,7 +6,7 @@
   "target_builds": 4,
   "board_execution": false,
   "hardware_energy_measured": false,
-  "github_upload_completed": false,
+  "github_upload_completed": true,
   "source_sha256": {
     "experiments/compile_targets.py": "6913648924e0d7c953b12b82ff58239267608f4a6a03905e0846cf776d73e5da",
     "experiments/host_validation.py": "897a751cd8dbeb0471ddfad14b113f9b34534a54cc885775c0445d40a556fe47",
@@ -21,5 +21,9 @@
   "repository_url": "https://github.com/aryaaupa/wearable-knee-embedded-research",
   "visibility": "public (explicitly approved by user on 2026-12-13)",
   "remote_write_access_verified": true,
-  "github_repository_created_by_agent": false
+  "github_repository_created_by_agent": false,
+  "verified_initial_remote_commit": "d97519692f8cec6f6cc171fc553778af6c487fe5",
+  "verified_branch": "main",
+  "initial_ci_run_url": "https://github.com/aryaaupa/wearable-knee-embedded-research/actions/runs/49175618727",
+  "initial_ci_conclusion": "success"
 }
