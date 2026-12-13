@@ -11,7 +11,7 @@ test_reset (test_firmware.FirmwareTests.test_reset) ... ok
 test_zero_samples_rejected (test_firmware.FirmwareTests.test_zero_samples_rejected) ... ok
 
 ----------------------------------------------------------------------
-Ran 8 tests in 0.033s
+Ran 8 tests in 0.034s
 
 OK
 python3 experiments/host_validation.py

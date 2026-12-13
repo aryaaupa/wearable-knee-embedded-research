@@ -8,12 +8,12 @@ import argparse,subprocess,json,re
 ROOT=Path(__file__).resolve().parents[1]
 def run(cmd):return subprocess.check_output(cmd,cwd=ROOT,text=True).strip()
 def main():
-    p=argparse.ArgumentParser();p.add_argument('repository',help='Explicit owner/name or https://github.com/owner/name URL');a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('repository',help='Explicit owner/name or https://github.com/owner/name URL');p.add_argument('--allow-public',action='store_true',help='Use only for a public repository explicitly supplied as the upload destination. Does not change visibility.');a=p.parse_args()
     name=a.repository.removeprefix('https://github.com/').removesuffix('.git').strip('/')
     if not re.fullmatch(r'[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+',name):raise SystemExit('Invalid GitHub repository URL/name.')
     meta=json.loads(run(['gh','api','repos/'+name]))
     if not meta.get('permissions',{}).get('push'):raise SystemExit('GitHub has not confirmed write permission; do not retry a denied push without checking access.')
-    if not meta.get('private'):raise SystemExit('Prepared for a private research repository. Public upload requires a separate explicit visibility decision.')
+    if not meta.get('private') and not a.allow_public:raise SystemExit('Public destination: pass --allow-public only after the user has supplied/authorized that upload destination. Visibility is not changed.')
     if run(['git','status','--porcelain']):raise SystemExit('Commit/preserve local changes before publishing.')
     url=meta['clone_url']
     if run(['git','ls-remote',url]):raise SystemExit('Repository is not empty. Preserve its history and integrate on a separate branch rather than overwriting.')

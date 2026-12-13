@@ -6,17 +6,20 @@
   "target_builds": 4,
   "board_execution": false,
   "hardware_energy_measured": false,
-  "github_repository_created": false,
   "github_upload_completed": false,
   "source_sha256": {
     "experiments/compile_targets.py": "6913648924e0d7c953b12b82ff58239267608f4a6a03905e0846cf776d73e5da",
     "experiments/host_validation.py": "897a751cd8dbeb0471ddfad14b113f9b34534a54cc885775c0445d40a556fe47",
     "experiments/import_checkpoint.py": "e6fa084753e34a6e6b2d73abdabd22de764d407fb40ce5ad083789c4a1b7349a",
-    "experiments/publish_existing_repo.py": "c7bf894c43286ff91fa501455d50299a38a6657153d275419774a9ba57c39eaa",
+    "experiments/publish_existing_repo.py": "cbfc3cd2d437a41d9b2e9cdd202f92a718caa6beff540f823c76a95d908c30cb",
     "firmware/include/wearable.h": "fd83ba4c33ac7320d6f0a6e912215e784b235b67ae16c2526be4ab12d640105d",
     "firmware/linker.ld": "f67aa44d6379e02e677a0efb3b10fe49f48cfb324ecfdf28ee3445283325ed4c",
     "firmware/src/harness.c": "8642092527cc754cb57d40dd91ef1308b006fe859d3a513b41574c2c8ee30cc3",
     "firmware/src/wearable.c": "9b910714377a81f5d12713e5e1d5f1dbd34e6ac4a5010e4b0d89fa031804f8db",
     "firmware/tests/test_firmware.py": "24a17ee3b6ee3b54ab621dde4bca8a7b89564906981137a698d4320654a2b59d"
-  }
+  },
+  "repository_url": "https://github.com/aryaaupa/wearable-knee-embedded-research",
+  "visibility": "public (explicitly approved by user on 2026-12-13)",
+  "remote_write_access_verified": true,
+  "github_repository_created_by_agent": false
 }
