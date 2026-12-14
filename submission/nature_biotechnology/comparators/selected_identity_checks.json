@@ -1,0 +1,46 @@
+[
+  {
+    "key": "kinematic_observability",
+    "doi": "10.1016/j.conengprac.2022.105206",
+    "error": "HTTP Error 429: Too Many Requests",
+    "verified": false
+  },
+  {
+    "key": "sparse_physics",
+    "doi": "10.1109/CVPR52688.2022.01282",
+    "title": "Physical Inertial Poser (PIP): Physics-aware Real-time Human Motion Tracking from Sparse Inertial Sensors",
+    "year": [
+      [
+        2022,
+        6
+      ]
+    ],
+    "verified": true
+  },
+  {
+    "key": "sparse_gait_kinetics",
+    "doi": "10.3389/fbioe.2025.1507162",
+    "title": "Comparing sparse inertial sensor setups for sagittal-plane walking and running reconstructions",
+    "year": [
+      [
+        2025,
+        2,
+        19
+      ]
+    ],
+    "verified": true
+  },
+  {
+    "key": "wearable_synthetic_biology",
+    "doi": "10.1038/s41587-021-00950-3",
+    "title": "Wearable materials with embedded synthetic biology sensors for biomolecule detection",
+    "year": [
+      [
+        2021,
+        6,
+        28
+      ]
+    ],
+    "verified": true
+  }
+]

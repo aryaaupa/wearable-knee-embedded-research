@@ -1,0 +1,23 @@
+[
+  {
+    "key": "initial_submission",
+    "requested_url": "https://www.nature.com/nbt/for-authors/initial-submission",
+    "retrieved_utc": "2026-12-14T00:23:02.639040+00:00",
+    "status": "failed",
+    "error": "HTTP Error 303: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nSee Other"
+  },
+  {
+    "key": "presubmission",
+    "requested_url": "https://www.nature.com/nbt/for-authors/presubmission-enquiries",
+    "retrieved_utc": "2026-12-14T00:23:02.885198+00:00",
+    "status": "failed",
+    "error": "HTTP Error 303: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nSee Other"
+  },
+  {
+    "key": "formatting",
+    "requested_url": "https://www.nature.com/nbt/for-authors/formatting-guide",
+    "retrieved_utc": "2026-12-14T00:23:03.097144+00:00",
+    "status": "failed",
+    "error": "HTTP Error 303: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nSee Other"
+  }
+]

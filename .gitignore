@@ -18,3 +18,7 @@ research_checkpoint/data/raw/
 research_checkpoint/results/.cache/
 research_checkpoint/results/.mplconfig/
 research_checkpoint/.venv/
+submission/nature_biotechnology/sources/
+submission/nature_biotechnology/comparators/*.json
+!submission/nature_biotechnology/comparators/selected_identity_checks.json
+!submission/nature_biotechnology/comparators/primary_repository_check.json

@@ -1,0 +1,26 @@
+{
+  "audit_utc": "2026-12-14T00:33:03.814759+00:00",
+  "assessment_kind": "artifact verification plus explicitly stated scientific assessment; not an editorial decision",
+  "target_journal": "Nature Biotechnology",
+  "ready_for_submission": false,
+  "blocking_reasons": [
+    "No completed manuscript/source and complete study evidence currently available",
+    "No demonstrated original biotechnology-relevant capability",
+    "No independent biomechanical reference validation",
+    "Novelty/strong baseline comparisons not established",
+    "Human scientific interpretation, authorship and declarations unresolved"
+  ],
+  "official_guidance_verified": true,
+  "current_recorded_sources_match": true,
+  "source_mismatches": [],
+  "actual_manuscript_artifacts": [],
+  "recorded_host_tests": 8,
+  "recorded_host_sequences": 1400,
+  "target_builds": 4,
+  "evidence_class": "host correctness and target compiler outputs only",
+  "clinical_validation": false,
+  "board_measurement": false,
+  "original_archive_restored": false,
+  "uploaded_text_classification": "project protocol, not manuscript",
+  "agent_side_submission_permitted": false
+}

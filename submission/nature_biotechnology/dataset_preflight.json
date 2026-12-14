@@ -1,0 +1,14 @@
+{
+  "record_url": "https://zenodo.org/records/11522050",
+  "doi": "10.5281/zenodo.11522050",
+  "title": "Lower-body Inertial Sensor and Optical Motion Capture Recordings of Walking and Running",
+  "license": {
+    "id": "cc-by-4.0"
+  },
+  "metadata_retrieved": true,
+  "readme_retrieved": true,
+  "readme_sha256": "fdb0015a84bde3d322a4e77172ab8f2fbc513da1bf84d61e67cf9c4d95784901",
+  "numerical_files_downloaded": false,
+  "validation_executed": false,
+  "audited_modality_note": "README describes ten participants, seven IMUs, optical capture and one right-foot force plate during walking/running. Calibrated/aligned signals, trigger offset and missing-marker/omitted-trial issues require a protocol; no ACL force/strain reference is established."
+}

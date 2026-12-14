@@ -1,0 +1,15 @@
+id,claim,status,evidence,limitation
+C01,Integer mean and interval arithmetic match the specified reference,supported as software correctness only,results/host_validation.json,8 unit tests; 1400 randomized host sequences; inputs already estimated tilt
+C02,Known supplied Gaussian uncertainty arithmetic is conservative,conditional mathematical implementation,firmware/src/wearable.c; docs/NUMERICAL_ASSUMPTIONS.md,Does not validate external noise/calibration assumptions or distribution-shift coverage
+C03,M0+ and M4 firmware-core section sizes are available,supported as compiler-derived only,results/target_compilation.json,Four freestanding synthetic harness builds; no board execution
+C04,40 bytes BSS means complete peak wearable RAM is 40 bytes,unsupported,results/target_compilation.json,BSS omits stack/call chains/runtime helpers/acquisition/fusion/radio/RTOS
+C05,The code runs correctly on a physical MSPM0G3507,not demonstrated,reports/TARGET_COMPILATION.md,"No vendor BSP, board execution or peripheral acquisition evidence"
+C06,The method reduces measured energy or latency,not demonstrated,docs/EVIDENCE_POLICY.md,No physical/emulated timing or validated system-energy model
+C07,Sparse raw IMUs accurately reconstruct anatomical knee motion,not demonstrated,README.md,"Core input is supplied tilt, not raw IMU; no independent motion accuracy test"
+C08,"Knee abduction, axial rotation, shear or net moments are validated",not demonstrated,manuscript/PAPER_STATUS.md,No target-specific independent kinematic/kinetic reference study executed
+C09,"ACL force, strain or injury risk is validated",unsupported,docs/EMBEDDED_PAPER_PROTOCOL.md,No ligament/tissue reference or injury outcomes
+C10,A new physics-informed/ML estimator outperforms strong baselines,not demonstrated,docs/EMBEDDED_PAPER_PROTOCOL.md,No such comparative experiment is present
+C11,The project establishes a novel biotechnology capability,not established in current assessment,submission/nature_biotechnology/READINESS_ASSESSMENT.md,Requires substantive scientific result and appropriate independent evidence
+C12,A completed manuscript and verified complete bibliography are present,missing,ARCHIVE_RECOVERY.md,Original archive not recovered; pasted text is the protocol
+C13,The current guidance permits a presubmission enquiry,false for this journal,https://www.nature.com/nbt/submission-guidelines/presubmission-enquiries,Official guidance says no presubmission enquiries
+C14,A journal submission or human declaration has been made,false,submission/nature_biotechnology/HUMAN_DECLARATIONS.md,No submission or editor contact; human statements uncompleted

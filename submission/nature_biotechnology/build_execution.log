@@ -1,0 +1,27 @@
+{
+  "readiness_status": "not ready; scientific/manuscript prerequisites unresolved",
+  "files": {
+    "ASSESSMENT_REPORT.md": {
+      "bytes": 15344,
+      "sha256": "2bf98fe8daf196a6ebe01ab9d37a1353e87e783749894d492d2756fc73ab21a8"
+    },
+    "ASSESSMENT_REPORT.pdf": {
+      "bytes": 50155,
+      "sha256": "cc0ed5fb606b2bb95a1ce480401b1fbf3a2f8f2ed16e7cfd40d8d7491e3ef608"
+    },
+    "ASSESSMENT_REPORT.docx": {
+      "bytes": 17495,
+      "sha256": "a74eceaca58664e4be1e22cf3b40cb0d0536f35b9534c710f680a5b14f13258a"
+    },
+    "readiness_audit.json": {
+      "bytes": 1139,
+      "sha256": "7cc0901b0ab91dcbbe1649ffd9c5707ba1369680833f2f063ec5e09ac31caeb7"
+    },
+    "CLAIM_EVIDENCE.csv": {
+      "bytes": 2649,
+      "sha256": "ebcee15acc428f6773e3114382904e6dcc5faa737186ac11481ab58d8f04f727"
+    }
+  },
+  "pdf_text_checked": true,
+  "docx_open_checked": true
+}

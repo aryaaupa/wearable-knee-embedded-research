@@ -1,0 +1,926 @@
+[
+  {
+    "key": "aims",
+    "requested_url": "https://www.nature.com/nbt/aims",
+    "retrieved_utc": "2026-12-14T00:23:01.147821+00:00",
+    "status": 200,
+    "final_url": "https://www.nature.com/nbt/aims?error=cookies_not_supported&code=73071506-d0cc-4b7d-8e62-9e1906490ff9",
+    "content_type": "text/html; charset=\"UTF-8\"",
+    "bytes": 127814,
+    "sha256": "1f6992d8a9fcca1bdd6df292bcf9a29b51143c12a2d1e1a56c1f3c3295eb7285",
+    "main_text_characters": 4310,
+    "official_links": [],
+    "verification_note": "HTTP retrieval, not editorial endorsement; inspect source text before extracting requirements."
+  },
+  {
+    "key": "authors",
+    "requested_url": "https://www.nature.com/nbt/for-authors",
+    "retrieved_utc": "2026-12-14T00:23:01.148678+00:00",
+    "status": 200,
+    "final_url": "https://www.nature.com/nbt/submission-guidelines?error=cookies_not_supported&code=aeba042b-5791-4191-a82f-f52501c3d2e4",
+    "content_type": "text/html; charset=\"UTF-8\"",
+    "bytes": 135895,
+    "sha256": "811d3a48ab8556ae9026507073d50a05d9796635aeceb31c2e07c666afefd121",
+    "main_text_characters": 3008,
+    "official_links": [
+      {
+        "label": "Presubmission enquiries",
+        "url": "https://www.nature.com/nbt/submission-guidelines/presubmission-enquiries"
+      },
+      {
+        "label": "Editorial Process & Peer Review",
+        "url": "https://www.nature.com/nbt/submission-guidelines/editorial-process"
+      },
+      {
+        "label": "Preparing your material",
+        "url": "https://www.nature.com/nbt/submission-guidelines/preparing-your-submission"
+      },
+      {
+        "label": "Formatting your initial submission",
+        "url": "https://www.nature.com/nbt/submission-guidelines/initial-formatting"
+      },
+      {
+        "label": "Double-anonymized peer review",
+        "url": "https://www.nature.com/nbt/submission-guidelines/dapr"
+      },
+      {
+        "label": "Writing and language",
+        "url": "https://www.nature.com/nbt/submission-guidelines/writing-and-language"
+      },
+      {
+        "label": "AIP and formatting",
+        "url": "https://www.nature.com/nbt/submission-guidelines/aip-and-formatting"
+      },
+      {
+        "label": "ORCID",
+        "url": "https://www.nature.com/nbt/submission-guidelines/orcid"
+      },
+      {
+        "label": "Production process",
+        "url": "https://www.nature.com/nbt/submission-guidelines/production-process"
+      },
+      {
+        "label": "Publishing options",
+        "url": "https://www.nature.com/nbt/submission-guidelines/publishing-options"
+      },
+      {
+        "label": "Matters Arising",
+        "url": "https://www.nature.com/nbt/submission-guidelines/matters-arising"
+      },
+      {
+        "label": "Content types",
+        "url": "https://www.nature.com/nbt/content"
+      },
+      {
+        "label": "Editorial policies",
+        "url": "https://www.nature.com/nbt/editorial-policies"
+      },
+      {
+        "label": "Publishing options",
+        "url": "https://www.nature.com/nbt/submission-guidelines/publishing-options"
+      },
+      {
+        "label": "Presubmission enquiries",
+        "url": "https://www.nature.com/nbt/submission-guidelines/presubmission-enquiries"
+      },
+      {
+        "label": "Preprint policy and In Review",
+        "url": "https://www.nature.com/nbt/editorial-policies/preprints-conference-proceedings"
+      },
+      {
+        "label": "Preparing your material",
+        "url": "https://www.nature.com/nbt/submission-guidelines/preparing-your-submission"
+      },
+      {
+        "label": "Formatting for initial submission",
+        "url": "https://www.nature.com/nbt/submission-guidelines/initial-formatting"
+      },
+      {
+        "label": "Writing and language",
+        "url": "https://www.nature.com/nbt/submission-guidelines/writing-and-language"
+      },
+      {
+        "label": "Double-anonymized\u00a0peer review",
+        "url": "https://www.nature.com/nbt/submission-guidelines/dapr"
+      },
+      {
+        "label": "editorial process",
+        "url": "https://www.nature.com/nbt/submission-guidelines/editorial-process"
+      },
+      {
+        "label": "peer review",
+        "url": "https://www.nature.com/nbt/editorial-policies/peer-review"
+      },
+      {
+        "label": "Editorial Policies",
+        "url": "https://www.nature.com/nbt/editorial-policies"
+      },
+      {
+        "label": "Appeals and Transfers",
+        "url": "https://www.nature.com/nbt/submission-guidelines/editorial-process#appeals"
+      },
+      {
+        "label": "Acceptance in Principle",
+        "url": "https://www.nature.com/nbt/submission-guidelines/aip-and-formatting"
+      },
+      {
+        "label": "formatting guidelines",
+        "url": "https://www.nature.com/nbt/submission-guidelines/aip-and-formatting"
+      },
+      {
+        "label": "ORCID instructions",
+        "url": "https://www.nature.com/nbt/submission-guidelines/orcid"
+      },
+      {
+        "label": "production process",
+        "url": "https://www.nature.com/nbt/submission-guidelines/production-process"
+      }
+    ],
+    "verification_note": "HTTP retrieval, not editorial endorsement; inspect source text before extracting requirements."
+  },
+  {
+    "key": "content_types",
+    "requested_url": "https://www.nature.com/nbt/content",
+    "retrieved_utc": "2026-12-14T00:23:01.149119+00:00",
+    "status": 200,
+    "final_url": "https://www.nature.com/nbt/content?error=cookies_not_supported&code=42e6053f-35b1-46b5-a3dc-c6d01c3743d4",
+    "content_type": "text/html; charset=\"UTF-8\"",
+    "bytes": 135807,
+    "sha256": "d375e6946b58028ff10a5c400cef69dd6a19bd1397abfe0f5057b9ad87a6bec7",
+    "main_text_characters": 11072,
+    "official_links": [
+      {
+        "label": "follow the submission guidelines",
+        "url": "https://www.nature.com/nbt/submission-guidelines"
+      },
+      {
+        "label": "here",
+        "url": "http://www.nature.com/nbt/submission-guidelines/matters-arising"
+      },
+      {
+        "label": "here",
+        "url": "http://www.nature.com/nbt/submission-guidelines/matters-arising"
+      }
+    ],
+    "verification_note": "HTTP retrieval, not editorial endorsement; inspect source text before extracting requirements."
+  },
+  {
+    "key": "submission_guidelines",
+    "requested_url": "https://www.nature.com/nbt/submission-guidelines",
+    "retrieved_utc": "2026-12-14T00:23:01.149621+00:00",
+    "status": 200,
+    "final_url": "https://www.nature.com/nbt/submission-guidelines?error=cookies_not_supported&code=62d31681-0d7a-47e0-9794-814709556745",
+    "content_type": "text/html; charset=\"UTF-8\"",
+    "bytes": 135895,
+    "sha256": "067dac5e8fb9a7b32a2a31288b96fbbc77cec7a9d714cdffc74f87ff64221a29",
+    "main_text_characters": 3008,
+    "official_links": [
+      {
+        "label": "Presubmission enquiries",
+        "url": "https://www.nature.com/nbt/submission-guidelines/presubmission-enquiries"
+      },
+      {
+        "label": "Editorial Process & Peer Review",
+        "url": "https://www.nature.com/nbt/submission-guidelines/editorial-process"
+      },
+      {
+        "label": "Preparing your material",
+        "url": "https://www.nature.com/nbt/submission-guidelines/preparing-your-submission"
+      },
+      {
+        "label": "Formatting your initial submission",
+        "url": "https://www.nature.com/nbt/submission-guidelines/initial-formatting"
+      },
+      {
+        "label": "Double-anonymized peer review",
+        "url": "https://www.nature.com/nbt/submission-guidelines/dapr"
+      },
+      {
+        "label": "Writing and language",
+        "url": "https://www.nature.com/nbt/submission-guidelines/writing-and-language"
+      },
+      {
+        "label": "AIP and formatting",
+        "url": "https://www.nature.com/nbt/submission-guidelines/aip-and-formatting"
+      },
+      {
+        "label": "ORCID",
+        "url": "https://www.nature.com/nbt/submission-guidelines/orcid"
+      },
+      {
+        "label": "Production process",
+        "url": "https://www.nature.com/nbt/submission-guidelines/production-process"
+      },
+      {
+        "label": "Publishing options",
+        "url": "https://www.nature.com/nbt/submission-guidelines/publishing-options"
+      },
+      {
+        "label": "Matters Arising",
+        "url": "https://www.nature.com/nbt/submission-guidelines/matters-arising"
+      },
+      {
+        "label": "Content types",
+        "url": "https://www.nature.com/nbt/content"
+      },
+      {
+        "label": "Editorial policies",
+        "url": "https://www.nature.com/nbt/editorial-policies"
+      },
+      {
+        "label": "Publishing options",
+        "url": "https://www.nature.com/nbt/submission-guidelines/publishing-options"
+      },
+      {
+        "label": "Presubmission enquiries",
+        "url": "https://www.nature.com/nbt/submission-guidelines/presubmission-enquiries"
+      },
+      {
+        "label": "Preprint policy and In Review",
+        "url": "https://www.nature.com/nbt/editorial-policies/preprints-conference-proceedings"
+      },
+      {
+        "label": "Preparing your material",
+        "url": "https://www.nature.com/nbt/submission-guidelines/preparing-your-submission"
+      },
+      {
+        "label": "Formatting for initial submission",
+        "url": "https://www.nature.com/nbt/submission-guidelines/initial-formatting"
+      },
+      {
+        "label": "Writing and language",
+        "url": "https://www.nature.com/nbt/submission-guidelines/writing-and-language"
+      },
+      {
+        "label": "Double-anonymized\u00a0peer review",
+        "url": "https://www.nature.com/nbt/submission-guidelines/dapr"
+      },
+      {
+        "label": "editorial process",
+        "url": "https://www.nature.com/nbt/submission-guidelines/editorial-process"
+      },
+      {
+        "label": "peer review",
+        "url": "https://www.nature.com/nbt/editorial-policies/peer-review"
+      },
+      {
+        "label": "Editorial Policies",
+        "url": "https://www.nature.com/nbt/editorial-policies"
+      },
+      {
+        "label": "Appeals and Transfers",
+        "url": "https://www.nature.com/nbt/submission-guidelines/editorial-process#appeals"
+      },
+      {
+        "label": "Acceptance in Principle",
+        "url": "https://www.nature.com/nbt/submission-guidelines/aip-and-formatting"
+      },
+      {
+        "label": "formatting guidelines",
+        "url": "https://www.nature.com/nbt/submission-guidelines/aip-and-formatting"
+      },
+      {
+        "label": "ORCID instructions",
+        "url": "https://www.nature.com/nbt/submission-guidelines/orcid"
+      },
+      {
+        "label": "production process",
+        "url": "https://www.nature.com/nbt/submission-guidelines/production-process"
+      }
+    ],
+    "verification_note": "HTTP retrieval, not editorial endorsement; inspect source text before extracting requirements."
+  },
+  {
+    "key": "editorial_policies",
+    "requested_url": "https://www.nature.com/nbt/editorial-policies",
+    "retrieved_utc": "2026-12-14T00:23:04.114565+00:00",
+    "status": 200,
+    "final_url": "https://www.nature.com/nbt/editorial-policies?error=cookies_not_supported&code=424041e1-77f7-4eff-a49c-3ca466d6bdb0",
+    "content_type": "text/html; charset=\"UTF-8\"",
+    "bytes": 143593,
+    "sha256": "a0005c9f6923edbe5a64a248693d1e55b31851094e6bed4d625203029b4f44a7",
+    "main_text_characters": 4730,
+    "official_links": [
+      {
+        "label": "Acknowledgements",
+        "url": "https://www.nature.com/nbt/editorial-policies/acknowledgements"
+      },
+      {
+        "label": "Authorship",
+        "url": "https://www.nature.com/nbt/editorial-policies/authorship"
+      },
+      {
+        "label": "Competing interests",
+        "url": "https://www.nature.com/nbt/editorial-policies/competing-interests"
+      },
+      {
+        "label": "Confidentiality",
+        "url": "https://www.nature.com/nbt/editorial-policies/confidentiality"
+      },
+      {
+        "label": "Corrections, Retractions and Matters Arising",
+        "url": "https://www.nature.com/nbt/editorial-policies/correction-and-retraction-policy"
+      },
+      {
+        "label": "Research Ethics",
+        "url": "https://www.nature.com/nbt/editorial-policies/ethics-and-biosecurity"
+      },
+      {
+        "label": "Image integrity and standards",
+        "url": "https://www.nature.com/nbt/editorial-policies/image-integrity"
+      },
+      {
+        "label": "Plagiarism and duplicate publication",
+        "url": "https://www.nature.com/nbt/editorial-policies/plagiarism"
+      },
+      {
+        "label": "Preprints & Conference Proceedings",
+        "url": "https://www.nature.com/nbt/editorial-policies/preprints-conference-proceedings"
+      },
+      {
+        "label": "Press and embargo policies",
+        "url": "https://www.nature.com/nbt/editorial-policies/press-and-embargo-policies"
+      },
+      {
+        "label": "Reporting standards and availability of data, materials, code and protocols",
+        "url": "https://www.nature.com/nbt/editorial-policies/reporting-standards"
+      },
+      {
+        "label": "Self archiving and license to publish",
+        "url": "https://www.nature.com/nbt/editorial-policies/self-archiving-and-license-to-publish"
+      },
+      {
+        "label": "Clinical Research",
+        "url": "https://www.nature.com/nbt/editorial-policies/clinical-research"
+      },
+      {
+        "label": "Communicate with Respect",
+        "url": "https://www.nature.com/nbt/editorial-policies/communicate-with-respect"
+      },
+      {
+        "label": "Appeals & Complaints",
+        "url": "https://www.nature.com/nbt/editorial-policies/appealsandcomplaints"
+      },
+      {
+        "label": "Artificial Intelligence (AI)",
+        "url": "https://www.nature.com/nbt/editorial-policies/ai"
+      },
+      {
+        "label": "Collections, Guest Edited Collections, and Special Issues",
+        "url": "https://www.nature.com/nbt/editorial-policies/collections-guesteditedcollections-specialissues"
+      },
+      {
+        "label": "Peer Review",
+        "url": "https://www.nature.com/nbt/editorial-policies/peer-review"
+      },
+      {
+        "label": "Funding Statements",
+        "url": "https://www.nature.com/nbt/editorial-policies/funding"
+      },
+      {
+        "label": "authors and referees policy pages",
+        "url": "https://www.nature.com/nature-portfolio/editorial-policies"
+      },
+      {
+        "label": "Authorship",
+        "url": "https://www.nature.com/nbt/editorial-policies/authorship"
+      },
+      {
+        "label": "Acknowledgements",
+        "url": "https://www.nature.com/nbt/editorial-policies/acknowledgements"
+      },
+      {
+        "label": "Funding",
+        "url": "https://www.nature.com/nbt/editorial-policies/funding"
+      },
+      {
+        "label": "Competing interests",
+        "url": "https://www.nature.com/nbt/editorial-policies/competing-interests"
+      },
+      {
+        "label": "Confidentiality",
+        "url": "https://www.nature.com/nbt/editorial-policies/confidentiality"
+      },
+      {
+        "label": "Corrections, Retractions and Matters Arising",
+        "url": "https://www.nature.com/nbt/editorial-policies/correction-and-retraction-policy"
+      },
+      {
+        "label": "Research Ethics",
+        "url": "https://www.nature.com/nbt/editorial-policies/ethics-and-biosecurity"
+      },
+      {
+        "label": "Image integrity and standards",
+        "url": "https://www.nature.com/nbt/editorial-policies/image-integrity"
+      },
+      {
+        "label": "Peer Review",
+        "url": "https://www.nature.com/nbt/editorial-policies/peer-review"
+      },
+      {
+        "label": "Plagiarism and duplicate publication",
+        "url": "https://www.nature.com/nbt/editorial-policies/plagiarism"
+      },
+      {
+        "label": "Preprints & Conference Proceedings",
+        "url": "https://www.nature.com/nbt/editorial-policies/preprints-conference-proceedings"
+      },
+      {
+        "label": "Press and embargo policies",
+        "url": "https://www.nature.com/nbt/editorial-policies/press-and-embargo-policies"
+      },
+      {
+        "label": "Reporting standards and availability of data, materials, code and protocols",
+        "url": "https://www.nature.com/nbt/editorial-policies/reporting-standards"
+      },
+      {
+        "label": "Self-archiving and license to publish",
+        "url": "https://www.nature.com/nbt/editorial-policies/self-archiving-and-license-to-publish"
+      },
+      {
+        "label": "Clinical research",
+        "url": "https://www.nature.com/nbt/editorial-policies/clinical-research"
+      },
+      {
+        "label": "Communicate with Respect",
+        "url": "https://www.nature.com/nbt/editorial-policies/communicate-with-respect"
+      },
+      {
+        "label": "Appeals & Complaints",
+        "url": "https://www.nature.com/nbt/editorial-policies/appealsandcomplaints"
+      },
+      {
+        "label": "Artificial Intelligence (AI)",
+        "url": "https://www.nature.com/nbt/editorial-policies/ai"
+      },
+      {
+        "label": "Collections, Guest Edited Collections, and Special Issues",
+        "url": "https://www.nature.com/nbt/editorial-policies/collections-guesteditedcollections-specialissues"
+      },
+      {
+        "label": "here",
+        "url": "https://www.nature.com/nature-portfolio/for-authors/in-review"
+      },
+      {
+        "label": "Reporting summary",
+        "url": "https://www.nature.com/documents/nr-reporting-summary-flat.pdf"
+      },
+      {
+        "label": "Clinical Research guidelines",
+        "url": "https://www.nature.com/nbt/editorial-policies/clinical-research"
+      },
+      {
+        "label": "Lasing reporting summary",
+        "url": "https://www.nature.com/documents/nr-lasing-reporting-flat.pdf"
+      },
+      {
+        "label": "Solar cells reporting summary",
+        "url": "https://www.nature.com/documents/nr-photovoltaic-reporting-flat.pdf"
+      },
+      {
+        "label": "Signed Comments",
+        "url": "https://www.nature.com/nathumbehav/editorial-policies/signed-comments"
+      },
+      {
+        "label": "Pre(registration) Policy",
+        "url": "https://www.nature.com/nathumbehav/editorial-policies/preregistration-policy"
+      }
+    ],
+    "verification_note": "HTTP retrieval, not editorial endorsement; inspect source text before extracting requirements."
+  },
+  {
+    "key": "ai_policy",
+    "requested_url": "https://www.nature.com/nature-portfolio/editorial-policies/ai",
+    "retrieved_utc": "2026-12-14T00:23:05.829585+00:00",
+    "status": 200,
+    "final_url": "https://www.nature.com/nature-portfolio/editorial-policies/ai?error=cookies_not_supported&code=f8fe9d79-1d50-4eda-a27c-095c7111d4bb",
+    "content_type": "text/html; charset=\"UTF-8\"",
+    "bytes": 121592,
+    "sha256": "9bacf67c1bdad35ee659f291efcdad505c78bff41d7a61df10e3c38196fb5ee6",
+    "main_text_characters": 8455,
+    "official_links": [
+      {
+        "label": "Editorial policies",
+        "url": "https://www.nature.com/nature-portfolio/editorial-policies"
+      },
+      {
+        "label": "Acknowledgements",
+        "url": "https://www.nature.com/nature-portfolio/editorial-policies/acknowledgements"
+      },
+      {
+        "label": "Act with integrity",
+        "url": "https://www.nature.com/nature-portfolio/editorial-policies/act-with-integrity"
+      },
+      {
+        "label": "Appeals & Complaints",
+        "url": "https://www.nature.com/nature-portfolio/editorial-policies/appealsandcomplaints"
+      },
+      {
+        "label": "Authorship",
+        "url": "https://www.nature.com/nature-portfolio/editorial-policies/authorship"
+      },
+      {
+        "label": "Clinical research",
+        "url": "https://www.nature.com/nature-portfolio/editorial-policies/clinical-research"
+      },
+      {
+        "label": "Collections, Guest Edited Collections, and Special Issues",
+        "url": "https://www.nature.com/nature-portfolio/editorial-policies/collections-guesteditedcollections-specialissues"
+      },
+      {
+        "label": "Communicate with Respect",
+        "url": "https://www.nature.com/nature-portfolio/editorial-policies/communicate-with-respect"
+      },
+      {
+        "label": "Competing interests",
+        "url": "https://www.nature.com/nature-portfolio/editorial-policies/competing-interests"
+      },
+      {
+        "label": "Confidentiality",
+        "url": "https://www.nature.com/nature-portfolio/editorial-policies/confidentiality"
+      },
+      {
+        "label": "Corrections, Retractions and Matters Arising",
+        "url": "https://www.nature.com/nature-portfolio/editorial-policies/correction-and-retraction-policy"
+      },
+      {
+        "label": "Funding Statements",
+        "url": "https://www.nature.com/nature-portfolio/editorial-policies/funding"
+      },
+      {
+        "label": "Image integrity and standards",
+        "url": "https://www.nature.com/nature-portfolio/editorial-policies/image-integrity"
+      },
+      {
+        "label": "Nature Portfolio Journals Guide to Reviewers",
+        "url": "https://www.nature.com/nature-portfolio/editorial-policies/communications-journals-guide-to-reviewers"
+      },
+      {
+        "label": "Peer Review",
+        "url": "https://www.nature.com/nature-portfolio/editorial-policies/peer-review"
+      },
+      {
+        "label": "Plagiarism and duplicate publication",
+        "url": "https://www.nature.com/nature-portfolio/editorial-policies/plagiarism"
+      },
+      {
+        "label": "Preprints & Conference Proceedings",
+        "url": "https://www.nature.com/nature-portfolio/editorial-policies/preprints-conference-proceedings"
+      },
+      {
+        "label": "Press and embargo policies",
+        "url": "https://www.nature.com/nature-portfolio/editorial-policies/press-and-embargo-policies"
+      },
+      {
+        "label": "Reporting standards and availability of data, materials, code and protocols",
+        "url": "https://www.nature.com/nature-portfolio/editorial-policies/reporting-standards"
+      },
+      {
+        "label": "Research Ethics",
+        "url": "https://www.nature.com/nature-portfolio/editorial-policies/ethics-and-biosecurity"
+      },
+      {
+        "label": "Self archiving and license to publish",
+        "url": "https://www.nature.com/nature-portfolio/editorial-policies/self-archiving-and-license-to-publish"
+      },
+      {
+        "label": "AI use in research practice",
+        "url": "https://www.springernature.com/gp/policies/editorial-policies/using-ai-in-research"
+      },
+      {
+        "label": "manuscript preparation",
+        "url": "https://www.springernature.com/gp/policies/editorial-policies/ai-manuscript-preparation"
+      },
+      {
+        "label": "reviewers",
+        "url": "https://www.springernature.com/gp/policies/editorial-policies/using-ai-in-peer-review"
+      },
+      {
+        "label": "editors",
+        "url": "https://www.springernature.com/gp/policies/editorial-policies/ai-editor-guidance"
+      },
+      {
+        "label": "AI guidance for peer reviewers",
+        "url": "https://www.springernature.com/gp/policies/editorial-policies/using-ai-in-peer-review"
+      }
+    ],
+    "verification_note": "HTTP retrieval, not editorial endorsement; inspect source text before extracting requirements."
+  },
+  {
+    "key": "reporting_summary",
+    "requested_url": "https://www.nature.com/documents/nr-reporting-summary.pdf",
+    "retrieved_utc": "2026-12-14T00:23:07.179018+00:00",
+    "status": 200,
+    "final_url": "https://www.nature.com/documents/nr-reporting-summary.pdf",
+    "content_type": "application/pdf",
+    "bytes": 1633663,
+    "sha256": "6b529f32b850373216528ffeb55283a28711186c06fb1f65f4cc8447ac236e03",
+    "verification_note": "HTTP retrieval, not editorial endorsement; inspect source text before extracting requirements."
+  },
+  {
+    "key": "preparing",
+    "requested_url": "https://www.nature.com/nbt/submission-guidelines/preparing-your-submission",
+    "retrieved_utc": "2026-12-14T00:24:13.974285+00:00",
+    "status": 200,
+    "final_url": "https://www.nature.com/nbt/submission-guidelines/preparing-your-submission?error=cookies_not_supported&code=4a4b098b-1c3b-44b9-967b-b2918b264813",
+    "content_type": "text/html; charset=\"UTF-8\"",
+    "bytes": 136781,
+    "sha256": "77e500cd9887d99c1ea8d865f7f9bfd699013e6afa496393e9a12208eba6f3da",
+    "main_text_characters": 3576,
+    "official_links": [
+      {
+        "label": "Submission Guidelines",
+        "url": "https://www.nature.com/nbt/submission-guidelines"
+      },
+      {
+        "label": "Presubmission enquiries",
+        "url": "https://www.nature.com/nbt/submission-guidelines/presubmission-enquiries"
+      },
+      {
+        "label": "Editorial Process & Peer Review",
+        "url": "https://www.nature.com/nbt/submission-guidelines/editorial-process"
+      },
+      {
+        "label": "Formatting your initial submission",
+        "url": "https://www.nature.com/nbt/submission-guidelines/initial-formatting"
+      },
+      {
+        "label": "Double-anonymized peer review",
+        "url": "https://www.nature.com/nbt/submission-guidelines/dapr"
+      },
+      {
+        "label": "Writing and language",
+        "url": "https://www.nature.com/nbt/submission-guidelines/writing-and-language"
+      },
+      {
+        "label": "AIP and formatting",
+        "url": "https://www.nature.com/nbt/submission-guidelines/aip-and-formatting"
+      },
+      {
+        "label": "ORCID",
+        "url": "https://www.nature.com/nbt/submission-guidelines/orcid"
+      },
+      {
+        "label": "Production process",
+        "url": "https://www.nature.com/nbt/submission-guidelines/production-process"
+      },
+      {
+        "label": "Publishing options",
+        "url": "https://www.nature.com/nbt/submission-guidelines/publishing-options"
+      },
+      {
+        "label": "Matters Arising",
+        "url": "https://www.nature.com/nbt/submission-guidelines/matters-arising"
+      },
+      {
+        "label": "authorship criteria",
+        "url": "https://www.nature.com/nature-portfolio/editorial-policies/authorship"
+      }
+    ],
+    "verification_note": "HTTP retrieval, not editorial endorsement; inspect source text before extracting requirements."
+  },
+  {
+    "key": "initial_submission",
+    "requested_url": "https://www.nature.com/nbt/submission-guidelines/initial-formatting",
+    "retrieved_utc": "2026-12-14T00:24:13.974839+00:00",
+    "status": 200,
+    "final_url": "https://www.nature.com/nbt/submission-guidelines/initial-formatting?error=cookies_not_supported&code=88052271-a63a-46aa-9ebf-1825ee189c5e",
+    "content_type": "text/html; charset=\"UTF-8\"",
+    "bytes": 133328,
+    "sha256": "1df3e4ecd44751b9106be3865c68d9e0c6e4b1be844fd66fe45fe4482894512e",
+    "main_text_characters": 763,
+    "official_links": [
+      {
+        "label": "Submission Guidelines",
+        "url": "https://www.nature.com/nbt/submission-guidelines"
+      },
+      {
+        "label": "Presubmission enquiries",
+        "url": "https://www.nature.com/nbt/submission-guidelines/presubmission-enquiries"
+      },
+      {
+        "label": "Editorial Process & Peer Review",
+        "url": "https://www.nature.com/nbt/submission-guidelines/editorial-process"
+      },
+      {
+        "label": "Preparing your material",
+        "url": "https://www.nature.com/nbt/submission-guidelines/preparing-your-submission"
+      },
+      {
+        "label": "Double-anonymized peer review",
+        "url": "https://www.nature.com/nbt/submission-guidelines/dapr"
+      },
+      {
+        "label": "Writing and language",
+        "url": "https://www.nature.com/nbt/submission-guidelines/writing-and-language"
+      },
+      {
+        "label": "AIP and formatting",
+        "url": "https://www.nature.com/nbt/submission-guidelines/aip-and-formatting"
+      },
+      {
+        "label": "ORCID",
+        "url": "https://www.nature.com/nbt/submission-guidelines/orcid"
+      },
+      {
+        "label": "Production process",
+        "url": "https://www.nature.com/nbt/submission-guidelines/production-process"
+      },
+      {
+        "label": "Publishing options",
+        "url": "https://www.nature.com/nbt/submission-guidelines/publishing-options"
+      },
+      {
+        "label": "Matters Arising",
+        "url": "https://www.nature.com/nbt/submission-guidelines/matters-arising"
+      }
+    ],
+    "verification_note": "HTTP retrieval, not editorial endorsement; inspect source text before extracting requirements."
+  },
+  {
+    "key": "presubmission",
+    "requested_url": "https://www.nature.com/nbt/submission-guidelines/presubmission-enquiries",
+    "retrieved_utc": "2026-12-14T00:24:13.975261+00:00",
+    "status": 200,
+    "final_url": "https://www.nature.com/nbt/submission-guidelines/presubmission-enquiries?error=cookies_not_supported&code=090bc4ac-78e7-4eaf-8931-298c97322969",
+    "content_type": "text/html; charset=\"UTF-8\"",
+    "bytes": 132982,
+    "sha256": "d36adc070e147556169a24c99b49b85d6be6be13945dfb84a399b1a83a252c58",
+    "main_text_characters": 436,
+    "official_links": [
+      {
+        "label": "Submission Guidelines",
+        "url": "https://www.nature.com/nbt/submission-guidelines"
+      },
+      {
+        "label": "Editorial Process & Peer Review",
+        "url": "https://www.nature.com/nbt/submission-guidelines/editorial-process"
+      },
+      {
+        "label": "Preparing your material",
+        "url": "https://www.nature.com/nbt/submission-guidelines/preparing-your-submission"
+      },
+      {
+        "label": "Formatting your initial submission",
+        "url": "https://www.nature.com/nbt/submission-guidelines/initial-formatting"
+      },
+      {
+        "label": "Double-anonymized peer review",
+        "url": "https://www.nature.com/nbt/submission-guidelines/dapr"
+      },
+      {
+        "label": "Writing and language",
+        "url": "https://www.nature.com/nbt/submission-guidelines/writing-and-language"
+      },
+      {
+        "label": "AIP and formatting",
+        "url": "https://www.nature.com/nbt/submission-guidelines/aip-and-formatting"
+      },
+      {
+        "label": "ORCID",
+        "url": "https://www.nature.com/nbt/submission-guidelines/orcid"
+      },
+      {
+        "label": "Production process",
+        "url": "https://www.nature.com/nbt/submission-guidelines/production-process"
+      },
+      {
+        "label": "Publishing options",
+        "url": "https://www.nature.com/nbt/submission-guidelines/publishing-options"
+      },
+      {
+        "label": "Matters Arising",
+        "url": "https://www.nature.com/nbt/submission-guidelines/matters-arising"
+      }
+    ],
+    "verification_note": "HTTP retrieval, not editorial endorsement; inspect source text before extracting requirements."
+  },
+  {
+    "key": "formatting",
+    "requested_url": "https://www.nature.com/nbt/submission-guidelines/aip-and-formatting",
+    "retrieved_utc": "2026-12-14T00:24:13.975644+00:00",
+    "status": 200,
+    "final_url": "https://www.nature.com/nbt/submission-guidelines/aip-and-formatting?error=cookies_not_supported&code=93e9bf5a-9c3c-4463-9f66-02696374ab4e",
+    "content_type": "text/html; charset=\"UTF-8\"",
+    "bytes": 154979,
+    "sha256": "ca465611773aee744b478b31586d46bf2a1f675541be00bda558f4fe15852e05",
+    "main_text_characters": 17305,
+    "official_links": [
+      {
+        "label": "Submission Guidelines",
+        "url": "https://www.nature.com/nbt/submission-guidelines"
+      },
+      {
+        "label": "Presubmission enquiries",
+        "url": "https://www.nature.com/nbt/submission-guidelines/presubmission-enquiries"
+      },
+      {
+        "label": "Editorial Process & Peer Review",
+        "url": "https://www.nature.com/nbt/submission-guidelines/editorial-process"
+      },
+      {
+        "label": "Preparing your material",
+        "url": "https://www.nature.com/nbt/submission-guidelines/preparing-your-submission"
+      },
+      {
+        "label": "Formatting your initial submission",
+        "url": "https://www.nature.com/nbt/submission-guidelines/initial-formatting"
+      },
+      {
+        "label": "Double-anonymized peer review",
+        "url": "https://www.nature.com/nbt/submission-guidelines/dapr"
+      },
+      {
+        "label": "Writing and language",
+        "url": "https://www.nature.com/nbt/submission-guidelines/writing-and-language"
+      },
+      {
+        "label": "ORCID",
+        "url": "https://www.nature.com/nbt/submission-guidelines/orcid"
+      },
+      {
+        "label": "Production process",
+        "url": "https://www.nature.com/nbt/submission-guidelines/production-process"
+      },
+      {
+        "label": "Publishing options",
+        "url": "https://www.nature.com/nbt/submission-guidelines/publishing-options"
+      },
+      {
+        "label": "Matters Arising",
+        "url": "https://www.nature.com/nbt/submission-guidelines/matters-arising"
+      },
+      {
+        "label": "Nature Portfolio Funding Statements policy page",
+        "url": "https://www.nature.com/nature-portfolio/editorial-policies/funding"
+      }
+    ],
+    "verification_note": "HTTP retrieval, not editorial endorsement; inspect source text before extracting requirements."
+  },
+  {
+    "key": "editorial_process",
+    "requested_url": "https://www.nature.com/nbt/submission-guidelines/editorial-process",
+    "retrieved_utc": "2026-12-14T00:24:15.515974+00:00",
+    "status": 200,
+    "final_url": "https://www.nature.com/nbt/submission-guidelines/editorial-process?error=cookies_not_supported&code=f3c5483e-bcb8-42cf-b5f2-7819c9c9ca48",
+    "content_type": "text/html; charset=\"UTF-8\"",
+    "bytes": 140194,
+    "sha256": "27d780041523de07b07d4491683f5abddf92f2b74dc906928fa5e519d98a2619",
+    "main_text_characters": 6620,
+    "official_links": [
+      {
+        "label": "Submission Guidelines",
+        "url": "https://www.nature.com/nbt/submission-guidelines"
+      },
+      {
+        "label": "Presubmission enquiries",
+        "url": "https://www.nature.com/nbt/submission-guidelines/presubmission-enquiries"
+      },
+      {
+        "label": "Preparing your material",
+        "url": "https://www.nature.com/nbt/submission-guidelines/preparing-your-submission"
+      },
+      {
+        "label": "Formatting your initial submission",
+        "url": "https://www.nature.com/nbt/submission-guidelines/initial-formatting"
+      },
+      {
+        "label": "Double-anonymized peer review",
+        "url": "https://www.nature.com/nbt/submission-guidelines/dapr"
+      },
+      {
+        "label": "Writing and language",
+        "url": "https://www.nature.com/nbt/submission-guidelines/writing-and-language"
+      },
+      {
+        "label": "AIP and formatting",
+        "url": "https://www.nature.com/nbt/submission-guidelines/aip-and-formatting"
+      },
+      {
+        "label": "ORCID",
+        "url": "https://www.nature.com/nbt/submission-guidelines/orcid"
+      },
+      {
+        "label": "Production process",
+        "url": "https://www.nature.com/nbt/submission-guidelines/production-process"
+      },
+      {
+        "label": "Publishing options",
+        "url": "https://www.nature.com/nbt/submission-guidelines/publishing-options"
+      },
+      {
+        "label": "Matters Arising",
+        "url": "https://www.nature.com/nbt/submission-guidelines/matters-arising"
+      },
+      {
+        "label": "guidelines for initial submission",
+        "url": "https://www.nature.com/nbt/submission-guidelines/preparing-your-submission"
+      },
+      {
+        "label": "Find out more about peer review",
+        "url": "https://www.nature.com/nbt/editorial-policies/peer-review"
+      }
+    ],
+    "verification_note": "HTTP retrieval, not editorial endorsement; inspect source text before extracting requirements."
+  }
+]

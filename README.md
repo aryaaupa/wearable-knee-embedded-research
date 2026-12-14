@@ -6,6 +6,8 @@ Research software for developing an embedded-systems paper on sparse wearable kn
 
 ## Current status
 
+The requested journal is now **Nature Biotechnology**. The [journal-specific assessment](submission/nature_biotechnology/READINESS_ASSESSMENT.md), [PDF assessment](submission/nature_biotechnology/ASSESSMENT_REPORT.pdf) and [verified checklist](submission/nature_biotechnology/SUBMISSION_CHECKLIST.md) record the current requirements and scientific blockers. **This is not a submission-ready manuscript.** A new biotechnology-relevant capability and independent biomechanical validation have not been demonstrated; the attached research protocol does not restore the missing original manuscript. No submission or editor contact has been made.
+
 The available embedded extension is uploaded to this public repository with the user's explicit approval. GitHub-hosted CI verifies the host tests and Cortex-M0+/M4 cross-compilation; this badge indicates software checks, not scientific or clinical validation.
 
 The previous feasibility archive is absent from this new cloud workspace. See [ARCHIVE_RECOVERY.md](ARCHIVE_RECOVERY.md). Its PDFs, bibliography and prior results are **not yet restored or uploaded**. The importer will preserve them under `research_checkpoint/` once the exact ZIP is available.

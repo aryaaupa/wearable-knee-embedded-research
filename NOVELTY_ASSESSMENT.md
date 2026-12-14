@@ -1,0 +1,11 @@
+# Continuation novelty assessment — 14 December 2026
+
+This is a newly written continuation assessment, not a recovered copy of the original missing checkpoint. The currently requested journal is Nature Biotechnology. **Novelty and scientific-readiness gates have not passed.**
+
+The available mean/conditional-variance arithmetic and target compilation do not establish a new theorem, estimator or biotechnology capability. Exact source hashes match recorded code verification, which validates traceability and implementation evidence only. Formal inertial-chain observability and physics-aware sparse reconstruction have direct precedents, and sparse gait kinematic/kinetic configuration comparisons also predate this project. See submission/nature_biotechnology/comparators/COMPARISON.md for the targeted sources and their evidentiary scope. This is not a comprehensive full-text literature review or a proof that no new contribution is possible.
+
+A candidate gap would need to show that a defined biomechanically relevant inference becomes possible or substantially more reliable under a specified sensing/calibration constraint, with independent reference evidence and a fair simple baseline. A novel-sounding combination of physics, uncertainty, wearables and microcontrollers is insufficient. An effect supplied by a prior or imposed calibration distribution must not be described as new measurement information.
+
+The journal includes computational biology, so no new wet-lab or clinical-trial requirement is invented. However, the current project has not established the significance or generality needed for a biotechnology Article. A prospective software/core resource claim or conditional calibration example remains a research-development result, not a completed orthopedic or clinical advance.
+
+Large-scale confirmatory analysis should not begin merely to produce figures under the new journal name. First establish a specific original question, valid target/reference pairing and frozen analysis plan. Public-data discovery/preflight, exact numerical verification and reporting audits are appropriate now. The current assessment and scientific prerequisites are in submission/nature_biotechnology/; no acceptance probability or editorial decision is asserted.
