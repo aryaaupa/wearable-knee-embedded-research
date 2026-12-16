@@ -1,0 +1,72 @@
+[
+  {
+    "subject": "P01",
+    "samples": 138,
+    "norm_correlation_zero_lag": 0.405425633892798,
+    "descriptive_native_to_rad_s_scale": 0.013987268206144448,
+    "status": "post-analysis diagnostic, not calibration or test-data correction"
+  },
+  {
+    "subject": "P02",
+    "samples": 137,
+    "norm_correlation_zero_lag": -0.03601756382282946,
+    "descriptive_native_to_rad_s_scale": 0.012081795238001253,
+    "status": "post-analysis diagnostic, not calibration or test-data correction"
+  },
+  {
+    "subject": "P03",
+    "samples": 113,
+    "norm_correlation_zero_lag": 0.11942978168092105,
+    "descriptive_native_to_rad_s_scale": 0.012623033855254292,
+    "status": "post-analysis diagnostic, not calibration or test-data correction"
+  },
+  {
+    "subject": "P04",
+    "samples": 115,
+    "norm_correlation_zero_lag": 0.16761106681999335,
+    "descriptive_native_to_rad_s_scale": 0.011612156305967182,
+    "status": "post-analysis diagnostic, not calibration or test-data correction"
+  },
+  {
+    "subject": "P05",
+    "samples": 146,
+    "norm_correlation_zero_lag": -0.05056068651319486,
+    "descriptive_native_to_rad_s_scale": 0.01150156127871519,
+    "status": "post-analysis diagnostic, not calibration or test-data correction"
+  },
+  {
+    "subject": "P06",
+    "samples": 104,
+    "norm_correlation_zero_lag": 0.2362647590507539,
+    "descriptive_native_to_rad_s_scale": 0.01235498894006014,
+    "status": "post-analysis diagnostic, not calibration or test-data correction"
+  },
+  {
+    "subject": "P07",
+    "samples": 115,
+    "norm_correlation_zero_lag": -0.2701101561665736,
+    "descriptive_native_to_rad_s_scale": 0.011826165556719115,
+    "status": "post-analysis diagnostic, not calibration or test-data correction"
+  },
+  {
+    "subject": "P08",
+    "samples": 139,
+    "norm_correlation_zero_lag": 0.18843300160209134,
+    "descriptive_native_to_rad_s_scale": 0.013122355442961187,
+    "status": "post-analysis diagnostic, not calibration or test-data correction"
+  },
+  {
+    "subject": "P09",
+    "samples": 118,
+    "norm_correlation_zero_lag": 0.04944735529687283,
+    "descriptive_native_to_rad_s_scale": 0.01169649024643148,
+    "status": "post-analysis diagnostic, not calibration or test-data correction"
+  },
+  {
+    "subject": "P10",
+    "samples": 115,
+    "norm_correlation_zero_lag": 0.04363680719340327,
+    "descriptive_native_to_rad_s_scale": 0.011648007873293054,
+    "status": "post-analysis diagnostic, not calibration or test-data correction"
+  }
+]

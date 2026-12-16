@@ -1,0 +1,10 @@
+{
+  "hashes_verified": 60,
+  "synthetic_arithmetic_inputs": 2048,
+  "max_C_vs_standardized_float64_error": [
+    3.445733853624233e-05,
+    2.0614096130078252e-07
+  ],
+  "clinical_validity_checked": false,
+  "board_execution": false
+}

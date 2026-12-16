@@ -1,0 +1,253 @@
+{
+  "files": [
+    {
+      "id": 26706893,
+      "name": "V_120_f_60.mat",
+      "size": 8039014,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/26706893",
+      "supplied_md5": "74a39d78855032f2940534f77ede6516",
+      "computed_md5": "74a39d78855032f2940534f77ede6516",
+      "mimetype": "application/octet-stream"
+    },
+    {
+      "id": 26706896,
+      "name": "V_120_f_110.mat",
+      "size": 8138855,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/26706896",
+      "supplied_md5": "3db5059b371ae91852974a957008940c",
+      "computed_md5": "3db5059b371ae91852974a957008940c",
+      "mimetype": "application/octet-stream"
+    },
+    {
+      "id": 26706899,
+      "name": "V_120_m_60.mat",
+      "size": 8028905,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/26706899",
+      "supplied_md5": "51712eb760d7d60bb36007d7ac8af4a7",
+      "computed_md5": "51712eb760d7d60bb36007d7ac8af4a7",
+      "mimetype": "application/octet-stream"
+    },
+    {
+      "id": 26706902,
+      "name": "V_120_m_110.mat",
+      "size": 7873319,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/26706902",
+      "supplied_md5": "6d63965217587fe647c6d5bb957ddd1b",
+      "computed_md5": "6d63965217587fe647c6d5bb957ddd1b",
+      "mimetype": "application/octet-stream"
+    },
+    {
+      "id": 26706905,
+      "name": "V_120_s_60.mat",
+      "size": 7959238,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/26706905",
+      "supplied_md5": "ba401dbfb8b5c3dac2359eeafe83e163",
+      "computed_md5": "ba401dbfb8b5c3dac2359eeafe83e163",
+      "mimetype": "application/octet-stream"
+    },
+    {
+      "id": 26706908,
+      "name": "V_120_s_110.mat",
+      "size": 8027451,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/26706908",
+      "supplied_md5": "26efc5783a6ef9a15fa760eef53cc72f",
+      "computed_md5": "26efc5783a6ef9a15fa760eef53cc72f",
+      "mimetype": "application/octet-stream"
+    },
+    {
+      "id": 26706911,
+      "name": "V_15_f_60.mat",
+      "size": 1540988,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/26706911",
+      "supplied_md5": "d68fd6e5fbbf56fcd1a68a48a5c44adf",
+      "computed_md5": "d68fd6e5fbbf56fcd1a68a48a5c44adf",
+      "mimetype": "application/octet-stream"
+    },
+    {
+      "id": 26706914,
+      "name": "V_15_f_110.mat",
+      "size": 1318606,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/26706914",
+      "supplied_md5": "137047d0e92706f33ba4deae8ca9fdd4",
+      "computed_md5": "137047d0e92706f33ba4deae8ca9fdd4",
+      "mimetype": "application/octet-stream"
+    },
+    {
+      "id": 26706917,
+      "name": "V_15_m_60.mat",
+      "size": 1760965,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/26706917",
+      "supplied_md5": "7a09e32921b34324433c5ed62a1970ec",
+      "computed_md5": "7a09e32921b34324433c5ed62a1970ec",
+      "mimetype": "application/octet-stream"
+    },
+    {
+      "id": 26706920,
+      "name": "V_15_m_110.mat",
+      "size": 1961743,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/26706920",
+      "supplied_md5": "6337a9e2ba271e8af96d45ef7955dc0c",
+      "computed_md5": "6337a9e2ba271e8af96d45ef7955dc0c",
+      "mimetype": "application/octet-stream"
+    },
+    {
+      "id": 26706923,
+      "name": "V_15_s_60.mat",
+      "size": 1579648,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/26706923",
+      "supplied_md5": "31a66d63588f7e5d13fe47ef2bf83671",
+      "computed_md5": "31a66d63588f7e5d13fe47ef2bf83671",
+      "mimetype": "application/octet-stream"
+    },
+    {
+      "id": 26706926,
+      "name": "V_15_s_110.mat",
+      "size": 1172473,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/26706926",
+      "supplied_md5": "d880cf610415c7feba65866b6661692b",
+      "computed_md5": "d880cf610415c7feba65866b6661692b",
+      "mimetype": "application/octet-stream"
+    },
+    {
+      "id": 26706929,
+      "name": "V_30_f_60.mat",
+      "size": 2345198,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/26706929",
+      "supplied_md5": "d502b6f1105579c01abf9a2540d36781",
+      "computed_md5": "d502b6f1105579c01abf9a2540d36781",
+      "mimetype": "application/octet-stream"
+    },
+    {
+      "id": 26706932,
+      "name": "V_30_f_110.mat",
+      "size": 2702063,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/26706932",
+      "supplied_md5": "78c6cd02b4894486783aa2db893fc1bf",
+      "computed_md5": "78c6cd02b4894486783aa2db893fc1bf",
+      "mimetype": "application/octet-stream"
+    },
+    {
+      "id": 26706935,
+      "name": "V_30_m_60.mat",
+      "size": 2174930,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/26706935",
+      "supplied_md5": "9de53081d973c776cfc031ea640438ca",
+      "computed_md5": "9de53081d973c776cfc031ea640438ca",
+      "mimetype": "application/octet-stream"
+    },
+    {
+      "id": 26706938,
+      "name": "V_30_m_110.mat",
+      "size": 2198784,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/26706938",
+      "supplied_md5": "c882cae2331d4bcc7cbd7adfd21d6fa5",
+      "computed_md5": "c882cae2331d4bcc7cbd7adfd21d6fa5",
+      "mimetype": "application/octet-stream"
+    },
+    {
+      "id": 26706941,
+      "name": "V_30_s_60.mat",
+      "size": 2360373,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/26706941",
+      "supplied_md5": "e67a7310717318d30b01c607560d914a",
+      "computed_md5": "e67a7310717318d30b01c607560d914a",
+      "mimetype": "application/octet-stream"
+    },
+    {
+      "id": 26706944,
+      "name": "V_30_s_110.mat",
+      "size": 2264366,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/26706944",
+      "supplied_md5": "b182c4290faa80786f85f035e49f7e4f",
+      "computed_md5": "b182c4290faa80786f85f035e49f7e4f",
+      "mimetype": "application/octet-stream"
+    }
+  ],
+  "folder_structure": {},
+  "authors": [
+    {
+      "id": 7900892,
+      "full_name": "Ive Weygers",
+      "first_name": "Ive",
+      "last_name": "Weygers",
+      "is_active": true,
+      "url_name": "Ive_Weygers",
+      "orcid_id": "0000-0001-9858-1293"
+    }
+  ],
+  "custom_fields": [],
+  "figshare_url": "https://figshare.com/articles/dataset/Vertical_plane_movements/14170700",
+  "download_disabled": false,
+  "description": "Dynamic cadaveric movements in a vertical movement plane",
+  "funding": null,
+  "funding_list": [],
+  "version": 1,
+  "status": "public",
+  "size": 71446919,
+  "created_date": "2021-03-05T21:30:15Z",
+  "modified_date": "2021-03-05T21:30:18Z",
+  "is_public": true,
+  "is_confidential": false,
+  "is_metadata_record": false,
+  "confidential_reason": "",
+  "metadata_reason": "",
+  "license": {
+    "value": null,
+    "name": null,
+    "url": null
+  },
+  "tags": [
+    "biomechanics, general",
+    "Biomechanics"
+  ],
+  "keywords": [
+    "biomechanics, general",
+    "Biomechanics"
+  ],
+  "categories": [],
+  "references": [],
+  "has_linked_file": false,
+  "citation": "Weygers, Ive (2021). Vertical plane movements. figshare. Dataset. https://doi.org/10.6084/m9.figshare.14170700.v1",
+  "related_materials": [],
+  "is_embargoed": false,
+  "embargo_date": null,
+  "embargo_type": "file",
+  "embargo_title": "",
+  "embargo_reason": "",
+  "embargo_options": [],
+  "id": 14170700,
+  "title": "Vertical plane movements",
+  "doi": "10.6084/m9.figshare.14170700.v1",
+  "handle": "",
+  "url": "https://api.figshare.com/v2/articles/14170700",
+  "published_date": "2021-03-05T21:30:15Z",
+  "thumb": "",
+  "defined_type": 3,
+  "defined_type_name": "dataset",
+  "group_id": null,
+  "url_private_api": "https://api.figshare.com/v2/account/articles/14170700",
+  "url_public_api": "https://api.figshare.com/v2/articles/14170700",
+  "url_private_html": "https://figshare.com/account/articles/14170700",
+  "url_public_html": "https://figshare.com/articles/dataset/Vertical_plane_movements/14170700",
+  "timeline": {},
+  "resource_title": null,
+  "resource_doi": null
+}

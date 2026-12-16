@@ -1,0 +1,52 @@
+[
+  {
+    "subject": "P01",
+    "available_cycles": 42,
+    "included_cycles": 42
+  },
+  {
+    "subject": "P02",
+    "available_cycles": 45,
+    "included_cycles": 45
+  },
+  {
+    "subject": "P03",
+    "available_cycles": 45,
+    "included_cycles": 45
+  },
+  {
+    "subject": "P04",
+    "available_cycles": 42,
+    "included_cycles": 42
+  },
+  {
+    "subject": "P05",
+    "available_cycles": 45,
+    "included_cycles": 45
+  },
+  {
+    "subject": "P06",
+    "available_cycles": 45,
+    "included_cycles": 45
+  },
+  {
+    "subject": "P07",
+    "available_cycles": 45,
+    "included_cycles": 45
+  },
+  {
+    "subject": "P08",
+    "available_cycles": 45,
+    "included_cycles": 45
+  },
+  {
+    "subject": "P09",
+    "available_cycles": 45,
+    "included_cycles": 45
+  },
+  {
+    "subject": "P10",
+    "available_cycles": 45,
+    "included_cycles": 45
+  }
+]

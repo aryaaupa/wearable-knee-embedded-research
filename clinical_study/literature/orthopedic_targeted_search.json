@@ -1,0 +1,32 @@
+[
+  {
+    "query": "\"functional anatomy\"[Title] AND \"anterior cruciate\"[Title]",
+    "count": "4",
+    "ids": [
+      "3968118",
+      "2005151",
+      "420384"
+    ]
+  },
+  {
+    "query": "\"Combined knee loading states\"[Title]",
+    "count": "0",
+    "ids": []
+  },
+  {
+    "query": "\"neuromuscular training\"[Title] AND \"anterior cruciate ligament\"[Title] AND \"meta-analysis\"[Title]",
+    "count": "5",
+    "ids": [
+      "23182020",
+      "25452612",
+      "19760399"
+    ]
+  },
+  {
+    "query": "\"hamstrings\"[Title] AND \"quadriceps\"[Title] AND \"anterior cruciate ligament\"[Title] AND \"forces\"[Title]",
+    "count": "1",
+    "ids": [
+      "2293634"
+    ]
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "key": "invitro",
+    "bytes": 382637,
+    "links": [
+      {
+        "href": "https://doi.org/10.6084/m9.figshare.14987013",
+        "label": "https://doi.org/10.6084/m9.figshare.14987013"
+      },
+      {
+        "href": "https://doi.org/10.6084/m9.figshare.c.5328773",
+        "label": "https://doi.org/10.6084/m9.figshare.c.5328773"
+      },
+      {
+        "href": "https://github.com/IveW/IS2B",
+        "label": "https://github.com/IveW/IS2B"
+      },
+      {
+        "href": "https://github.com/IveW/IS2B",
+        "label": "https://github.com/IveW/IS2B"
+      },
+      {
+        "href": "https://doi.org/10.6084/m9.figshare.c.5328773",
+        "label": "https://doi.org/10.6084/m9.figshare.c.5328773"
+      }
+    ]
+  },
+  {
+    "key": "grouvel",
+    "bytes": 357769,
+    "links": [
+      {
+        "href": "http://biomechanical-toolkit.github.io/",
+        "label": "http://biomechanical-toolkit.github.io/"
+      },
+      {
+        "href": "http://biomechanical-toolkit.github.io/",
+        "label": "http://biomechanical-toolkit.github.io/"
+      },
+      {
+        "href": "http://biomechanical-toolkit.github.io/",
+        "label": "http://biomechanical-toolkit.github.io/"
+      },
+      {
+        "href": "https://github.com/Biomechanical-ToolKit/BTKCore",
+        "label": "https://github.com/Biomechanical-ToolKit/BTKCore"
+      }
+    ]
+  },
+  {
+    "key": "emgimu",
+    "bytes": 369562,
+    "links": [
+      {
+        "href": "https://doi.org/10.6084/m9.figshare.22227337.v2",
+        "label": "https://doi.org/10.6084/m9.figshare.22227337.v2"
+      }
+    ]
+  },
+  {
+    "key": "multisensor",
+    "bytes": 324633,
+    "links": [
+      {
+        "href": "https://github.com/geisekss/motion_capture_analysis",
+        "label": "https://github.com/geisekss/motion_capture_analysis"
+      },
+      {
+        "href": "https://doi.org/10.6084/m9.figshare.14727231",
+        "label": "https://doi.org/10.6084/m9.figshare.14727231"
+      }
+    ]
+  }
+]

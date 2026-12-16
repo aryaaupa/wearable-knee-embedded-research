@@ -1,3 +1,5 @@
+> Updated 16 December 2026: a newly executed manuscript/data-analysis working draft is now available in [clinical_study](../../clinical_study/README.md). The files in this folder retain the earlier 14 December journal-policy audit; use the new [checklist](../../clinical_study/manuscript/submission_checklist.md) and [critical prerequisites](../../HUMAN_REVIEW_REQUIRED.md) for the current scientific status. No submission readiness is asserted.
+
 # Nature Biotechnology assessment and preparation
 
 **Decision: not ready for an honest Nature Biotechnology submission.** This folder contains the executed journal/claim audit and preparation materials, not a completed original research manuscript. The current engineering pilot has not demonstrated a new biotechnology capability, independent biomechanical validity or a substantive advance over prior approaches. The previous manuscript archive remains missing. The newly attached text is the research protocol, not that archive.

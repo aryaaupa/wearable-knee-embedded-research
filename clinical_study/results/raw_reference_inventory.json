@@ -1,0 +1,72 @@
+[
+  {
+    "subject": "P01",
+    "raw_trc_files": 76,
+    "ik_files": 78,
+    "id_files": 78,
+    "note": "Counts do not establish trial-level completeness. Archived source checksum retained; cache may be re-downloaded."
+  },
+  {
+    "subject": "P02",
+    "raw_trc_files": 83,
+    "ik_files": 81,
+    "id_files": 61,
+    "note": "Counts do not establish trial-level completeness. Archived source checksum retained; cache may be re-downloaded."
+  },
+  {
+    "subject": "P03",
+    "raw_trc_files": 86,
+    "ik_files": 81,
+    "id_files": 81,
+    "note": "Counts do not establish trial-level completeness. Archived source checksum retained; cache may be re-downloaded."
+  },
+  {
+    "subject": "P04",
+    "raw_trc_files": 82,
+    "ik_files": 78,
+    "id_files": 78,
+    "note": "Counts do not establish trial-level completeness. Archived source checksum retained; cache may be re-downloaded."
+  },
+  {
+    "subject": "P05",
+    "raw_trc_files": 85,
+    "ik_files": 81,
+    "id_files": 81,
+    "note": "Counts do not establish trial-level completeness. Archived source checksum retained; cache may be re-downloaded."
+  },
+  {
+    "subject": "P06",
+    "raw_trc_files": 85,
+    "ik_files": 81,
+    "id_files": 80,
+    "note": "Counts do not establish trial-level completeness. Archived source checksum retained; cache may be re-downloaded."
+  },
+  {
+    "subject": "P07",
+    "raw_trc_files": 85,
+    "ik_files": 81,
+    "id_files": 81,
+    "note": "Counts do not establish trial-level completeness. Archived source checksum retained; cache may be re-downloaded."
+  },
+  {
+    "subject": "P08",
+    "raw_trc_files": 85,
+    "ik_files": 81,
+    "id_files": 81,
+    "note": "Counts do not establish trial-level completeness. Archived source checksum retained; cache may be re-downloaded."
+  },
+  {
+    "subject": "P09",
+    "raw_trc_files": 85,
+    "ik_files": 81,
+    "id_files": 81,
+    "note": "Counts do not establish trial-level completeness. Archived source checksum retained; cache may be re-downloaded."
+  },
+  {
+    "subject": "P10",
+    "raw_trc_files": 85,
+    "ik_files": 81,
+    "id_files": 81,
+    "note": "Counts do not establish trial-level completeness. Archived source checksum retained; cache may be re-downloaded."
+  }
+]

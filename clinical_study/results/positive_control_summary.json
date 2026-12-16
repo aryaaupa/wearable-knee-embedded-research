@@ -1,0 +1,50 @@
+{
+  "protocol_status": "Post-primary diagnostic, not confirmatory study",
+  "participants": 25,
+  "included_trials": 491,
+  "excluded_trials": [
+    {
+      "trial": "capture_user01_day2_0005_qtm_walk.mat",
+      "reason": "Array lengths differ"
+    },
+    {
+      "trial": "capture_user05_day1_0008_qtm_walk.mat",
+      "reason": "Array lengths differ"
+    },
+    {
+      "trial": "capture_user05_day1_0009_qtm_walk.mat",
+      "reason": "Array lengths differ"
+    },
+    {
+      "trial": "capture_user16_day2_0005_qtm_walk.mat",
+      "reason": "Array lengths differ"
+    },
+    {
+      "trial": "capture_user19_day2_0001_qtm_walk.mat",
+      "reason": "Array lengths differ"
+    },
+    {
+      "trial": "capture_user24_day2_0002_qtm_walk.mat",
+      "reason": "Array lengths differ"
+    },
+    {
+      "trial": "capture_user26_day2_0002_qtm_walk.mat",
+      "reason": "Array lengths differ"
+    },
+    {
+      "trial": "capture_user30_day2_0010_qtm_walk.mat",
+      "reason": "Array lengths differ"
+    }
+  ],
+  "participant_mean_correlation": {
+    "mean": 0.9049087230301913,
+    "ci_low": 0.893479449855344,
+    "ci_high": 0.9162189965590876,
+    "unit": "participant",
+    "n": 25
+  },
+  "median_trial_correlation": 0.9153503774805773,
+  "min_trial_correlation": 0.2344810968673883,
+  "max_trial_correlation": 0.9769021781041625,
+  "scope": "Independent positive control for mathematical/marker signal comparison. Different sensors/protocol. Correlation is not absolute agreement, diagnostic accuracy or external validation of the fitted knee model."
+}

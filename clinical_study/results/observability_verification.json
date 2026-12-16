@@ -1,0 +1,13 @@
+{
+  "model": "Planar gravity + gyro, independent unknown segment drives; ideal sensor frames known",
+  "random_states": 100,
+  "finite_difference_max_absolute_error": 1.399284244030241e-09,
+  "state_dimension": 4,
+  "shank_only_rank": 2,
+  "dual_segment_rank": 4,
+  "counterexample_knee_angle_separation_deg": 20,
+  "counterexample_measurement_difference": 0.0,
+  "deterministic_worst_case_error_lower_bound_deg": 10,
+  "net_torque_cocontraction_null_residual": 0.0,
+  "scope": "Restricted kinematic measurement model. Does not prove unobservability for all assumed dynamics or all IMU trajectories; no ACL force predicted."
+}

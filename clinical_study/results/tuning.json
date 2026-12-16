@@ -1,0 +1,1902 @@
+[
+  {
+    "experiment": "primary",
+    "subject": 1,
+    "target": "flexion_deg",
+    "method": "mean",
+    "alpha": null
+  },
+  {
+    "experiment": "primary",
+    "subject": 1,
+    "target": "net_torque_Nm_kg",
+    "method": "mean",
+    "alpha": null
+  },
+  {
+    "experiment": "primary",
+    "subject": 1,
+    "target": "flexion_deg",
+    "method": "ridge",
+    "alpha": 1000.0,
+    "training_samples": 22793
+  },
+  {
+    "experiment": "primary",
+    "subject": 1,
+    "target": "net_torque_Nm_kg",
+    "method": "ridge",
+    "alpha": 1000.0,
+    "training_samples": 22793
+  },
+  {
+    "experiment": "primary",
+    "subject": 1,
+    "target": "flexion_deg",
+    "method": "boosting",
+    "alpha": null,
+    "training_samples": 22793
+  },
+  {
+    "experiment": "primary",
+    "subject": 1,
+    "target": "net_torque_Nm_kg",
+    "method": "boosting",
+    "alpha": null,
+    "training_samples": 22793
+  },
+  {
+    "experiment": "primary",
+    "subject": 2,
+    "target": "flexion_deg",
+    "method": "mean",
+    "alpha": null
+  },
+  {
+    "experiment": "primary",
+    "subject": 2,
+    "target": "net_torque_Nm_kg",
+    "method": "mean",
+    "alpha": null
+  },
+  {
+    "experiment": "primary",
+    "subject": 2,
+    "target": "flexion_deg",
+    "method": "ridge",
+    "alpha": 1000.0,
+    "training_samples": 22525
+  },
+  {
+    "experiment": "primary",
+    "subject": 2,
+    "target": "net_torque_Nm_kg",
+    "method": "ridge",
+    "alpha": 1000.0,
+    "training_samples": 22525
+  },
+  {
+    "experiment": "primary",
+    "subject": 2,
+    "target": "flexion_deg",
+    "method": "boosting",
+    "alpha": null,
+    "training_samples": 22525
+  },
+  {
+    "experiment": "primary",
+    "subject": 2,
+    "target": "net_torque_Nm_kg",
+    "method": "boosting",
+    "alpha": null,
+    "training_samples": 22525
+  },
+  {
+    "experiment": "primary",
+    "subject": 3,
+    "target": "flexion_deg",
+    "method": "mean",
+    "alpha": null
+  },
+  {
+    "experiment": "primary",
+    "subject": 3,
+    "target": "net_torque_Nm_kg",
+    "method": "mean",
+    "alpha": null
+  },
+  {
+    "experiment": "primary",
+    "subject": 3,
+    "target": "flexion_deg",
+    "method": "ridge",
+    "alpha": 1000.0,
+    "training_samples": 22437
+  },
+  {
+    "experiment": "primary",
+    "subject": 3,
+    "target": "net_torque_Nm_kg",
+    "method": "ridge",
+    "alpha": 1000.0,
+    "training_samples": 22437
+  },
+  {
+    "experiment": "primary",
+    "subject": 3,
+    "target": "flexion_deg",
+    "method": "boosting",
+    "alpha": null,
+    "training_samples": 22437
+  },
+  {
+    "experiment": "primary",
+    "subject": 3,
+    "target": "net_torque_Nm_kg",
+    "method": "boosting",
+    "alpha": null,
+    "training_samples": 22437
+  },
+  {
+    "experiment": "primary",
+    "subject": 4,
+    "target": "flexion_deg",
+    "method": "mean",
+    "alpha": null
+  },
+  {
+    "experiment": "primary",
+    "subject": 4,
+    "target": "net_torque_Nm_kg",
+    "method": "mean",
+    "alpha": null
+  },
+  {
+    "experiment": "primary",
+    "subject": 4,
+    "target": "flexion_deg",
+    "method": "ridge",
+    "alpha": 1000.0,
+    "training_samples": 23216
+  },
+  {
+    "experiment": "primary",
+    "subject": 4,
+    "target": "net_torque_Nm_kg",
+    "method": "ridge",
+    "alpha": 1000.0,
+    "training_samples": 23216
+  },
+  {
+    "experiment": "primary",
+    "subject": 4,
+    "target": "flexion_deg",
+    "method": "boosting",
+    "alpha": null,
+    "training_samples": 23216
+  },
+  {
+    "experiment": "primary",
+    "subject": 4,
+    "target": "net_torque_Nm_kg",
+    "method": "boosting",
+    "alpha": null,
+    "training_samples": 23216
+  },
+  {
+    "experiment": "primary",
+    "subject": 5,
+    "target": "flexion_deg",
+    "method": "mean",
+    "alpha": null
+  },
+  {
+    "experiment": "primary",
+    "subject": 5,
+    "target": "net_torque_Nm_kg",
+    "method": "mean",
+    "alpha": null
+  },
+  {
+    "experiment": "primary",
+    "subject": 5,
+    "target": "flexion_deg",
+    "method": "ridge",
+    "alpha": 10.0,
+    "training_samples": 22316
+  },
+  {
+    "experiment": "primary",
+    "subject": 5,
+    "target": "net_torque_Nm_kg",
+    "method": "ridge",
+    "alpha": 1000.0,
+    "training_samples": 22316
+  },
+  {
+    "experiment": "primary",
+    "subject": 5,
+    "target": "flexion_deg",
+    "method": "boosting",
+    "alpha": null,
+    "training_samples": 22316
+  },
+  {
+    "experiment": "primary",
+    "subject": 5,
+    "target": "net_torque_Nm_kg",
+    "method": "boosting",
+    "alpha": null,
+    "training_samples": 22316
+  },
+  {
+    "experiment": "primary",
+    "subject": 6,
+    "target": "flexion_deg",
+    "method": "mean",
+    "alpha": null
+  },
+  {
+    "experiment": "primary",
+    "subject": 6,
+    "target": "net_torque_Nm_kg",
+    "method": "mean",
+    "alpha": null
+  },
+  {
+    "experiment": "primary",
+    "subject": 6,
+    "target": "flexion_deg",
+    "method": "ridge",
+    "alpha": 1000.0,
+    "training_samples": 23055
+  },
+  {
+    "experiment": "primary",
+    "subject": 6,
+    "target": "net_torque_Nm_kg",
+    "method": "ridge",
+    "alpha": 1000.0,
+    "training_samples": 23055
+  },
+  {
+    "experiment": "primary",
+    "subject": 6,
+    "target": "flexion_deg",
+    "method": "boosting",
+    "alpha": null,
+    "training_samples": 23055
+  },
+  {
+    "experiment": "primary",
+    "subject": 6,
+    "target": "net_torque_Nm_kg",
+    "method": "boosting",
+    "alpha": null,
+    "training_samples": 23055
+  },
+  {
+    "experiment": "primary",
+    "subject": 7,
+    "target": "flexion_deg",
+    "method": "mean",
+    "alpha": null
+  },
+  {
+    "experiment": "primary",
+    "subject": 7,
+    "target": "net_torque_Nm_kg",
+    "method": "mean",
+    "alpha": null
+  },
+  {
+    "experiment": "primary",
+    "subject": 7,
+    "target": "flexion_deg",
+    "method": "ridge",
+    "alpha": 1000.0,
+    "training_samples": 22704
+  },
+  {
+    "experiment": "primary",
+    "subject": 7,
+    "target": "net_torque_Nm_kg",
+    "method": "ridge",
+    "alpha": 1000.0,
+    "training_samples": 22704
+  },
+  {
+    "experiment": "primary",
+    "subject": 7,
+    "target": "flexion_deg",
+    "method": "boosting",
+    "alpha": null,
+    "training_samples": 22704
+  },
+  {
+    "experiment": "primary",
+    "subject": 7,
+    "target": "net_torque_Nm_kg",
+    "method": "boosting",
+    "alpha": null,
+    "training_samples": 22704
+  },
+  {
+    "experiment": "primary",
+    "subject": 8,
+    "target": "flexion_deg",
+    "method": "mean",
+    "alpha": null
+  },
+  {
+    "experiment": "primary",
+    "subject": 8,
+    "target": "net_torque_Nm_kg",
+    "method": "mean",
+    "alpha": null
+  },
+  {
+    "experiment": "primary",
+    "subject": 8,
+    "target": "flexion_deg",
+    "method": "ridge",
+    "alpha": 1000.0,
+    "training_samples": 22511
+  },
+  {
+    "experiment": "primary",
+    "subject": 8,
+    "target": "net_torque_Nm_kg",
+    "method": "ridge",
+    "alpha": 1000.0,
+    "training_samples": 22511
+  },
+  {
+    "experiment": "primary",
+    "subject": 8,
+    "target": "flexion_deg",
+    "method": "boosting",
+    "alpha": null,
+    "training_samples": 22511
+  },
+  {
+    "experiment": "primary",
+    "subject": 8,
+    "target": "net_torque_Nm_kg",
+    "method": "boosting",
+    "alpha": null,
+    "training_samples": 22511
+  },
+  {
+    "experiment": "primary",
+    "subject": 9,
+    "target": "flexion_deg",
+    "method": "mean",
+    "alpha": null
+  },
+  {
+    "experiment": "primary",
+    "subject": 9,
+    "target": "net_torque_Nm_kg",
+    "method": "mean",
+    "alpha": null
+  },
+  {
+    "experiment": "primary",
+    "subject": 9,
+    "target": "flexion_deg",
+    "method": "ridge",
+    "alpha": 1000.0,
+    "training_samples": 23168
+  },
+  {
+    "experiment": "primary",
+    "subject": 9,
+    "target": "net_torque_Nm_kg",
+    "method": "ridge",
+    "alpha": 1000.0,
+    "training_samples": 23168
+  },
+  {
+    "experiment": "primary",
+    "subject": 9,
+    "target": "flexion_deg",
+    "method": "boosting",
+    "alpha": null,
+    "training_samples": 23168
+  },
+  {
+    "experiment": "primary",
+    "subject": 9,
+    "target": "net_torque_Nm_kg",
+    "method": "boosting",
+    "alpha": null,
+    "training_samples": 23168
+  },
+  {
+    "experiment": "primary",
+    "subject": 10,
+    "target": "flexion_deg",
+    "method": "mean",
+    "alpha": null
+  },
+  {
+    "experiment": "primary",
+    "subject": 10,
+    "target": "net_torque_Nm_kg",
+    "method": "mean",
+    "alpha": null
+  },
+  {
+    "experiment": "primary",
+    "subject": 10,
+    "target": "flexion_deg",
+    "method": "ridge",
+    "alpha": 1000.0,
+    "training_samples": 23119
+  },
+  {
+    "experiment": "primary",
+    "subject": 10,
+    "target": "net_torque_Nm_kg",
+    "method": "ridge",
+    "alpha": 1000.0,
+    "training_samples": 23119
+  },
+  {
+    "experiment": "primary",
+    "subject": 10,
+    "target": "flexion_deg",
+    "method": "boosting",
+    "alpha": null,
+    "training_samples": 23119
+  },
+  {
+    "experiment": "primary",
+    "subject": 10,
+    "target": "net_torque_Nm_kg",
+    "method": "boosting",
+    "alpha": null,
+    "training_samples": 23119
+  },
+  {
+    "experiment": "grid",
+    "subject": 1,
+    "target": "flexion_deg",
+    "rate": 25,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 11529
+  },
+  {
+    "experiment": "grid",
+    "subject": 1,
+    "target": "net_torque_Nm_kg",
+    "rate": 25,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 11529
+  },
+  {
+    "experiment": "grid",
+    "subject": 2,
+    "target": "flexion_deg",
+    "rate": 25,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 11393
+  },
+  {
+    "experiment": "grid",
+    "subject": 2,
+    "target": "net_torque_Nm_kg",
+    "rate": 25,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 11393
+  },
+  {
+    "experiment": "grid",
+    "subject": 3,
+    "target": "flexion_deg",
+    "rate": 25,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 11345
+  },
+  {
+    "experiment": "grid",
+    "subject": 3,
+    "target": "net_torque_Nm_kg",
+    "rate": 25,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 11345
+  },
+  {
+    "experiment": "grid",
+    "subject": 4,
+    "target": "flexion_deg",
+    "rate": 25,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 11742
+  },
+  {
+    "experiment": "grid",
+    "subject": 4,
+    "target": "net_torque_Nm_kg",
+    "rate": 25,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 11742
+  },
+  {
+    "experiment": "grid",
+    "subject": 5,
+    "target": "flexion_deg",
+    "rate": 25,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 11249
+  },
+  {
+    "experiment": "grid",
+    "subject": 5,
+    "target": "net_torque_Nm_kg",
+    "rate": 25,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 11249
+  },
+  {
+    "experiment": "grid",
+    "subject": 6,
+    "target": "flexion_deg",
+    "rate": 25,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 11660
+  },
+  {
+    "experiment": "grid",
+    "subject": 6,
+    "target": "net_torque_Nm_kg",
+    "rate": 25,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 11660
+  },
+  {
+    "experiment": "grid",
+    "subject": 7,
+    "target": "flexion_deg",
+    "rate": 25,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 11483
+  },
+  {
+    "experiment": "grid",
+    "subject": 7,
+    "target": "net_torque_Nm_kg",
+    "rate": 25,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 11483
+  },
+  {
+    "experiment": "grid",
+    "subject": 8,
+    "target": "flexion_deg",
+    "rate": 25,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 11385
+  },
+  {
+    "experiment": "grid",
+    "subject": 8,
+    "target": "net_torque_Nm_kg",
+    "rate": 25,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 11385
+  },
+  {
+    "experiment": "grid",
+    "subject": 9,
+    "target": "flexion_deg",
+    "rate": 25,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 11713
+  },
+  {
+    "experiment": "grid",
+    "subject": 9,
+    "target": "net_torque_Nm_kg",
+    "rate": 25,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 11713
+  },
+  {
+    "experiment": "grid",
+    "subject": 10,
+    "target": "flexion_deg",
+    "rate": 25,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 11692
+  },
+  {
+    "experiment": "grid",
+    "subject": 10,
+    "target": "net_torque_Nm_kg",
+    "rate": 25,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 11692
+  },
+  {
+    "experiment": "grid",
+    "subject": 1,
+    "target": "flexion_deg",
+    "rate": 25,
+    "config": "gyro",
+    "alpha": 1000.0,
+    "training_samples": 11529
+  },
+  {
+    "experiment": "grid",
+    "subject": 1,
+    "target": "net_torque_Nm_kg",
+    "rate": 25,
+    "config": "gyro",
+    "alpha": 10.0,
+    "training_samples": 11529
+  },
+  {
+    "experiment": "grid",
+    "subject": 2,
+    "target": "flexion_deg",
+    "rate": 25,
+    "config": "gyro",
+    "alpha": 1000.0,
+    "training_samples": 11393
+  },
+  {
+    "experiment": "grid",
+    "subject": 2,
+    "target": "net_torque_Nm_kg",
+    "rate": 25,
+    "config": "gyro",
+    "alpha": 10.0,
+    "training_samples": 11393
+  },
+  {
+    "experiment": "grid",
+    "subject": 3,
+    "target": "flexion_deg",
+    "rate": 25,
+    "config": "gyro",
+    "alpha": 10.0,
+    "training_samples": 11345
+  },
+  {
+    "experiment": "grid",
+    "subject": 3,
+    "target": "net_torque_Nm_kg",
+    "rate": 25,
+    "config": "gyro",
+    "alpha": 10.0,
+    "training_samples": 11345
+  },
+  {
+    "experiment": "grid",
+    "subject": 4,
+    "target": "flexion_deg",
+    "rate": 25,
+    "config": "gyro",
+    "alpha": 1000.0,
+    "training_samples": 11742
+  },
+  {
+    "experiment": "grid",
+    "subject": 4,
+    "target": "net_torque_Nm_kg",
+    "rate": 25,
+    "config": "gyro",
+    "alpha": 10.0,
+    "training_samples": 11742
+  },
+  {
+    "experiment": "grid",
+    "subject": 5,
+    "target": "flexion_deg",
+    "rate": 25,
+    "config": "gyro",
+    "alpha": 10.0,
+    "training_samples": 11249
+  },
+  {
+    "experiment": "grid",
+    "subject": 5,
+    "target": "net_torque_Nm_kg",
+    "rate": 25,
+    "config": "gyro",
+    "alpha": 10.0,
+    "training_samples": 11249
+  },
+  {
+    "experiment": "grid",
+    "subject": 6,
+    "target": "flexion_deg",
+    "rate": 25,
+    "config": "gyro",
+    "alpha": 1000.0,
+    "training_samples": 11660
+  },
+  {
+    "experiment": "grid",
+    "subject": 6,
+    "target": "net_torque_Nm_kg",
+    "rate": 25,
+    "config": "gyro",
+    "alpha": 10.0,
+    "training_samples": 11660
+  },
+  {
+    "experiment": "grid",
+    "subject": 7,
+    "target": "flexion_deg",
+    "rate": 25,
+    "config": "gyro",
+    "alpha": 1000.0,
+    "training_samples": 11483
+  },
+  {
+    "experiment": "grid",
+    "subject": 7,
+    "target": "net_torque_Nm_kg",
+    "rate": 25,
+    "config": "gyro",
+    "alpha": 10.0,
+    "training_samples": 11483
+  },
+  {
+    "experiment": "grid",
+    "subject": 8,
+    "target": "flexion_deg",
+    "rate": 25,
+    "config": "gyro",
+    "alpha": 1000.0,
+    "training_samples": 11385
+  },
+  {
+    "experiment": "grid",
+    "subject": 8,
+    "target": "net_torque_Nm_kg",
+    "rate": 25,
+    "config": "gyro",
+    "alpha": 1000.0,
+    "training_samples": 11385
+  },
+  {
+    "experiment": "grid",
+    "subject": 9,
+    "target": "flexion_deg",
+    "rate": 25,
+    "config": "gyro",
+    "alpha": 1000.0,
+    "training_samples": 11713
+  },
+  {
+    "experiment": "grid",
+    "subject": 9,
+    "target": "net_torque_Nm_kg",
+    "rate": 25,
+    "config": "gyro",
+    "alpha": 10.0,
+    "training_samples": 11713
+  },
+  {
+    "experiment": "grid",
+    "subject": 10,
+    "target": "flexion_deg",
+    "rate": 25,
+    "config": "gyro",
+    "alpha": 1000.0,
+    "training_samples": 11692
+  },
+  {
+    "experiment": "grid",
+    "subject": 10,
+    "target": "net_torque_Nm_kg",
+    "rate": 25,
+    "config": "gyro",
+    "alpha": 10.0,
+    "training_samples": 11692
+  },
+  {
+    "experiment": "grid",
+    "subject": 1,
+    "target": "flexion_deg",
+    "rate": 25,
+    "config": "all",
+    "alpha": 1000.0,
+    "training_samples": 11529
+  },
+  {
+    "experiment": "grid",
+    "subject": 1,
+    "target": "net_torque_Nm_kg",
+    "rate": 25,
+    "config": "all",
+    "alpha": 1000.0,
+    "training_samples": 11529
+  },
+  {
+    "experiment": "grid",
+    "subject": 2,
+    "target": "flexion_deg",
+    "rate": 25,
+    "config": "all",
+    "alpha": 1000.0,
+    "training_samples": 11393
+  },
+  {
+    "experiment": "grid",
+    "subject": 2,
+    "target": "net_torque_Nm_kg",
+    "rate": 25,
+    "config": "all",
+    "alpha": 1000.0,
+    "training_samples": 11393
+  },
+  {
+    "experiment": "grid",
+    "subject": 3,
+    "target": "flexion_deg",
+    "rate": 25,
+    "config": "all",
+    "alpha": 1000.0,
+    "training_samples": 11345
+  },
+  {
+    "experiment": "grid",
+    "subject": 3,
+    "target": "net_torque_Nm_kg",
+    "rate": 25,
+    "config": "all",
+    "alpha": 1000.0,
+    "training_samples": 11345
+  },
+  {
+    "experiment": "grid",
+    "subject": 4,
+    "target": "flexion_deg",
+    "rate": 25,
+    "config": "all",
+    "alpha": 1000.0,
+    "training_samples": 11742
+  },
+  {
+    "experiment": "grid",
+    "subject": 4,
+    "target": "net_torque_Nm_kg",
+    "rate": 25,
+    "config": "all",
+    "alpha": 1000.0,
+    "training_samples": 11742
+  },
+  {
+    "experiment": "grid",
+    "subject": 5,
+    "target": "flexion_deg",
+    "rate": 25,
+    "config": "all",
+    "alpha": 10.0,
+    "training_samples": 11249
+  },
+  {
+    "experiment": "grid",
+    "subject": 5,
+    "target": "net_torque_Nm_kg",
+    "rate": 25,
+    "config": "all",
+    "alpha": 1000.0,
+    "training_samples": 11249
+  },
+  {
+    "experiment": "grid",
+    "subject": 6,
+    "target": "flexion_deg",
+    "rate": 25,
+    "config": "all",
+    "alpha": 1000.0,
+    "training_samples": 11660
+  },
+  {
+    "experiment": "grid",
+    "subject": 6,
+    "target": "net_torque_Nm_kg",
+    "rate": 25,
+    "config": "all",
+    "alpha": 1000.0,
+    "training_samples": 11660
+  },
+  {
+    "experiment": "grid",
+    "subject": 7,
+    "target": "flexion_deg",
+    "rate": 25,
+    "config": "all",
+    "alpha": 1000.0,
+    "training_samples": 11483
+  },
+  {
+    "experiment": "grid",
+    "subject": 7,
+    "target": "net_torque_Nm_kg",
+    "rate": 25,
+    "config": "all",
+    "alpha": 1000.0,
+    "training_samples": 11483
+  },
+  {
+    "experiment": "grid",
+    "subject": 8,
+    "target": "flexion_deg",
+    "rate": 25,
+    "config": "all",
+    "alpha": 1000.0,
+    "training_samples": 11385
+  },
+  {
+    "experiment": "grid",
+    "subject": 8,
+    "target": "net_torque_Nm_kg",
+    "rate": 25,
+    "config": "all",
+    "alpha": 1000.0,
+    "training_samples": 11385
+  },
+  {
+    "experiment": "grid",
+    "subject": 9,
+    "target": "flexion_deg",
+    "rate": 25,
+    "config": "all",
+    "alpha": 1000.0,
+    "training_samples": 11713
+  },
+  {
+    "experiment": "grid",
+    "subject": 9,
+    "target": "net_torque_Nm_kg",
+    "rate": 25,
+    "config": "all",
+    "alpha": 1000.0,
+    "training_samples": 11713
+  },
+  {
+    "experiment": "grid",
+    "subject": 10,
+    "target": "flexion_deg",
+    "rate": 25,
+    "config": "all",
+    "alpha": 1000.0,
+    "training_samples": 11692
+  },
+  {
+    "experiment": "grid",
+    "subject": 10,
+    "target": "net_torque_Nm_kg",
+    "rate": 25,
+    "config": "all",
+    "alpha": 1000.0,
+    "training_samples": 11692
+  },
+  {
+    "experiment": "grid",
+    "subject": 1,
+    "target": "flexion_deg",
+    "rate": 50,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 22793
+  },
+  {
+    "experiment": "grid",
+    "subject": 1,
+    "target": "net_torque_Nm_kg",
+    "rate": 50,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 22793
+  },
+  {
+    "experiment": "grid",
+    "subject": 2,
+    "target": "flexion_deg",
+    "rate": 50,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 22525
+  },
+  {
+    "experiment": "grid",
+    "subject": 2,
+    "target": "net_torque_Nm_kg",
+    "rate": 50,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 22525
+  },
+  {
+    "experiment": "grid",
+    "subject": 3,
+    "target": "flexion_deg",
+    "rate": 50,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 22437
+  },
+  {
+    "experiment": "grid",
+    "subject": 3,
+    "target": "net_torque_Nm_kg",
+    "rate": 50,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 22437
+  },
+  {
+    "experiment": "grid",
+    "subject": 4,
+    "target": "flexion_deg",
+    "rate": 50,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 23216
+  },
+  {
+    "experiment": "grid",
+    "subject": 4,
+    "target": "net_torque_Nm_kg",
+    "rate": 50,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 23216
+  },
+  {
+    "experiment": "grid",
+    "subject": 5,
+    "target": "flexion_deg",
+    "rate": 50,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 22316
+  },
+  {
+    "experiment": "grid",
+    "subject": 5,
+    "target": "net_torque_Nm_kg",
+    "rate": 50,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 22316
+  },
+  {
+    "experiment": "grid",
+    "subject": 6,
+    "target": "flexion_deg",
+    "rate": 50,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 23055
+  },
+  {
+    "experiment": "grid",
+    "subject": 6,
+    "target": "net_torque_Nm_kg",
+    "rate": 50,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 23055
+  },
+  {
+    "experiment": "grid",
+    "subject": 7,
+    "target": "flexion_deg",
+    "rate": 50,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 22704
+  },
+  {
+    "experiment": "grid",
+    "subject": 7,
+    "target": "net_torque_Nm_kg",
+    "rate": 50,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 22704
+  },
+  {
+    "experiment": "grid",
+    "subject": 8,
+    "target": "flexion_deg",
+    "rate": 50,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 22511
+  },
+  {
+    "experiment": "grid",
+    "subject": 8,
+    "target": "net_torque_Nm_kg",
+    "rate": 50,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 22511
+  },
+  {
+    "experiment": "grid",
+    "subject": 9,
+    "target": "flexion_deg",
+    "rate": 50,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 23168
+  },
+  {
+    "experiment": "grid",
+    "subject": 9,
+    "target": "net_torque_Nm_kg",
+    "rate": 50,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 23168
+  },
+  {
+    "experiment": "grid",
+    "subject": 10,
+    "target": "flexion_deg",
+    "rate": 50,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 23119
+  },
+  {
+    "experiment": "grid",
+    "subject": 10,
+    "target": "net_torque_Nm_kg",
+    "rate": 50,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 23119
+  },
+  {
+    "experiment": "grid",
+    "subject": 1,
+    "target": "flexion_deg",
+    "rate": 50,
+    "config": "gyro",
+    "alpha": 1000.0,
+    "training_samples": 22793
+  },
+  {
+    "experiment": "grid",
+    "subject": 1,
+    "target": "net_torque_Nm_kg",
+    "rate": 50,
+    "config": "gyro",
+    "alpha": 10.0,
+    "training_samples": 22793
+  },
+  {
+    "experiment": "grid",
+    "subject": 2,
+    "target": "flexion_deg",
+    "rate": 50,
+    "config": "gyro",
+    "alpha": 1000.0,
+    "training_samples": 22525
+  },
+  {
+    "experiment": "grid",
+    "subject": 2,
+    "target": "net_torque_Nm_kg",
+    "rate": 50,
+    "config": "gyro",
+    "alpha": 1000.0,
+    "training_samples": 22525
+  },
+  {
+    "experiment": "grid",
+    "subject": 3,
+    "target": "flexion_deg",
+    "rate": 50,
+    "config": "gyro",
+    "alpha": 1000.0,
+    "training_samples": 22437
+  },
+  {
+    "experiment": "grid",
+    "subject": 3,
+    "target": "net_torque_Nm_kg",
+    "rate": 50,
+    "config": "gyro",
+    "alpha": 1000.0,
+    "training_samples": 22437
+  },
+  {
+    "experiment": "grid",
+    "subject": 4,
+    "target": "flexion_deg",
+    "rate": 50,
+    "config": "gyro",
+    "alpha": 1000.0,
+    "training_samples": 23216
+  },
+  {
+    "experiment": "grid",
+    "subject": 4,
+    "target": "net_torque_Nm_kg",
+    "rate": 50,
+    "config": "gyro",
+    "alpha": 1000.0,
+    "training_samples": 23216
+  },
+  {
+    "experiment": "grid",
+    "subject": 5,
+    "target": "flexion_deg",
+    "rate": 50,
+    "config": "gyro",
+    "alpha": 1000.0,
+    "training_samples": 22316
+  },
+  {
+    "experiment": "grid",
+    "subject": 5,
+    "target": "net_torque_Nm_kg",
+    "rate": 50,
+    "config": "gyro",
+    "alpha": 10.0,
+    "training_samples": 22316
+  },
+  {
+    "experiment": "grid",
+    "subject": 6,
+    "target": "flexion_deg",
+    "rate": 50,
+    "config": "gyro",
+    "alpha": 1000.0,
+    "training_samples": 23055
+  },
+  {
+    "experiment": "grid",
+    "subject": 6,
+    "target": "net_torque_Nm_kg",
+    "rate": 50,
+    "config": "gyro",
+    "alpha": 10.0,
+    "training_samples": 23055
+  },
+  {
+    "experiment": "grid",
+    "subject": 7,
+    "target": "flexion_deg",
+    "rate": 50,
+    "config": "gyro",
+    "alpha": 1000.0,
+    "training_samples": 22704
+  },
+  {
+    "experiment": "grid",
+    "subject": 7,
+    "target": "net_torque_Nm_kg",
+    "rate": 50,
+    "config": "gyro",
+    "alpha": 1000.0,
+    "training_samples": 22704
+  },
+  {
+    "experiment": "grid",
+    "subject": 8,
+    "target": "flexion_deg",
+    "rate": 50,
+    "config": "gyro",
+    "alpha": 1000.0,
+    "training_samples": 22511
+  },
+  {
+    "experiment": "grid",
+    "subject": 8,
+    "target": "net_torque_Nm_kg",
+    "rate": 50,
+    "config": "gyro",
+    "alpha": 1000.0,
+    "training_samples": 22511
+  },
+  {
+    "experiment": "grid",
+    "subject": 9,
+    "target": "flexion_deg",
+    "rate": 50,
+    "config": "gyro",
+    "alpha": 1000.0,
+    "training_samples": 23168
+  },
+  {
+    "experiment": "grid",
+    "subject": 9,
+    "target": "net_torque_Nm_kg",
+    "rate": 50,
+    "config": "gyro",
+    "alpha": 10.0,
+    "training_samples": 23168
+  },
+  {
+    "experiment": "grid",
+    "subject": 10,
+    "target": "flexion_deg",
+    "rate": 50,
+    "config": "gyro",
+    "alpha": 1000.0,
+    "training_samples": 23119
+  },
+  {
+    "experiment": "grid",
+    "subject": 10,
+    "target": "net_torque_Nm_kg",
+    "rate": 50,
+    "config": "gyro",
+    "alpha": 10.0,
+    "training_samples": 23119
+  },
+  {
+    "experiment": "grid",
+    "subject": 1,
+    "target": "flexion_deg",
+    "rate": 100,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 1,
+    "target": "net_torque_Nm_kg",
+    "rate": 100,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 2,
+    "target": "flexion_deg",
+    "rate": 100,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 2,
+    "target": "net_torque_Nm_kg",
+    "rate": 100,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 3,
+    "target": "flexion_deg",
+    "rate": 100,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 3,
+    "target": "net_torque_Nm_kg",
+    "rate": 100,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 4,
+    "target": "flexion_deg",
+    "rate": 100,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 4,
+    "target": "net_torque_Nm_kg",
+    "rate": 100,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 5,
+    "target": "flexion_deg",
+    "rate": 100,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 5,
+    "target": "net_torque_Nm_kg",
+    "rate": 100,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 6,
+    "target": "flexion_deg",
+    "rate": 100,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 6,
+    "target": "net_torque_Nm_kg",
+    "rate": 100,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 7,
+    "target": "flexion_deg",
+    "rate": 100,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 7,
+    "target": "net_torque_Nm_kg",
+    "rate": 100,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 8,
+    "target": "flexion_deg",
+    "rate": 100,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 8,
+    "target": "net_torque_Nm_kg",
+    "rate": 100,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 9,
+    "target": "flexion_deg",
+    "rate": 100,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 9,
+    "target": "net_torque_Nm_kg",
+    "rate": 100,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 10,
+    "target": "flexion_deg",
+    "rate": 100,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 10,
+    "target": "net_torque_Nm_kg",
+    "rate": 100,
+    "config": "acc",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 1,
+    "target": "flexion_deg",
+    "rate": 100,
+    "config": "gyro",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 1,
+    "target": "net_torque_Nm_kg",
+    "rate": 100,
+    "config": "gyro",
+    "alpha": 10.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 2,
+    "target": "flexion_deg",
+    "rate": 100,
+    "config": "gyro",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 2,
+    "target": "net_torque_Nm_kg",
+    "rate": 100,
+    "config": "gyro",
+    "alpha": 10.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 3,
+    "target": "flexion_deg",
+    "rate": 100,
+    "config": "gyro",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 3,
+    "target": "net_torque_Nm_kg",
+    "rate": 100,
+    "config": "gyro",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 4,
+    "target": "flexion_deg",
+    "rate": 100,
+    "config": "gyro",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 4,
+    "target": "net_torque_Nm_kg",
+    "rate": 100,
+    "config": "gyro",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 5,
+    "target": "flexion_deg",
+    "rate": 100,
+    "config": "gyro",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 5,
+    "target": "net_torque_Nm_kg",
+    "rate": 100,
+    "config": "gyro",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 6,
+    "target": "flexion_deg",
+    "rate": 100,
+    "config": "gyro",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 6,
+    "target": "net_torque_Nm_kg",
+    "rate": 100,
+    "config": "gyro",
+    "alpha": 10.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 7,
+    "target": "flexion_deg",
+    "rate": 100,
+    "config": "gyro",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 7,
+    "target": "net_torque_Nm_kg",
+    "rate": 100,
+    "config": "gyro",
+    "alpha": 10.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 8,
+    "target": "flexion_deg",
+    "rate": 100,
+    "config": "gyro",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 8,
+    "target": "net_torque_Nm_kg",
+    "rate": 100,
+    "config": "gyro",
+    "alpha": 10.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 9,
+    "target": "flexion_deg",
+    "rate": 100,
+    "config": "gyro",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 9,
+    "target": "net_torque_Nm_kg",
+    "rate": 100,
+    "config": "gyro",
+    "alpha": 10.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 10,
+    "target": "flexion_deg",
+    "rate": 100,
+    "config": "gyro",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 10,
+    "target": "net_torque_Nm_kg",
+    "rate": 100,
+    "config": "gyro",
+    "alpha": 10.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 1,
+    "target": "flexion_deg",
+    "rate": 100,
+    "config": "all",
+    "alpha": 10.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 1,
+    "target": "net_torque_Nm_kg",
+    "rate": 100,
+    "config": "all",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 2,
+    "target": "flexion_deg",
+    "rate": 100,
+    "config": "all",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 2,
+    "target": "net_torque_Nm_kg",
+    "rate": 100,
+    "config": "all",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 3,
+    "target": "flexion_deg",
+    "rate": 100,
+    "config": "all",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 3,
+    "target": "net_torque_Nm_kg",
+    "rate": 100,
+    "config": "all",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 4,
+    "target": "flexion_deg",
+    "rate": 100,
+    "config": "all",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 4,
+    "target": "net_torque_Nm_kg",
+    "rate": 100,
+    "config": "all",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 5,
+    "target": "flexion_deg",
+    "rate": 100,
+    "config": "all",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 5,
+    "target": "net_torque_Nm_kg",
+    "rate": 100,
+    "config": "all",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 6,
+    "target": "flexion_deg",
+    "rate": 100,
+    "config": "all",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 6,
+    "target": "net_torque_Nm_kg",
+    "rate": 100,
+    "config": "all",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 7,
+    "target": "flexion_deg",
+    "rate": 100,
+    "config": "all",
+    "alpha": 10.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 7,
+    "target": "net_torque_Nm_kg",
+    "rate": 100,
+    "config": "all",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 8,
+    "target": "flexion_deg",
+    "rate": 100,
+    "config": "all",
+    "alpha": 10.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 8,
+    "target": "net_torque_Nm_kg",
+    "rate": 100,
+    "config": "all",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 9,
+    "target": "flexion_deg",
+    "rate": 100,
+    "config": "all",
+    "alpha": 10.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 9,
+    "target": "net_torque_Nm_kg",
+    "rate": 100,
+    "config": "all",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 10,
+    "target": "flexion_deg",
+    "rate": 100,
+    "config": "all",
+    "alpha": 10.0,
+    "training_samples": 27000
+  },
+  {
+    "experiment": "grid",
+    "subject": 10,
+    "target": "net_torque_Nm_kg",
+    "rate": 100,
+    "config": "all",
+    "alpha": 1000.0,
+    "training_samples": 27000
+  }
+]

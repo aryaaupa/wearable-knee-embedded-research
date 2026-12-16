@@ -1,0 +1,889 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+  11pt,
+]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+  \setmainfont[]{DejaVu Serif}
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\usepackage[margin=0.85in]{geometry}
+\usepackage{graphicx}
+\makeatletter
+\def\maxwidth{\ifdim\Gin@nat@width>\linewidth\linewidth\else\Gin@nat@width\fi}
+\def\maxheight{\ifdim\Gin@nat@height>\textheight\textheight\else\Gin@nat@height\fi}
+\makeatother
+% Scale images if necessary, so that they will not overflow the page
+% margins by default, and it is still possible to overwrite the defaults
+% using explicit options in \includegraphics[width, height, ...]{}
+\setkeys{Gin}{width=\maxwidth,height=\maxheight,keepaspectratio}
+% Set default figure placement to htbp
+\makeatletter
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+% definitions for citeproc citations
+\NewDocumentCommand\citeproctext{}{}
+\NewDocumentCommand\citeproc{mm}{%
+  \begingroup\def\citeproctext{#2}\cite{#1}\endgroup}
+\makeatletter
+ % allow citations to break across lines
+ \let\@cite@ofmt\@firstofone
+ % avoid brackets around text for \cite:
+ \def\@biblabel#1{}
+ \def\@cite#1#2{{#1\if@tempswa , #2\fi}}
+\makeatother
+\newlength{\cslhangindent}
+\setlength{\cslhangindent}{1.5em}
+\newlength{\csllabelwidth}
+\setlength{\csllabelwidth}{3em}
+\newenvironment{CSLReferences}[2] % #1 hanging-indent, #2 entry-spacing
+ {\begin{list}{}{%
+  \setlength{\itemindent}{0pt}
+  \setlength{\leftmargin}{0pt}
+  \setlength{\parsep}{0pt}
+  % turn on hanging indent if param 1 is 1
+  \ifodd #1
+   \setlength{\leftmargin}{\cslhangindent}
+   \setlength{\itemindent}{-1\cslhangindent}
+  \fi
+  % set entry spacing
+  \setlength{\itemsep}{#2\baselineskip}}}
+ {\end{list}}
+\usepackage{calc}
+\newcommand{\CSLBlock}[1]{\hfill\break\parbox[t]{\linewidth}{\strut\ignorespaces#1\strut}}
+\newcommand{\CSLLeftMargin}[1]{\parbox[t]{\csllabelwidth}{\strut#1\strut}}
+\newcommand{\CSLRightInline}[1]{\parbox[t]{\linewidth - \csllabelwidth}{\strut#1\strut}}
+\newcommand{\CSLIndent}[1]{\hspace{\cslhangindent}#1}
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={Reference consistency and identifiability checks for embedded knee-wearable inference},
+  pdfauthor={{[}Human authors and affiliations to be confirmed{]}},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\title{Reference consistency and identifiability checks for embedded
+knee-wearable inference}
+\author{{[}Human authors and affiliations to be confirmed{]}}
+\date{16 December 2026 --- research working draft; not approved for
+submission}
+
+\setlength{\emergencystretch}{3em}
+\begin{document}
+\maketitle
+
+\subsection{Abstract}\label{abstract}
+
+Sparse inertial wearables are attractive for orthopedic monitoring, but
+correct embedded computation does not establish valid knee-loading
+inference. We investigated a restricted observability model, public
+locomotion references from ten healthy adults, a bone-mounted sensor
+dataset, and an independent marker--sensor consistency control. The
+planar model admits different knee angles with identical shank
+measurements; an executed musculoskeletal model contains one independent
+knee coordinate and no ligament elements. Participant-independent
+regression on 444 published cycles produced provisional flexion errors
+near 24°, but poor reference--gyroscope consistency prevents attributing
+these errors to sensing limits. An independent 25-person dataset
+supported the consistency diagnostic. A fitted affine kernel matched
+Python arithmetic and compiled for two microcontroller architectures.
+These results support separate checks of reference capability, physical
+consistency, uncertainty and implementation. They establish neither
+clinical ACL assessment nor a new general observability limit.
+
+Wearable movement measurements could make orthopedic assessment
+accessible beyond specialist laboratories. For anterior cruciate
+ligament (ACL) research, however, the desired output ranges from a
+segment angle to a joint moment or tissue load, and these quantities
+require different evidence. ACL loading depends on knee pose, muscle
+actions, external forces, contact and anatomical
+geometry\textsuperscript{\citeproc{ref-pmid2005151}{1}--\citeproc{ref-pmid33957846}{3}}.
+A net moment does not specify how muscles, contact and ligaments share
+load. Experimentally calibrated finite-element knees can investigate
+these mechanisms; a conventional gait model does not automatically
+provide the same
+outputs\textsuperscript{\citeproc{ref-pmid30977558}{4}}.
+
+Orthopedic significance also requires distinguishing mechanical
+associations from clinical prediction. A prospective study of 205 female
+athletes associated landing valgus loading with subsequent injury,
+whereas a larger study of 710 elite female athletes found poor drop-jump
+screening
+performance\textsuperscript{\citeproc{ref-pmid15722287}{5},\citeproc{ref-pmid26867936}{6}}.
+Measurement of a related feature therefore cannot inherit an
+injury-prediction claim. In skiing, slip-catch, back-weighted landing
+and dynamic snowplow mechanisms illustrate the relevance of multiplanar
+loading and equipment interaction, but the present data do not validate
+skiing\textsuperscript{\citeproc{ref-pmid21515807}{7},\citeproc{ref-pmid23449837}{8}}.
+
+Portable ACL sensing, patient-related angular-velocity associations,
+landing regression and high-speed kinematic validation already have
+substantial
+precedents\textsuperscript{\citeproc{ref-pmid36934194}{9}--\citeproc{ref-pmid33810610}{12}}.
+Formal inertial-chain observability, physics-aware sparse reconstruction
+and musculoskeletal inertial tracking are also
+established\textsuperscript{\citeproc{ref-observability2022}{13}--\citeproc{ref-sparse2025}{16}}.
+The question addressed here is narrower: does an auditable chain of
+mathematical, reference, statistical and implementation checks support
+an orthopedic interpretation of a resource-constrained estimator? We
+report an executed secondary-analysis checkpoint, including a
+physical-consistency concern that prevents a clinical interpretation of
+its benchmark errors. An original biotechnology advance remains
+unestablished.
+
+\subsection{Results}\label{results}
+
+\subsubsection{Reference capability constrains orthopedic
+interpretation}\label{reference-capability-constrains-orthopedic-interpretation}
+
+Ten public participant archives provided a right-shank inertial
+measurement unit (IMU), optical/force-derived OpenSim references and
+locomotion tasks\textsuperscript{\citeproc{ref-pmid37949938}{17}}. We
+included 444 right-foot cycles and excluded overlapping left-foot
+segmentation by design. No cycle failed the specified numerical
+inclusion criteria. The processed knee coordinate and net generalized
+torque matched raw reference outputs in the first self-selected cycle
+from every participant: 20 target comparisons passed. This establishes
+extraction fidelity, not physical sensor--reference agreement.
+
+OpenSim 4.6 loaded and executed the supplied Gait2392
+model\textsuperscript{\citeproc{ref-opensim2018}{18}}. The model had 23
+coordinates, 92 muscles, one independent right-knee coordinate and no
+ligament force elements. Forward sweeps produced coordinate-dependent
+translations and muscle moment arms (Fig. 1). These translations are
+prescribed model geometry, not independently measured anterior laxity.
+Consequently, this reference cannot independently validate knee
+abduction, tibial axial rotation, anterior shear or ACL strain. Newly
+generated virtual IMUs describe a prescribed kinematic scenario only
+(Supplementary Fig. 2); they were not used to claim synthetic-to-real
+transfer.
+
+\subsubsection{Restricted ambiguities survive perfect
+computation}\label{restricted-ambiguities-survive-perfect-computation}
+
+For an ideal planar gravity--gyroscope measurement model with four
+segment angle/rate states and independent unknown segment drives, a
+shank sensor gave measurement-Jacobian rank two; adding a calibrated
+femur sensor gave rank four (Fig. 2a). Finite differences agreed with
+the analytical Jacobian within \(1.4\times10^{-9}\) across 100 random
+states. Two allowed static configurations differing by 20° in femur
+orientation produced identical shank measurements and different knee
+angles (Fig. 2b). Any deterministic point estimate must err by at least
+10° on one member of this pair. This is a bound for the stated ambiguity
+set, not a universal wearable accuracy threshold. Known dynamics,
+initial conditions or anatomical restrictions can change that set.
+
+A separate net-torque equilibrium admits a co-contraction null
+direction: opposing muscle forces can change while preserving the
+measured moment. Without sufficient recruitment, contact and tissue
+constraints, net torque does not uniquely specify ligament loading. The
+illustrative algebra does not estimate ACL force or establish a new
+general theorem.
+
+Bone-mounted data from one cadaveric limb supplied a distinct
+calibration check\textsuperscript{\citeproc{ref-pmid34354084}{19}}.
+Using three fixed calibration trials and 50 remaining test trials, the
+smallest normalized calibration-information eigenvalue ranged from 0.034
+to 0.134 (Fig. 2c). Mean held-out vector angular-velocity errors ranged
+from 0.307--0.308 rad/s for the femur and 0.309--0.313 rad/s for the
+tibia. Large trial residuals included isolated optical-derivative
+spikes, reaching 156.6 rad/s against a paired gyro maximum of 5.73 rad/s
+in one segment/trial. Every trial was retained. Calibration excitation
+alone cannot explain these errors, and repeated trials on one limb are
+not independent participants.
+
+\subsubsection{Published pairings permit a benchmark but leave a
+physical-consistency
+concern}\label{published-pairings-permit-a-benchmark-but-leave-a-physical-consistency-concern}
+
+Under nested participant-independent evaluation, boosting, ridge and
+training-mean predictions had mean participant flexion RMSEs of 24.02°,
+24.78° and 26.73°, respectively (Fig. 3a). Corresponding net generalized
+torque errors were 0.373, 0.388 and 0.389 N m/kg (Fig. 3b).
+Boosting-minus-ridge differences were −0.76° (participant-bootstrap 95\%
+interval −1.32 to −0.23°) and −0.015 N m/kg (−0.025 to −0.004). These
+are descriptive implementation comparisons conditional on published
+pairings; they do not establish clinically reliable estimation.
+
+A post-analysis physical check compared gyro speed norm with tibial
+angular speed reconstructed from the paired reference. Across one fixed
+self-selected cycle per participant, zero-lag correlations ranged from
+−0.270 to 0.405, with mean 0.085 (Fig. 3c; Supplementary Fig. 1). Poor
+agreement could reflect processing, timing, model/skin-motion
+discrepancies or another unresolved issue. It is not proof that the
+source data are wrong. No test-informed time shift or waveform
+correction was applied.
+
+An independent public gait dataset provided a positive control for the
+marker/gyro
+diagnostic\textsuperscript{\citeproc{ref-multisensor2022}{20}}. Of 499
+discovered walking marker files, eight unequal-length pairs were
+excluded; 491 trials across 25 adults remained. The mean of
+participant-average zero-lag correlations was 0.905 (bootstrap interval
+0.893--0.916). This supports feasibility of the diagnostic, but
+differences in hardware, movements and marker attachment prevent causal
+comparison between datasets. It does not externally validate the fitted
+knee estimator. The unresolved first-dataset discrepancy prevents
+interpreting its large errors as physiological information limits.
+
+\subsubsection{Uncertainty and sensing trade-offs do not rescue
+unsupported
+inference}\label{uncertainty-and-sensing-trade-offs-do-not-rescue-unsupported-inference}
+
+When all stairs were absent from training and the participant was
+unseen, boosting and ridge flexion errors were 33.47° and 33.19°; torque
+errors were 0.529 and 0.527 N m/kg (Fig. 4a,b). A fixed 15° sensor-frame
+rotation produced smaller changes. These tests characterize the
+implementations and published pairings; they do not isolate anatomical
+variability or actual placement changes.
+
+A participant-level split-conformal illustration trained on five
+participants and calibrated on four. At nominal 80\% simultaneous
+participant coverage, interval half-widths were 74.65° and 1.356 N m/kg
+(Fig. 4c,d). On the single held-out participant, flexion pointwise
+coverage was 99.45\%, yet at least one point fell outside; torque
+covered all points. High pointwise coverage therefore did not imply
+narrow or simultaneous coverage. One test participant cannot establish
+population calibration, and failure of one 80\% interval is not by
+itself a violation of its theoretical guarantee. With four calibration
+scores, finite distribution-free 90/95\% simultaneous intervals are
+unavailable under the same rule.
+
+The descriptive rate/channel grid produced similar provisional ridge
+errors across 25--100 Hz (Fig. 5). For all six channels, mean flexion
+RMSE was 24.72°, 24.78° and 24.77°. The grid does not identify minimum
+clinically adequate sensing because no justified reliability threshold
+or resolved reference pairing is available. Payload rates are analytical
+scenarios; offline downsampling is not a measured power-saving
+intervention.
+
+\subsubsection{Small embedded arithmetic is a separately verified
+result}\label{small-embedded-arithmetic-is-a-separately-verified-result}
+
+The ridge estimator trained on participants P01--P09 was reduced to an
+affine map with 62 float32 parameters (248 bytes) and 60 multiplications
+plus 60 additions per prediction. On 2,000 held-out input vectors,
+maximum C-versus-Python differences were \(3.28\times10^{-5}\)° and
+\(1.56\times10^{-7}\) N m/kg. Cortex-M0+ and Cortex-M4
+software-floating-point harnesses linked without unresolved symbols,
+using 2,180 and 1,304 bytes of text/constants, respectively, and 128
+bytes of BSS (Fig. 6).
+
+These builds exclude acquisition, anti-alias filters, streaming history,
+communication and complete uncertainty logic. The 264-byte history
+scenario at 50 Hz is an analytical buffer budget, not implemented peak
+RAM. No target timing, power or energy was measured or emulated. The
+compiler envelope is compatible with considering an MSPM0G3507-class
+device, but does not establish board-ready firmware. Correct, small
+arithmetic cannot repair missing biomechanical information or reference
+uncertainty.
+
+\subsection{Discussion}\label{discussion}
+
+The executed checks separate orthopedic validity from computational
+feasibility. A supplied musculoskeletal model may contain many muscles
+while lacking the independent knee degrees of freedom or ligament
+elements needed for a proposed outcome. An estimator can be
+participant-independent and numerically reproducible while retaining
+unresolved physical pairing. A tiny C kernel can faithfully reproduce a
+model whose clinical interpretation is unsupported. These distinctions
+are practical design criteria rather than a new universal observability
+law.
+
+For ACL biomechanics, knee flexion is a useful contextual variable, but
+it is not sufficient to determine tissue loading. Direct in-vivo and
+cadaveric studies show dependence on contraction and pose, and
+specimen-specific finite-element studies require additional
+tissue/contact
+information\textsuperscript{\citeproc{ref-pmid2293634}{2},\citeproc{ref-pmid30977558}{4},\citeproc{ref-pmid7726347}{21}}.
+Monitoring angles or net moments may eventually support athletic
+movement assessment when definitions, calibration and task-specific
+validity are established. Our data do not demonstrate anterior shear,
+muscle-force separation, interlimb loading asymmetry, skiing
+perturbations or prospective injury prediction. Greater sensor count can
+improve a specified kinematic model without making a ligament force
+uniquely identifiable.
+
+For rehabilitation, a wearable variable could complement longitudinal
+assessment after independent validation in the intended patient
+population. Neither the healthy locomotion benchmark nor the unloaded
+cadaver addresses reconstructed tissue, graft healing or compensation
+during sport. Return to sport remains a multidisciplinary continuum
+incorporating functional and psychological assessment, physical
+examination and biological
+context\textsuperscript{\citeproc{ref-pmid32347344}{22}}. No treatment
+recommendation, diagnostic accuracy or clearance rule follows from these
+results.
+
+The uncertainty illustration emphasizes the statistical unit. Thousands
+of correlated windows cannot replace independent calibration
+participants. Conservative simultaneous intervals can become too broad
+to guide interpretation, and distribution shift removes
+exchangeability-based guarantees. Appropriate uncertainty must address
+reference/model uncertainty as well as regression residuals. Here,
+conformal arithmetic was implemented, but useful orthopedic reliability
+was not established.
+
+The principal limitations are unresolved physical consistency of the
+primary pairings; a small healthy cohort; short, offline-filtered
+histories; a limited estimator family; no independent dataset test of
+the same knee outcomes; one cadaveric specimen; abstract-level appraisal
+of much clinical literature; and no hardware energy measurement. Low
+zero-lag correlation identifies a concern, not its cause. More
+expressive models, documented calibration or different contexts could
+improve empirical prediction. Our restricted rank calculation cannot
+rule them out. The original broad investigation and a Nature
+Biotechnology-level advance are therefore not established. Resolving the
+consistency concern and obtaining substantive human orthopedic
+interpretation take priority over further optimization or submission.
+
+\subsection{Online Methods}\label{online-methods}
+
+\subsubsection{Design, provenance and analysis
+sequence}\label{design-provenance-and-analysis-sequence}
+
+This was secondary computational research without new participants. The
+analysis protocol was written after P01 schema/unit inspection and
+before model fitting or held-out error inspection; it was not externally
+preregistered. Refinements and post-analysis checks are explicitly
+logged. Public Figshare archives were downloaded through documented URLs
+and checked against publisher MD5 values; local SHA256 values are
+recorded. Licences were verified using DataCite: CC BY 4.0 for each
+dataset and CC BY 3.0 explicitly stated in Gait2392 credits. A separate
+Zenodo candidate returned HTTP 403 and supplied no numerical data.
+Access controls were not bypassed.
+
+\subsubsection{Locomotion references and
+preprocessing}\label{locomotion-references-and-preprocessing}
+
+The primary dataset contains ten healthy adults, five women and five
+men, aged 24--35 years\textsuperscript{\citeproc{ref-pmid37949938}{17}}.
+The right-shank six-axis IMU and lower-leg HDsEMG were sampled at 2000
+Hz, optical markers at 100 Hz and forces at 1000 Hz. We did not use EMG
+to claim quadriceps/hamstring force. MATLAB v5 MCOS tables were decoded
+with a dataset-specific, schema-checked SciPy reader. Only right-foot
+gait-cycle structures were used. Inclusion required finite paired
+arrays, at least 0.4 s, matching IK/ID times and IMU/reference duration
+discrepancy no greater than one reference sample. All 444 cycles passed;
+no residual-based exclusion occurred.
+
+The flexion target was \(\theta=-q_{\mathrm{knee}}180/\pi\) if starting
+from radians; the supplied table is already in degrees, so its values
+were simply negated. The torque target was \(\tau_{\theta}=-\tau_q/m\)
+in N m/kg, preserving power under the sign transformation. Source
+.mot/.sto headers and all ten first-cycle raw matches establish these
+conversions; the table torque was not already mass-normalized. Reference
+uncertainty from skin motion, inverse dynamics and anatomical scaling
+was not quantified.
+
+IMU values remained in dataset-native numeric units. We applied
+\texttt{resample\_poly} at 2000→100 Hz, then 100→target rate, without
+temporal stretching. Reference values were linearly interpolated at
+corresponding elapsed times. The first 0.2 s and last 0.1 s were removed
+to reduce cycle-boundary effects. Lag features used five delays,
+0/50/100/150/200 ms, rounded to samples at each rate. They contained no
+participant identifiers, event times, phase, task labels, anthropometry
+or reference variables. Filtering was offline; the full preprocessing
+pipeline is not a validated streaming implementation.
+
+\subsubsection{Estimators, splits and
+statistics}\label{estimators-splits-and-statistics}
+
+The primary rate was 50 Hz with all six axes. Ridge used training-only
+standardization and alpha 0.1, 10 or 1000, selected by three-fold
+GroupKFold within each outer training set. Histogram gradient boosting
+used 100 iterations, 15 maximum leaves, minimum leaf size 40, L2
+regularization 10, learning rate 0.1 and no early stopping. Targets were
+fit separately. Every method used up to 3,000 deterministically spaced
+training samples per participant. Outer validation left one whole
+participant out in each of ten folds. This is a constrained conventional
+benchmark, not an exhaustive comparison with all temporal or
+physics-informed estimators.
+
+Participant RMSE was the primary error summary; MAE and participant R²
+are saved. Confidence intervals used 10,000 participant-bootstrap
+resamples with seed 20261216. Paired method differences used the ten
+paired participant RMSE differences. Intervals are descriptive,
+unadjusted percentile intervals; no multiplicity-adjusted confirmatory
+significance claim is made. We report the complete rate/channel grid
+rather than selecting a test-winning design. Repeated windows were never
+counted as independent participants. The additional stair test removed
+all training stairs and all test-participant observations. Sensor
+rotation applied the same fixed 15° z-axis rotation to both vector
+triads without retraining.
+
+\subsubsection{Participant-level
+uncertainty}\label{participant-level-uncertainty}
+
+P01--P05 trained a ridge model with internal participant tuning;
+P06--P09 supplied calibration scores \(s_i=\max_t|y_{it}-\hat y_{it}|\).
+For \(n_c=4\) and miscoverage \(\alpha=0.2\), the threshold was order
+statistic \(k=\lceil(n_c+1)(1-\alpha)\rceil=4\). The interval was
+\(\hat y\pm s_{(4)}\). Its simultaneous new-participant interpretation
+requires exchangeability of complete participant recordings. For 90/95\%
+desired coverage, \(k=5>n_c\), giving no finite threshold by this rule.
+We did not replace participants with windows to obtain narrower
+intervals. P10 supplied one illustrative test record, separately
+reported for simultaneous and pointwise coverage. No guarantee is
+asserted under sensor/task shift or reference/model misspecification.
+
+\subsubsection{Mathematical measurement
+model}\label{mathematical-measurement-model}
+
+For \(x=(\theta_f,\theta_s,\omega_f,\omega_s)\), ideal planar shank
+measurements were
+
+\[h_s(x)=(g\sin\theta_s,\;g\cos\theta_s,\;\omega_s),\qquad q=\theta_s-\theta_f.\]
+
+The quasi-static gravity term assumes negligible linear acceleration.
+Kinematic evolution has \(\dot\theta_f=\omega_f\),
+\(\dot\theta_s=\omega_s\), with independent unknown drives. The femur
+angle/rate columns remain absent from shank measurement derivatives
+under these assumptions. A constant allowed femur offset changes \(q\)
+without changing the full shank measurement trajectory. A calibrated
+femur triad removes this particular planar ambiguity. Unknown heading,
+dynamic acceleration, soft tissue and anatomical calibration are outside
+this ideal model. Central differences used step \(10^{-6}\). We did not
+derive a Cramér--Rao bound for the real dataset.
+
+For the illustrative net torque \(\tau=r_qF_q-r_hF_h\), any feasible
+co-contraction increment proportional to \((r_h/r_q,1)\) preserves
+\(\tau\). Moment-arm values used in the algebra are arbitrary positive
+coefficients, not patient anatomy. This demonstrates underdetermination
+of force decomposition without specifying an ACL constitutive/contact
+model.
+
+\subsubsection{Bone-mounted calibration and reference
+diagnostics}\label{bone-mounted-calibration-and-reference-diagnostics}
+
+All 53 movement files in the one-limb dataset were
+acquired\textsuperscript{\citeproc{ref-pmid34354084}{19}}. We
+constructed right-handed optical frames by Gram--Schmidt
+orthonormalization of three cluster markers. Symmetric SO(3) increments
+at 100 Hz yielded body-frame angular velocity. Arrays were truncated to
+common length where necessary. An optical speed floor of 0.1 rad/s
+removed pseudo-static samples; no residual-based trimming or lag
+optimization was used. A proper orthogonal Procrustes rotation and
+constant bias mapped sensor gyro to optical-frame gyro. Fixed
+calibration files were V\_15\_m\_110, H\_15\_m\_110 and M\_15\_m\_110;
+\texttt{m} denotes mixed speed. Each was evaluated on the same remaining
+50 files. The supplied all-trial alignment was not used as held-out
+calibration.
+
+After centering \(w\), the rotational information shape was
+\(\mathcal I=\sum(\|w\|^2I-ww^T)\). Its smallest eigenvalue divided by
+trace describes excitation for this local rotation/bias problem. Without
+a specified noise covariance this is not an absolute Fisher-information
+or clinical-error bound. Optical derivative spikes were diagnosed after
+analysis and retained in reported errors.
+
+The post-analysis locomotion check used the first self-selected
+right-foot cycle for each participant, replayed all supplied coordinates
+through that participant's level-ground OpenSim model and compared
+tibial speed norm with resampled gyro norm at zero lag. No gain or
+timing correction improved estimator test inputs. The independent
+positive control used fixed common box markers \texttt{top\_right},
+\texttt{top\_left}, \texttt{top\_imu}, consecutive published frame
+indices and matching array
+lengths\textsuperscript{\citeproc{ref-multisensor2022}{20}}. Eight
+mismatches were excluded, with a complete log. Initial schema checks
+using a less consistently named third marker were replaced by the common
+marker name, independently of residuals. This check was added after
+primary results and is not confirmatory clinical validation.
+
+\subsubsection{Forward modeling and embedded
+verification}\label{forward-modeling-and-embedded-verification}
+
+OpenSim 4.6 executed P01 model position sweeps at 1° intervals over
+0--110° flexion and computed four muscle coordinate moment arms. A
+smooth prescribed flexion scenario generated virtual body gyroscopes and
+station specific force by numerical differentiation. It involved no
+contact, inverse dynamics, optimized muscle recruitment or ligament
+force. It is a model-capability and software check.
+
+For one fixed ridge fold, scaling was absorbed into coefficients:
+\(a_j=\beta_j/\sigma_j\), \(b=\beta_0-\sum a_j\mu_j\). Portable C
+evaluated two affine outputs on 30 lag features. GCC host arithmetic was
+compared with float64 Python predictions on 2,000 P10 inputs, tolerance
+\(10^{-3}\) in each output's units. GNU ARM 14.2.1 compiled freestanding
+synthetic harnesses with \texttt{-Os}, software floating point and a
+common linker envelope for Cortex-M0+ and Cortex-M4. ELF section sizes
+and per-application-function stack frames were extracted;
+runtime-helper/interrupt stack, peripherals and peak RAM are unmeasured.
+The official
+\href{https://www.ti.com/lit/ds/symlink/mspm0g3507.pdf}{MSPM0G3507
+datasheet}, accessed 16 December 2026, lists 128 KB flash, 32 KB SRAM
+and operation up to 80 MHz. No board execution or energy estimate is
+inferred from those specifications. Grid payload assumes two bytes per
+channel sample and omits communication overhead; it is not recorded
+traffic or power.
+
+\subsection{Data availability}\label{data-availability}
+
+Original data: Figshare
+\href{https://doi.org/10.6084/m9.figshare.22227337.v2}{locomotion
+archive},
+\href{https://doi.org/10.6084/m9.figshare.c.5328773}{bone-mounted
+collection} and
+\href{https://doi.org/10.6084/m9.figshare.14727231.v1}{independent gait
+archive}. Provenance, verified checksums, exclusions, derived outputs
+and acquisition scripts are provided in the project repository. Original
+archives/full texts are excluded from Git. No patient injury-outcome
+data were analyzed. Human authors must verify the final data statement
+and institutional secondary-use determination.
+
+\subsection{Code availability}\label{code-availability}
+
+Source, frozen protocol, results, figure scripts, numerical tests and C
+kernel are at
+\url{https://github.com/aryaaupa/wearable-knee-embedded-research}. The
+exact final manuscript commit will be recorded in the repository
+delivery report; no archival DOI or release accession is invented.
+Dependencies and seed are pinned in
+\texttt{clinical\_study/requirements.txt} and code.
+\texttt{clinical\_study/reproduce.sh} documents execution, including
+external tool requirements.
+
+\subsection{Acknowledgments}\label{acknowledgments}
+
+{[}Human authors to confirm contributors, funding, facility
+acknowledgments and permissions. No funding is asserted.{]}
+
+\subsection{Author contributions}\label{author-contributions}
+
+{[}Human authors to record actual CRediT contributions, author order,
+affiliations, accountability and final approval. Orthopedic review has
+been requested in a separate repository document but has not been
+claimed as completed.{]}
+
+\subsection{Competing interests}\label{competing-interests}
+
+{[}Each human author must supply and approve a declaration. No absence
+of competing interests is asserted.{]}
+
+\subsection{AI assistance}\label{ai-assistance}
+
+OpenAI ChatGPT/Codex assisted literature retrieval, programming,
+computation, analysis and manuscript drafting. Human authors must
+critically verify scientific interpretations, source accuracy and
+outputs, approve the final disclosure and accept responsibility. No AI
+system is an author. No human authorship, approval or independent peer
+review is implied by this working draft.
+
+\subsection{Figure captions}\label{figure-captions}
+
+\textbf{Figure 1 \textbar{} Reference capability and implementation
+chain.} (a) Evidence stages. (b) Deterministic changes of prescribed
+model-frame translations relative to 0° flexion in the executed P01
+Gait2392 model. These are not measured anterior laxity. (c) Four muscle
+moment arms relative to the supplied knee coordinate, not inferred
+muscle forces. The model has one independent knee coordinate and no
+ligament elements. Curves are deterministic model calculations; no
+population uncertainty is represented.
+
+\begin{figure}
+\centering
+\includegraphics[width=0.95\textwidth,height=\textheight]{../figures/figure1_model_and_evidence.pdf}
+\caption{Figure 1.}
+\end{figure}
+
+\textbf{Figure 2 \textbar{} Restricted identifiability and calibration
+excitation.} (a) Analytical Jacobian rank for a four-state planar ideal
+measurement model with known sensor frames. (b) Allowed femur offsets
+alter knee angle while leaving shank signals identical. This
+construction does not bound every possible constrained dynamic model.
+(c) Smallest centered-gyro rotational-information eigenvalue divided by
+trace for three fixed calibration movements, separately for femur and
+tibia sensors on one cadaveric limb. Trial differences are not
+independent-person evidence.
+
+\begin{figure}
+\centering
+\includegraphics[width=0.95\textwidth,height=\textheight]{../figures/figure2_identifiability.pdf}
+\caption{Figure 2.}
+\end{figure}
+
+\textbf{Figure 3 \textbar{} Provisional benchmark and
+physical-consistency concern.} (a,b) Participant-independent RMSE under
+published pairings; dots are ten participants, black squares their mean
+and bars percentile participant-bootstrap 95\% intervals (10,000
+resamples). Results cannot yet be attributed to physiological sensing
+limits. (c) Zero-lag speed-norm correlations: ¹one fixed reference/gyro
+cycle per participant in the primary dataset, versus ²participant
+averages over 491 valid independent marker/gyro trials across 25 adults.
+Black lines indicate means. Different protocols prevent a causal
+dataset-quality comparison; correlation does not establish absolute
+agreement.
+
+\begin{figure}
+\centering
+\includegraphics[width=0.95\textwidth,height=\textheight]{../figures/figure3_benchmark_and_pairing.pdf}
+\caption{Figure 3.}
+\end{figure}
+
+\textbf{Figure 4 \textbar{} Shift tests and participant-level
+uncertainty.} (a,b) Mean participant errors with descriptive bootstrap
+95\% intervals, ten held-out participants per condition. Rotation is a
+simulated fixed frame error; unseen stairs excludes all stairs from
+training. Pairing concerns apply to every condition. (c,d) Maximum
+absolute residual per calibration participant; dashed line is the
+finite-sample nominal 80\% participant-level threshold. Models trained
+on P01--P05; P06--P09 calibrated; P10 was the single illustrated test
+participant. Pointwise and all-point coverage are distinct; no clinical
+coverage guarantee is established.
+
+\begin{figure}
+\centering
+\includegraphics[width=0.95\textwidth,height=\textheight]{../figures/figure4_shift_and_uncertainty.pdf}
+\caption{Figure 4.}
+\end{figure}
+
+\textbf{Figure 5 \textbar{} Descriptive channel/rate grid.} (a,b) Mean
+of ten participant RMSEs for nested-tuned ridge. All nine designs are
+shown; none is selected as a confirmed reliable operating point. (c)
+Flexion error versus nominal raw payload under two bytes per channel
+sample. These are offline resampling/payload scenarios, not measured
+energy, transmitted traffic or minimum clinical requirements. Correlated
+rates do not constitute independent replications.
+
+\begin{figure}
+\centering
+\includegraphics[width=0.95\textwidth,height=\textheight]{../figures/figure5_sensing_grid.pdf}
+\caption{Figure 5.}
+\end{figure}
+
+\textbf{Figure 6 \textbar{} Verified affine computation and compiled
+resource scope.} (a) Text/constants in two linked
+software-floating-point synthetic harnesses. (b) Parameter bytes,
+harness BSS and a separately calculated history-buffer scenario are
+different resource categories and must not be summed as measured peak
+memory. (c) Host numerical verification and arithmetic counts. No MCU
+execution, latency, complete firmware memory, energy or patient validity
+was measured.
+
+\begin{figure}
+\centering
+\includegraphics[width=0.95\textwidth,height=\textheight]{../figures/figure6_embedded.pdf}
+\caption{Figure 6.}
+\end{figure}
+
+\subsection*{References}\label{references}
+\addcontentsline{toc}{subsection}{References}
+
+\phantomsection\label{refs}
+\begin{CSLReferences}{0}{0}
+\bibitem[\citeproctext]{ref-pmid2005151}
+\CSLLeftMargin{1. }%
+\CSLRightInline{Amis, A. A. \& Dawkins, G. P.
+\href{https://doi.org/10.1302/0301-620X.73B2.2005151}{{Functional
+anatomy of the anterior cruciate ligament. Fibre bundle actions related
+to ligament replacements and injuries}}. \emph{The Journal of bone and
+joint surgery. British volume} \textbf{73}, 260 (1991).}
+
+\bibitem[\citeproctext]{ref-pmid2293634}
+\CSLLeftMargin{2. }%
+\CSLRightInline{Draganich, L. F. \& Vahey, J. W.
+\href{https://doi.org/10.1002/jor.1100080107}{{An in vitro study of
+anterior cruciate ligament strain induced by quadriceps and hamstrings
+forces}}. \emph{Journal of orthopaedic research : official publication
+of the Orthopaedic Research Society} \textbf{8}, 57 (1990).}
+
+\bibitem[\citeproctext]{ref-pmid33957846}
+\CSLLeftMargin{3. }%
+\CSLRightInline{Beaulieu, M. L., Ashton-Miller, J. A. \& Wojtys, E. M.
+\href{https://doi.org/10.1080/14763141.2021.1916578}{{Loading mechanisms
+of the anterior cruciate ligament}}. \emph{Sports biomechanics}
+\textbf{22}, 1 (2023).}
+
+\bibitem[\citeproctext]{ref-pmid30977558}
+\CSLLeftMargin{4. }%
+\CSLRightInline{Navacchia, A., Bates, N. A., Schilaty, N. D., Krych, A.
+J. \& Hewett, T. E. \href{https://doi.org/10.1002/jor.24313}{{Knee
+Abduction and Internal Rotation Moments Increase ACL Force During
+Landing Through the Posterior Slope of the Tibia}}. \emph{Journal of
+orthopaedic research : official publication of the Orthopaedic Research
+Society} \textbf{37}, 1730 (2019).}
+
+\bibitem[\citeproctext]{ref-pmid15722287}
+\CSLLeftMargin{5. }%
+\CSLRightInline{Hewett, T. E. \emph{et al.}
+\href{https://doi.org/10.1177/0363546504269591}{{Biomechanical measures
+of neuromuscular control and valgus loading of the knee predict anterior
+cruciate ligament injury risk in female athletes: a prospective study}}.
+\emph{The American journal of sports medicine} \textbf{33}, 492 (2005).}
+
+\bibitem[\citeproctext]{ref-pmid26867936}
+\CSLLeftMargin{6. }%
+\CSLRightInline{Krosshaug, T. \emph{et al.}
+\href{https://doi.org/10.1177/0363546515625048}{{The Vertical Drop Jump
+Is a Poor Screening Test for ACL Injuries in Female Elite Soccer and
+Handball Players: A Prospective Cohort Study of 710 Athletes}}.
+\emph{The American journal of sports medicine} \textbf{44}, 874 (2016).}
+
+\bibitem[\citeproctext]{ref-pmid21515807}
+\CSLLeftMargin{7. }%
+\CSLRightInline{Bere, T. \emph{et al.}
+\href{https://doi.org/10.1177/0363546511405147}{{Mechanisms of anterior
+cruciate ligament injury in World Cup alpine skiing: a systematic video
+analysis of 20 cases}}. \emph{The American journal of sports medicine}
+\textbf{39}, 1421 (2011).}
+
+\bibitem[\citeproctext]{ref-pmid23449837}
+\CSLLeftMargin{8. }%
+\CSLRightInline{Bere, T. \emph{et al.}
+\href{https://doi.org/10.1177/0363546513479341}{{Kinematics of anterior
+cruciate ligament ruptures in World Cup alpine skiing: 2 case reports of
+the slip-catch mechanism}}. \emph{The American journal of sports
+medicine} \textbf{41}, 1067 (2013).}
+
+\bibitem[\citeproctext]{ref-pmid36934194}
+\CSLLeftMargin{9. }%
+\CSLRightInline{Tan, T. \emph{et al.}
+\href{https://doi.org/10.1038/s41746-023-00782-2}{{A scoping review of
+portable sensing for out-of-lab anterior cruciate ligament injury
+prevention and rehabilitation}}. \emph{NPJ digital medicine} \textbf{6},
+46 (2023).}
+
+\bibitem[\citeproctext]{ref-pmid30326570}
+\CSLLeftMargin{10. }%
+\CSLRightInline{Pratt, K. A. \& Sigward, S. M.
+\href{https://doi.org/10.3390/s18103460}{{Inertial Sensor Angular
+Velocities Reflect Dynamic Knee Loading during Single Limb Loading in
+Individuals Following Anterior Cruciate Ligament Reconstruction}}.
+\emph{Sensors (Basel, Switzerland)} \textbf{18}, (2018).}
+
+\bibitem[\citeproctext]{ref-pmid34206782}
+\CSLLeftMargin{11. }%
+\CSLRightInline{Chaaban, C. R. \emph{et al.}
+\href{https://doi.org/10.3390/s21134383}{{Combining Inertial Sensors and
+Machine Learning to Predict vGRF and Knee Biomechanics during a Double
+Limb Jump Landing Task}}. \emph{Sensors (Basel, Switzerland)}
+\textbf{21}, (2021).}
+
+\bibitem[\citeproctext]{ref-pmid33810610}
+\CSLLeftMargin{12. }%
+\CSLRightInline{Di Paolo, S. \emph{et al.}
+\href{https://doi.org/10.3390/s21072331}{{Rehabilitation and Return to
+Sport Assessment after Anterior Cruciate Ligament Injury: Quantifying
+Joint Kinematics during Complex High-Speed Tasks through Wearable
+Sensors}}. \emph{Sensors (Basel, Switzerland)} \textbf{21}, (2021).}
+
+\bibitem[\citeproctext]{ref-observability2022}
+\CSLLeftMargin{13. }%
+\CSLRightInline{Kok, M., Eckhoff, K., Weygers, I. \& Seel, T.
+\href{https://doi.org/10.1016/j.conengprac.2022.105206}{{Observability
+of the relative motion from inertial data in kinematic chains}}.
+\emph{Control Engineering Practice} \textbf{125}, 105206 (2022).}
+
+\bibitem[\citeproctext]{ref-pip2022}
+\CSLLeftMargin{14. }%
+\CSLRightInline{Yi, X. \emph{et al.} {Physical Inertial Poser (PIP):
+Physics-aware Real-time Human Motion Tracking from Sparse Inertial
+Sensors}. \emph{2022 IEEE/CVF Conference on Computer Vision and Pattern
+Recognition (CVPR)} 13157--13168 (2022)
+doi:\href{https://doi.org/10.1109/cvpr52688.2022.01282}{10.1109/cvpr52688.2022.01282}.}
+
+\bibitem[\citeproctext]{ref-pmid38628437}
+\CSLLeftMargin{15. }%
+\CSLRightInline{Nitschke, M., Dorschky, E., Leyendecker, S., Eskofier,
+B. M. \& Koelewijn, A. D.
+\href{https://doi.org/10.3389/fbioe.2024.1285845}{{Estimating 3D
+kinematics and kinetics from virtual inertial sensor data through
+musculoskeletal movement simulations}}. \emph{Frontiers in
+bioengineering and biotechnology} \textbf{12}, 1285845 (2024).}
+
+\bibitem[\citeproctext]{ref-sparse2025}
+\CSLLeftMargin{16. }%
+\CSLRightInline{Dorschky, E. \emph{et al.}
+\href{https://doi.org/10.3389/fbioe.2025.1507162}{{Comparing sparse
+inertial sensor setups for sagittal-plane walking and running
+reconstructions}}. \emph{Frontiers in Bioengineering and Biotechnology}
+\textbf{13}, (2025).}
+
+\bibitem[\citeproctext]{ref-pmid37949938}
+\CSLLeftMargin{17. }%
+\CSLRightInline{Dimitrov, H., Bull, A. M. J. \& Farina, D.
+\href{https://doi.org/10.1038/s41597-023-02679-x}{{High-density EMG,
+IMU, kinetic, and kinematic open-source data for comprehensive
+locomotion activities}}. \emph{Scientific data} \textbf{10}, 789
+(2023).}
+
+\bibitem[\citeproctext]{ref-opensim2018}
+\CSLLeftMargin{18. }%
+\CSLRightInline{Seth, A. \emph{et al.}
+\href{https://doi.org/10.1371/journal.pcbi.1006223}{{OpenSim: Simulating
+musculoskeletal dynamics and neuromuscular control to study human and
+animal movement}}. \emph{PLOS Computational Biology} \textbf{14},
+e1006223 (2018).}
+
+\bibitem[\citeproctext]{ref-pmid34354084}
+\CSLLeftMargin{19. }%
+\CSLRightInline{Weygers, I. \emph{et al.}
+\href{https://doi.org/10.1038/s41597-021-00995-8}{{Reference in-vitro
+dataset for inertial-sensor-to-bone alignment applied to the
+tibiofemoral joint}}. \emph{Scientific data} \textbf{8}, 208 (2021).}
+
+\bibitem[\citeproctext]{ref-multisensor2022}
+\CSLLeftMargin{20. }%
+\CSLRightInline{Santos, G., Wanderley, M., Tavares, T. \& Rocha, A.
+\href{https://doi.org/10.1038/s41597-022-01638-2}{{A multi-sensor human
+gait dataset captured through an optical system and inertial measurement
+units}}. \emph{Scientific Data} \textbf{9}, (2022).}
+
+\bibitem[\citeproctext]{ref-pmid7726347}
+\CSLLeftMargin{21. }%
+\CSLRightInline{Beynnon, B. D. \emph{et al.}
+\href{https://doi.org/10.1177/036354659502300105}{{Anterior cruciate
+ligament strain behavior during rehabilitation exercises in vivo}}.
+\emph{The American journal of sports medicine} \textbf{23}, 24 (1995).}
+
+\bibitem[\citeproctext]{ref-pmid32347344}
+\CSLLeftMargin{22. }%
+\CSLRightInline{Meredith, S. J. \emph{et al.}
+\href{https://doi.org/10.1007/s00167-020-06009-1}{{Return to sport after
+anterior cruciate ligament injury: Panther Symposium ACL Injury Return
+to Sport Consensus Group}}. \emph{Knee surgery, sports traumatology,
+arthroscopy : official journal of the ESSKA} \textbf{28}, 2403 (2020).}
+
+\end{CSLReferences}
+
+\end{document}

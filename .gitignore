@@ -22,3 +22,17 @@ submission/nature_biotechnology/sources/
 submission/nature_biotechnology/comparators/*.json
 !submission/nature_biotechnology/comparators/selected_identity_checks.json
 !submission/nature_biotechnology/comparators/primary_repository_check.json
+# Third-party research data and full text stay local; provenance is versioned.
+/data/
+/clinical_study/sources/
+/clinical_study/literature/*.xml
+/clinical_study/literature/wearable_acl_records.json
+/clinical_study/literature/orthopedic_foundations.json
+/clinical_study/literature/dataset_search_0.json
+/clinical_study/literature/pubmed_search.json
+/clinical_study/manuscript/*.aux
+/clinical_study/manuscript/*.log
+/clinical_study/manuscript/*.out
+/clinical_study/manuscript/*.toc
+/clinical_study/literature/expanded_search.json
+/clinical_study/results/participant_metadata.json

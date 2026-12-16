@@ -1,0 +1,89 @@
+{
+  "files": [
+    {
+      "id": 26706725,
+      "name": "Data_Summary.xlsx",
+      "size": 13970,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/26706725",
+      "supplied_md5": "f70d3bd92eac01fa7a097fa4d01ee3fb",
+      "computed_md5": "f70d3bd92eac01fa7a097fa4d01ee3fb",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    }
+  ],
+  "folder_structure": {},
+  "authors": [
+    {
+      "id": 7900892,
+      "full_name": "Ive Weygers",
+      "first_name": "Ive",
+      "last_name": "Weygers",
+      "is_active": true,
+      "url_name": "Ive_Weygers",
+      "orcid_id": "0000-0001-9858-1293"
+    }
+  ],
+  "custom_fields": [],
+  "figshare_url": "https://figshare.com/articles/dataset/Dataset_summary_spreadsheet/14170562",
+  "download_disabled": false,
+  "description": "Dataset summary spreadsheet that is related to the experiments in this repository and links the datafiles with the related article.",
+  "funding": null,
+  "funding_list": [],
+  "version": 1,
+  "status": "public",
+  "size": 13970,
+  "created_date": "2021-03-05T14:40:57Z",
+  "modified_date": "2021-03-05T15:20:34Z",
+  "is_public": true,
+  "is_confidential": false,
+  "is_metadata_record": false,
+  "confidential_reason": "",
+  "metadata_reason": "",
+  "license": {
+    "value": null,
+    "name": null,
+    "url": null
+  },
+  "tags": [
+    "Sensor fusion",
+    "Inertial Sensor Data",
+    "biomechanics, general",
+    "Tibiofemoral",
+    "Biomechanics"
+  ],
+  "keywords": [
+    "Sensor fusion",
+    "Inertial Sensor Data",
+    "biomechanics, general",
+    "Tibiofemoral",
+    "Biomechanics"
+  ],
+  "categories": [],
+  "references": [],
+  "has_linked_file": false,
+  "citation": "Weygers, Ive (2021). Dataset summary spreadsheet. figshare. Dataset. https://doi.org/10.6084/m9.figshare.14170562.v1",
+  "related_materials": [],
+  "is_embargoed": false,
+  "embargo_date": null,
+  "embargo_type": "article",
+  "embargo_title": "",
+  "embargo_reason": "",
+  "embargo_options": [],
+  "id": 14170562,
+  "title": "Dataset summary spreadsheet",
+  "doi": "10.6084/m9.figshare.14170562.v1",
+  "handle": "",
+  "url": "https://api.figshare.com/v2/articles/14170562",
+  "published_date": "2021-03-05T14:40:57Z",
+  "thumb": "",
+  "defined_type": 3,
+  "defined_type_name": "dataset",
+  "group_id": null,
+  "url_private_api": "https://api.figshare.com/v2/account/articles/14170562",
+  "url_public_api": "https://api.figshare.com/v2/articles/14170562",
+  "url_private_html": "https://figshare.com/account/articles/14170562",
+  "url_public_html": "https://figshare.com/articles/dataset/Dataset_summary_spreadsheet/14170562",
+  "timeline": {},
+  "resource_title": null,
+  "resource_doi": null
+}

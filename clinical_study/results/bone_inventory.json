@@ -1,0 +1,744 @@
+[
+  {
+    "trial": "H_120_f_110",
+    "segment": "femur",
+    "samples_total": 12715,
+    "samples_active": 12576,
+    "length_difference": 1
+  },
+  {
+    "trial": "H_120_f_110",
+    "segment": "tibia",
+    "samples_total": 12715,
+    "samples_active": 12560,
+    "length_difference": 1
+  },
+  {
+    "trial": "H_120_f_60",
+    "segment": "femur",
+    "samples_total": 12522,
+    "samples_active": 12056,
+    "length_difference": 1
+  },
+  {
+    "trial": "H_120_f_60",
+    "segment": "tibia",
+    "samples_total": 12522,
+    "samples_active": 12063,
+    "length_difference": 1
+  },
+  {
+    "trial": "H_120_m_60",
+    "segment": "femur",
+    "samples_total": 12376,
+    "samples_active": 11901,
+    "length_difference": 1
+  },
+  {
+    "trial": "H_120_m_60",
+    "segment": "tibia",
+    "samples_total": 12376,
+    "samples_active": 11859,
+    "length_difference": 1
+  },
+  {
+    "trial": "H_120_s_110",
+    "segment": "femur",
+    "samples_total": 12567,
+    "samples_active": 12010,
+    "length_difference": 1
+  },
+  {
+    "trial": "H_120_s_110",
+    "segment": "tibia",
+    "samples_total": 12567,
+    "samples_active": 11901,
+    "length_difference": 1
+  },
+  {
+    "trial": "H_120_s_60",
+    "segment": "femur",
+    "samples_total": 12404,
+    "samples_active": 11534,
+    "length_difference": 1
+  },
+  {
+    "trial": "H_120_s_60",
+    "segment": "tibia",
+    "samples_total": 12404,
+    "samples_active": 11375,
+    "length_difference": 1
+  },
+  {
+    "trial": "H_15_f_110",
+    "segment": "femur",
+    "samples_total": 1969,
+    "samples_active": 1646,
+    "length_difference": 0
+  },
+  {
+    "trial": "H_15_f_110",
+    "segment": "tibia",
+    "samples_total": 1969,
+    "samples_active": 1605,
+    "length_difference": 0
+  },
+  {
+    "trial": "H_15_f_60",
+    "segment": "femur",
+    "samples_total": 3762,
+    "samples_active": 3360,
+    "length_difference": 0
+  },
+  {
+    "trial": "H_15_f_60",
+    "segment": "tibia",
+    "samples_total": 3762,
+    "samples_active": 3272,
+    "length_difference": 0
+  },
+  {
+    "trial": "H_15_m_110",
+    "segment": "femur",
+    "samples_total": 2175,
+    "samples_active": 1694,
+    "length_difference": 0
+  },
+  {
+    "trial": "H_15_m_110",
+    "segment": "tibia",
+    "samples_total": 2175,
+    "samples_active": 1718,
+    "length_difference": 0
+  },
+  {
+    "trial": "H_15_m_60",
+    "segment": "femur",
+    "samples_total": 1992,
+    "samples_active": 1530,
+    "length_difference": 0
+  },
+  {
+    "trial": "H_15_m_60",
+    "segment": "tibia",
+    "samples_total": 1992,
+    "samples_active": 1525,
+    "length_difference": 0
+  },
+  {
+    "trial": "H_15_s_110",
+    "segment": "femur",
+    "samples_total": 2807,
+    "samples_active": 1706,
+    "length_difference": 0
+  },
+  {
+    "trial": "H_15_s_110",
+    "segment": "tibia",
+    "samples_total": 2807,
+    "samples_active": 1657,
+    "length_difference": 0
+  },
+  {
+    "trial": "H_30_f_110",
+    "segment": "femur",
+    "samples_total": 3485,
+    "samples_active": 2949,
+    "length_difference": -1
+  },
+  {
+    "trial": "H_30_f_110",
+    "segment": "tibia",
+    "samples_total": 3485,
+    "samples_active": 2919,
+    "length_difference": -1
+  },
+  {
+    "trial": "H_30_f_60",
+    "segment": "femur",
+    "samples_total": 3477,
+    "samples_active": 3075,
+    "length_difference": 1
+  },
+  {
+    "trial": "H_30_f_60",
+    "segment": "tibia",
+    "samples_total": 3477,
+    "samples_active": 3078,
+    "length_difference": 1
+  },
+  {
+    "trial": "H_30_m_110",
+    "segment": "femur",
+    "samples_total": 3522,
+    "samples_active": 3146,
+    "length_difference": 1
+  },
+  {
+    "trial": "H_30_m_110",
+    "segment": "tibia",
+    "samples_total": 3522,
+    "samples_active": 3131,
+    "length_difference": 1
+  },
+  {
+    "trial": "H_30_m_60",
+    "segment": "femur",
+    "samples_total": 3362,
+    "samples_active": 2976,
+    "length_difference": 0
+  },
+  {
+    "trial": "H_30_m_60",
+    "segment": "tibia",
+    "samples_total": 3362,
+    "samples_active": 2988,
+    "length_difference": 0
+  },
+  {
+    "trial": "H_30_s_110",
+    "segment": "femur",
+    "samples_total": 4016,
+    "samples_active": 3333,
+    "length_difference": 1
+  },
+  {
+    "trial": "H_30_s_110",
+    "segment": "tibia",
+    "samples_total": 4016,
+    "samples_active": 3288,
+    "length_difference": 1
+  },
+  {
+    "trial": "H_30_s_60",
+    "segment": "femur",
+    "samples_total": 3551,
+    "samples_active": 3041,
+    "length_difference": 0
+  },
+  {
+    "trial": "H_30_s_60",
+    "segment": "tibia",
+    "samples_total": 3551,
+    "samples_active": 2922,
+    "length_difference": 0
+  },
+  {
+    "trial": "H_Fun_FemFix",
+    "segment": "femur",
+    "samples_total": 4366,
+    "samples_active": 3223,
+    "length_difference": 0
+  },
+  {
+    "trial": "H_Fun_FemFix",
+    "segment": "tibia",
+    "samples_total": 4366,
+    "samples_active": 4085,
+    "length_difference": 0
+  },
+  {
+    "trial": "H_Fun_TibFix",
+    "segment": "femur",
+    "samples_total": 4178,
+    "samples_active": 3654,
+    "length_difference": 0
+  },
+  {
+    "trial": "H_Fun_TibFix",
+    "segment": "tibia",
+    "samples_total": 4178,
+    "samples_active": 1456,
+    "length_difference": 0
+  },
+  {
+    "trial": "M_120_f_60",
+    "segment": "femur",
+    "samples_total": 13770,
+    "samples_active": 13406,
+    "length_difference": 1
+  },
+  {
+    "trial": "M_120_f_60",
+    "segment": "tibia",
+    "samples_total": 13770,
+    "samples_active": 13427,
+    "length_difference": 1
+  },
+  {
+    "trial": "M_120_m_110",
+    "segment": "femur",
+    "samples_total": 12743,
+    "samples_active": 12514,
+    "length_difference": 2
+  },
+  {
+    "trial": "M_120_m_110",
+    "segment": "tibia",
+    "samples_total": 12743,
+    "samples_active": 12461,
+    "length_difference": 2
+  },
+  {
+    "trial": "M_120_m_60",
+    "segment": "femur",
+    "samples_total": 12703,
+    "samples_active": 12612,
+    "length_difference": 1
+  },
+  {
+    "trial": "M_120_m_60",
+    "segment": "tibia",
+    "samples_total": 12703,
+    "samples_active": 12620,
+    "length_difference": 1
+  },
+  {
+    "trial": "M_120_s_110",
+    "segment": "femur",
+    "samples_total": 12527,
+    "samples_active": 12304,
+    "length_difference": 1
+  },
+  {
+    "trial": "M_120_s_110",
+    "segment": "tibia",
+    "samples_total": 12527,
+    "samples_active": 12256,
+    "length_difference": 1
+  },
+  {
+    "trial": "M_120_s_60",
+    "segment": "femur",
+    "samples_total": 12561,
+    "samples_active": 12197,
+    "length_difference": 1
+  },
+  {
+    "trial": "M_120_s_60",
+    "segment": "tibia",
+    "samples_total": 12561,
+    "samples_active": 12186,
+    "length_difference": 1
+  },
+  {
+    "trial": "M_15_f_110",
+    "segment": "femur",
+    "samples_total": 2183,
+    "samples_active": 1660,
+    "length_difference": 0
+  },
+  {
+    "trial": "M_15_f_110",
+    "segment": "tibia",
+    "samples_total": 2183,
+    "samples_active": 1647,
+    "length_difference": 0
+  },
+  {
+    "trial": "M_15_m_110",
+    "segment": "femur",
+    "samples_total": 2334,
+    "samples_active": 2169,
+    "length_difference": 1
+  },
+  {
+    "trial": "M_15_m_110",
+    "segment": "tibia",
+    "samples_total": 2334,
+    "samples_active": 2171,
+    "length_difference": 1
+  },
+  {
+    "trial": "M_15_s_110",
+    "segment": "femur",
+    "samples_total": 3155,
+    "samples_active": 2855,
+    "length_difference": 1
+  },
+  {
+    "trial": "M_15_s_110",
+    "segment": "tibia",
+    "samples_total": 3155,
+    "samples_active": 2854,
+    "length_difference": 1
+  },
+  {
+    "trial": "M_15_s_60",
+    "segment": "femur",
+    "samples_total": 2556,
+    "samples_active": 1941,
+    "length_difference": 0
+  },
+  {
+    "trial": "M_15_s_60",
+    "segment": "tibia",
+    "samples_total": 2556,
+    "samples_active": 1984,
+    "length_difference": 0
+  },
+  {
+    "trial": "M_30_f_110",
+    "segment": "femur",
+    "samples_total": 3689,
+    "samples_active": 3449,
+    "length_difference": 0
+  },
+  {
+    "trial": "M_30_f_110",
+    "segment": "tibia",
+    "samples_total": 3689,
+    "samples_active": 3448,
+    "length_difference": 0
+  },
+  {
+    "trial": "M_30_f_60",
+    "segment": "femur",
+    "samples_total": 3389,
+    "samples_active": 3345,
+    "length_difference": 1
+  },
+  {
+    "trial": "M_30_f_60",
+    "segment": "tibia",
+    "samples_total": 3389,
+    "samples_active": 3338,
+    "length_difference": 1
+  },
+  {
+    "trial": "M_30_m_60",
+    "segment": "femur",
+    "samples_total": 3528,
+    "samples_active": 3488,
+    "length_difference": 0
+  },
+  {
+    "trial": "M_30_m_60",
+    "segment": "tibia",
+    "samples_total": 3528,
+    "samples_active": 3501,
+    "length_difference": 0
+  },
+  {
+    "trial": "M_30_s_110",
+    "segment": "femur",
+    "samples_total": 3675,
+    "samples_active": 3235,
+    "length_difference": 1
+  },
+  {
+    "trial": "M_30_s_110",
+    "segment": "tibia",
+    "samples_total": 3675,
+    "samples_active": 3240,
+    "length_difference": 1
+  },
+  {
+    "trial": "M_30_s_60",
+    "segment": "femur",
+    "samples_total": 3904,
+    "samples_active": 3493,
+    "length_difference": 1
+  },
+  {
+    "trial": "M_30_s_60",
+    "segment": "tibia",
+    "samples_total": 3904,
+    "samples_active": 3526,
+    "length_difference": 1
+  },
+  {
+    "trial": "V_120_f_110",
+    "segment": "femur",
+    "samples_total": 12654,
+    "samples_active": 12130,
+    "length_difference": 1
+  },
+  {
+    "trial": "V_120_f_110",
+    "segment": "tibia",
+    "samples_total": 12654,
+    "samples_active": 12119,
+    "length_difference": 1
+  },
+  {
+    "trial": "V_120_f_60",
+    "segment": "femur",
+    "samples_total": 12742,
+    "samples_active": 11859,
+    "length_difference": 1
+  },
+  {
+    "trial": "V_120_f_60",
+    "segment": "tibia",
+    "samples_total": 12742,
+    "samples_active": 11679,
+    "length_difference": 1
+  },
+  {
+    "trial": "V_120_m_110",
+    "segment": "femur",
+    "samples_total": 12358,
+    "samples_active": 11952,
+    "length_difference": 2
+  },
+  {
+    "trial": "V_120_m_110",
+    "segment": "tibia",
+    "samples_total": 12358,
+    "samples_active": 11820,
+    "length_difference": 2
+  },
+  {
+    "trial": "V_120_m_60",
+    "segment": "femur",
+    "samples_total": 12757,
+    "samples_active": 11909,
+    "length_difference": 1
+  },
+  {
+    "trial": "V_120_m_60",
+    "segment": "tibia",
+    "samples_total": 12757,
+    "samples_active": 11386,
+    "length_difference": 1
+  },
+  {
+    "trial": "V_120_s_110",
+    "segment": "femur",
+    "samples_total": 12648,
+    "samples_active": 11938,
+    "length_difference": 1
+  },
+  {
+    "trial": "V_120_s_110",
+    "segment": "tibia",
+    "samples_total": 12648,
+    "samples_active": 11780,
+    "length_difference": 1
+  },
+  {
+    "trial": "V_120_s_60",
+    "segment": "femur",
+    "samples_total": 12755,
+    "samples_active": 11110,
+    "length_difference": 2
+  },
+  {
+    "trial": "V_120_s_60",
+    "segment": "tibia",
+    "samples_total": 12755,
+    "samples_active": 9461,
+    "length_difference": 2
+  },
+  {
+    "trial": "V_15_f_110",
+    "segment": "femur",
+    "samples_total": 2125,
+    "samples_active": 1526,
+    "length_difference": 1
+  },
+  {
+    "trial": "V_15_f_110",
+    "segment": "tibia",
+    "samples_total": 2125,
+    "samples_active": 1460,
+    "length_difference": 1
+  },
+  {
+    "trial": "V_15_f_60",
+    "segment": "femur",
+    "samples_total": 2495,
+    "samples_active": 1812,
+    "length_difference": 0
+  },
+  {
+    "trial": "V_15_f_60",
+    "segment": "tibia",
+    "samples_total": 2495,
+    "samples_active": 1693,
+    "length_difference": 0
+  },
+  {
+    "trial": "V_15_m_110",
+    "segment": "femur",
+    "samples_total": 3120,
+    "samples_active": 2623,
+    "length_difference": 0
+  },
+  {
+    "trial": "V_15_m_110",
+    "segment": "tibia",
+    "samples_total": 3120,
+    "samples_active": 2466,
+    "length_difference": 0
+  },
+  {
+    "trial": "V_15_m_60",
+    "segment": "femur",
+    "samples_total": 2910,
+    "samples_active": 1695,
+    "length_difference": 0
+  },
+  {
+    "trial": "V_15_m_60",
+    "segment": "tibia",
+    "samples_total": 2910,
+    "samples_active": 1552,
+    "length_difference": 0
+  },
+  {
+    "trial": "V_15_s_110",
+    "segment": "femur",
+    "samples_total": 1867,
+    "samples_active": 1567,
+    "length_difference": 0
+  },
+  {
+    "trial": "V_15_s_110",
+    "segment": "tibia",
+    "samples_total": 1867,
+    "samples_active": 1349,
+    "length_difference": 0
+  },
+  {
+    "trial": "V_15_s_60",
+    "segment": "femur",
+    "samples_total": 2661,
+    "samples_active": 1146,
+    "length_difference": 0
+  },
+  {
+    "trial": "V_15_s_60",
+    "segment": "tibia",
+    "samples_total": 2661,
+    "samples_active": 396,
+    "length_difference": 0
+  },
+  {
+    "trial": "V_30_f_110",
+    "segment": "femur",
+    "samples_total": 4286,
+    "samples_active": 3723,
+    "length_difference": 0
+  },
+  {
+    "trial": "V_30_f_110",
+    "segment": "tibia",
+    "samples_total": 4286,
+    "samples_active": 3693,
+    "length_difference": 0
+  },
+  {
+    "trial": "V_30_f_60",
+    "segment": "femur",
+    "samples_total": 3754,
+    "samples_active": 3143,
+    "length_difference": 0
+  },
+  {
+    "trial": "V_30_f_60",
+    "segment": "tibia",
+    "samples_total": 3754,
+    "samples_active": 3086,
+    "length_difference": 0
+  },
+  {
+    "trial": "V_30_m_110",
+    "segment": "femur",
+    "samples_total": 3446,
+    "samples_active": 3360,
+    "length_difference": 0
+  },
+  {
+    "trial": "V_30_m_110",
+    "segment": "tibia",
+    "samples_total": 3446,
+    "samples_active": 3307,
+    "length_difference": 0
+  },
+  {
+    "trial": "V_30_m_60",
+    "segment": "femur",
+    "samples_total": 3684,
+    "samples_active": 2904,
+    "length_difference": 1
+  },
+  {
+    "trial": "V_30_m_60",
+    "segment": "tibia",
+    "samples_total": 3684,
+    "samples_active": 2701,
+    "length_difference": 1
+  },
+  {
+    "trial": "V_30_s_110",
+    "segment": "femur",
+    "samples_total": 3655,
+    "samples_active": 2860,
+    "length_difference": 0
+  },
+  {
+    "trial": "V_30_s_110",
+    "segment": "tibia",
+    "samples_total": 3655,
+    "samples_active": 2220,
+    "length_difference": 0
+  },
+  {
+    "trial": "V_30_s_60",
+    "segment": "femur",
+    "samples_total": 3824,
+    "samples_active": 2993,
+    "length_difference": 0
+  },
+  {
+    "trial": "V_30_s_60",
+    "segment": "tibia",
+    "samples_total": 3824,
+    "samples_active": 2846,
+    "length_difference": 0
+  },
+  {
+    "trial": "V_Fun_FemFix",
+    "segment": "femur",
+    "samples_total": 2510,
+    "samples_active": 2012,
+    "length_difference": 0
+  },
+  {
+    "trial": "V_Fun_FemFix",
+    "segment": "tibia",
+    "samples_total": 2510,
+    "samples_active": 2504,
+    "length_difference": 0
+  },
+  {
+    "trial": "V_Fun_FemFix_rot",
+    "segment": "femur",
+    "samples_total": 2528,
+    "samples_active": 2028,
+    "length_difference": 0
+  },
+  {
+    "trial": "V_Fun_FemFix_rot",
+    "segment": "tibia",
+    "samples_total": 2528,
+    "samples_active": 2309,
+    "length_difference": 0
+  },
+  {
+    "trial": "V_Fun_TibFix",
+    "segment": "femur",
+    "samples_total": 4327,
+    "samples_active": 4146,
+    "length_difference": 0
+  },
+  {
+    "trial": "V_Fun_TibFix",
+    "segment": "tibia",
+    "samples_total": 4327,
+    "samples_active": 3390,
+    "length_difference": 0
+  }
+]

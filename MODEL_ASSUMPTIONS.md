@@ -1,0 +1,11 @@
+# Modeling assumptions
+
+- The observability example is a planar gravity/gyro model with negligible linear acceleration in its gravity term, known sensor-to-segment frames, independent unknown segment drives and no constraining femur prior. A preserved measurement family, not Jacobian rank alone, justifies its limited output ambiguity. It is not a theorem about every dynamic wearable problem.
+- The illustrative force null space concerns net moment decomposition. No ACL constitutive law, contact model or ligament-force solution is supplied.
+- The supplied scaled Gait2392 model has one independent knee coordinate, 92 muscle elements and no ligament elements. Its translations are prescribed coordinate functions. Forward geometry/virtual sensing was executed; original authors supplied IK/ID. Muscle activation/forces, ACL loading and anatomical population uncertainty were not solved.
+- Human learning uses published paired signals and model-derived references, 0.2-s causal lag features after offline antialias filtering. True end-to-end streaming latency is not established. Inputs retain native published gains. Reference/gyro consistency is unresolved.
+- Bone calibration assumes a constant proper sensor/cluster rotation plus constant bias. Optical angular velocity is a noisy derived reference; isolated derivative spikes invalidate treating all residuals as ordinary measurement noise. Excitation information is normalized shape, without a specified noise-scaled CRB.
+- Conformal interpretation assumes exchangeable complete participant recordings, correct reference interpretation, fixed independent training and separate target calibration. Four people and one test person are an illustration, not calibrated clinical reliability under shift.
+- C resource evidence applies to a fixed affine feature map and synthetic linker harness. Offline preprocessing, radio, peripheral drivers, history buffer, complete uncertainty and peak stack are absent. No board timing or energy is inferred from manufacturer specifications.
+
+All sensitivity examples, simulations and perturbations are computational, not human injuries or physical device measurements. Literature-derived anatomical ranges were not used to invent unsupported tissue-force outputs.

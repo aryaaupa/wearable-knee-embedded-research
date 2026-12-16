@@ -1,0 +1,7 @@
+# Executed project and next scientific gate
+
+Requested target: Nature Biotechnology; original motivation: sparse wearable orthopedic biomechanics and embedded systems. Constraints: public legal data, no new human subjects, no fabricated clinical/hardware results, no autonomous submission or human declarations.
+
+Completed checkpoint: targeted clinical/engineering literature identities and comparison; three public dataset acquisitions/checksums; frozen secondary protocol; ten-participant/444-cycle nested benchmark and complete sensing grid; participant-level uncertainty illustration; one-limb calibration analysis; restricted analytical/numerical observability check; OpenSim forward capability/synthetic sensor check; independent 25-participant/491-trial marker/IMU diagnostic; fitted C affine export and two ARM builds; figures; working manuscript/supplement in PDF/DOCX/LaTeX; internal adversarial review and public handoff.
+
+Next gate: resolve primary physical consistency, obtain substantive orthopedic interpretation and establish a specific original capability beyond direct precedents. Do not add larger sweeps merely to obtain favorable results. If reference corrections become defensible, document them, freeze a revised protocol and evaluate on untouched independent evidence. New human data, clinical decisions and journal submissions remain outside current authorization. `HUMAN_REVIEW_REQUIRED.md` names the critical scientific and declaration prerequisites.

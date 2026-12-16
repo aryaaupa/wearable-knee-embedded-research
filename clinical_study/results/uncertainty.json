@@ -1,0 +1,126 @@
+[
+  {
+    "target": "flexion_deg",
+    "condition": "unperturbed",
+    "alpha": 1000.0,
+    "calibration_subjects": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "train_subjects": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "test_subject": 10,
+    "calibration_max_scores": [
+      70.63518362383269,
+      69.91867771552413,
+      58.229082036472974,
+      74.64789087157456
+    ],
+    "nominal": 0.8,
+    "half_width": 74.64789087157456,
+    "pointwise_coverage": 0.9945380063723259,
+    "simultaneous_participant_covered": false,
+    "test_samples": 2197,
+    "rmse": 25.926665759352694
+  },
+  {
+    "target": "flexion_deg",
+    "condition": "rotation15deg",
+    "alpha": 1000.0,
+    "calibration_subjects": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "train_subjects": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "test_subject": 10,
+    "calibration_max_scores": [
+      70.63518362383269,
+      69.91867771552413,
+      58.229082036472974,
+      74.64789087157456
+    ],
+    "nominal": 0.8,
+    "half_width": 74.64789087157456,
+    "pointwise_coverage": 0.9922621756941283,
+    "simultaneous_participant_covered": false,
+    "test_samples": 2197,
+    "rmse": 26.34907772586109
+  },
+  {
+    "target": "net_torque_Nm_kg",
+    "condition": "unperturbed",
+    "alpha": 1000.0,
+    "calibration_subjects": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "train_subjects": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "test_subject": 10,
+    "calibration_max_scores": [
+      1.1079269813579193,
+      1.3561697723220822,
+      1.345600464170333,
+      1.2454715294836536
+    ],
+    "nominal": 0.8,
+    "half_width": 1.3561697723220822,
+    "pointwise_coverage": 1.0,
+    "simultaneous_participant_covered": true,
+    "test_samples": 2197,
+    "rmse": 0.35197917595957245
+  },
+  {
+    "target": "net_torque_Nm_kg",
+    "condition": "rotation15deg",
+    "alpha": 1000.0,
+    "calibration_subjects": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "train_subjects": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "test_subject": 10,
+    "calibration_max_scores": [
+      1.1079269813579193,
+      1.3561697723220822,
+      1.345600464170333,
+      1.2454715294836536
+    ],
+    "nominal": 0.8,
+    "half_width": 1.3561697723220822,
+    "pointwise_coverage": 1.0,
+    "simultaneous_participant_covered": true,
+    "test_samples": 2197,
+    "rmse": 0.34948264019070885
+  }
+]

@@ -1,0 +1,19 @@
+name: Verify research artifacts
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  artifact-and-affine:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.3.5
+      - name: Verify shipped hashes and portable affine arithmetic
+        run: python clinical_study/scripts/verify_exported.py
+# This job deliberately does not claim a rerun of multi-GB public data analyses,
+# clinical validation, independent peer review or physical MCU measurements.

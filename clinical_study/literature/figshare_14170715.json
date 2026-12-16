@@ -1,0 +1,213 @@
+{
+  "files": [
+    {
+      "id": 26706995,
+      "name": "M_120_f_60.mat",
+      "size": 8912658,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/26706995",
+      "supplied_md5": "c2d1ec2cdc938eeed365ece21f28050a",
+      "computed_md5": "c2d1ec2cdc938eeed365ece21f28050a",
+      "mimetype": "application/octet-stream"
+    },
+    {
+      "id": 26706998,
+      "name": "M_120_m_60.mat",
+      "size": 8164286,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/26706998",
+      "supplied_md5": "c8e9acb1fd965e45f1edad5a2ad9f887",
+      "computed_md5": "c8e9acb1fd965e45f1edad5a2ad9f887",
+      "mimetype": "application/octet-stream"
+    },
+    {
+      "id": 26707001,
+      "name": "M_120_m_110.mat",
+      "size": 8232761,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/26707001",
+      "supplied_md5": "0b5fd2111f25602836cabefd65a0c316",
+      "computed_md5": "0b5fd2111f25602836cabefd65a0c316",
+      "mimetype": "application/octet-stream"
+    },
+    {
+      "id": 26707004,
+      "name": "M_120_s_60.mat",
+      "size": 8188459,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/26707004",
+      "supplied_md5": "68329b8c2745f7d81455ef9ea5837bb7",
+      "computed_md5": "68329b8c2745f7d81455ef9ea5837bb7",
+      "mimetype": "application/octet-stream"
+    },
+    {
+      "id": 26707007,
+      "name": "M_120_s_110.mat",
+      "size": 8042243,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/26707007",
+      "supplied_md5": "dac92eef952e2de778572c94e787b21d",
+      "computed_md5": "dac92eef952e2de778572c94e787b21d",
+      "mimetype": "application/octet-stream"
+    },
+    {
+      "id": 26707010,
+      "name": "M_15_f_110.mat",
+      "size": 1386079,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/26707010",
+      "supplied_md5": "d368ec26a2a132ff9a1173d2d09a9553",
+      "computed_md5": "d368ec26a2a132ff9a1173d2d09a9553",
+      "mimetype": "application/octet-stream"
+    },
+    {
+      "id": 26707013,
+      "name": "M_15_m_110.mat",
+      "size": 1510344,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/26707013",
+      "supplied_md5": "bd974a0aa3eeeee89b696b3e170d1970",
+      "computed_md5": "bd974a0aa3eeeee89b696b3e170d1970",
+      "mimetype": "application/octet-stream"
+    },
+    {
+      "id": 26707016,
+      "name": "M_15_s_60.mat",
+      "size": 1641669,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/26707016",
+      "supplied_md5": "951f182a773da5c2b322cd28441fc690",
+      "computed_md5": "951f182a773da5c2b322cd28441fc690",
+      "mimetype": "application/octet-stream"
+    },
+    {
+      "id": 26707019,
+      "name": "M_15_s_110.mat",
+      "size": 2014344,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/26707019",
+      "supplied_md5": "96fa72f1ad9ebe442fb88ae83358f1bf",
+      "computed_md5": "96fa72f1ad9ebe442fb88ae83358f1bf",
+      "mimetype": "application/octet-stream"
+    },
+    {
+      "id": 26707022,
+      "name": "M_30_f_60.mat",
+      "size": 2220242,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/26707022",
+      "supplied_md5": "5b73e97c0336819d6e6d9fe3eff47b43",
+      "computed_md5": "5b73e97c0336819d6e6d9fe3eff47b43",
+      "mimetype": "application/octet-stream"
+    },
+    {
+      "id": 26707025,
+      "name": "M_30_f_110.mat",
+      "size": 2384462,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/26707025",
+      "supplied_md5": "dd42aa392aa744e55ebc0f0462cb6e6f",
+      "computed_md5": "dd42aa392aa744e55ebc0f0462cb6e6f",
+      "mimetype": "application/octet-stream"
+    },
+    {
+      "id": 26707028,
+      "name": "M_30_m_60.mat",
+      "size": 2275375,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/26707028",
+      "supplied_md5": "59fa9f6b41e073a1c75d6d2673a6d9de",
+      "computed_md5": "59fa9f6b41e073a1c75d6d2673a6d9de",
+      "mimetype": "application/octet-stream"
+    },
+    {
+      "id": 26707034,
+      "name": "M_30_s_60.mat",
+      "size": 2533016,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/26707034",
+      "supplied_md5": "cf985f5ae5c3ec99d273a59da267777a",
+      "computed_md5": "cf985f5ae5c3ec99d273a59da267777a",
+      "mimetype": "application/octet-stream"
+    },
+    {
+      "id": 26707037,
+      "name": "M_30_s_110.mat",
+      "size": 2334934,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/26707037",
+      "supplied_md5": "ab2f13d20f07f452fce0648c2b3c5ef3",
+      "computed_md5": "ab2f13d20f07f452fce0648c2b3c5ef3",
+      "mimetype": "application/octet-stream"
+    }
+  ],
+  "folder_structure": {},
+  "authors": [
+    {
+      "id": 7900892,
+      "full_name": "Ive Weygers",
+      "first_name": "Ive",
+      "last_name": "Weygers",
+      "is_active": true,
+      "url_name": "Ive_Weygers",
+      "orcid_id": "0000-0001-9858-1293"
+    }
+  ],
+  "custom_fields": [],
+  "figshare_url": "https://figshare.com/articles/dataset/Mixed_plane_movement/14170715",
+  "download_disabled": false,
+  "description": "Dynamic cadaveric movements in a changing movement plane",
+  "funding": null,
+  "funding_list": [],
+  "version": 1,
+  "status": "public",
+  "size": 59840872,
+  "created_date": "2021-03-05T21:29:18Z",
+  "modified_date": "2021-03-05T21:29:21Z",
+  "is_public": true,
+  "is_confidential": false,
+  "is_metadata_record": false,
+  "confidential_reason": "",
+  "metadata_reason": "",
+  "license": {
+    "value": null,
+    "name": null,
+    "url": null
+  },
+  "tags": [
+    "biomechanics, general",
+    "Biomechanics"
+  ],
+  "keywords": [
+    "biomechanics, general",
+    "Biomechanics"
+  ],
+  "categories": [],
+  "references": [],
+  "has_linked_file": false,
+  "citation": "Weygers, Ive (2021). Mixed plane movement. figshare. Dataset. https://doi.org/10.6084/m9.figshare.14170715.v1",
+  "related_materials": [],
+  "is_embargoed": false,
+  "embargo_date": null,
+  "embargo_type": "file",
+  "embargo_title": "",
+  "embargo_reason": "",
+  "embargo_options": [],
+  "id": 14170715,
+  "title": "Mixed plane movement",
+  "doi": "10.6084/m9.figshare.14170715.v1",
+  "handle": "",
+  "url": "https://api.figshare.com/v2/articles/14170715",
+  "published_date": "2021-03-05T21:29:18Z",
+  "thumb": "",
+  "defined_type": 3,
+  "defined_type_name": "dataset",
+  "group_id": null,
+  "url_private_api": "https://api.figshare.com/v2/account/articles/14170715",
+  "url_public_api": "https://api.figshare.com/v2/articles/14170715",
+  "url_private_html": "https://figshare.com/account/articles/14170715",
+  "url_public_html": "https://figshare.com/articles/dataset/Mixed_plane_movement/14170715",
+  "timeline": {},
+  "resource_title": null,
+  "resource_doi": null
+}

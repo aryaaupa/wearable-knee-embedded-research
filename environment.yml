@@ -1,0 +1,9 @@
+name: wearable-knee-research
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12.14
+  - pip=25.0.1
+  - pip:
+      - -r clinical_study/requirements.txt
+# External build tools: GCC/Make, xPack ARM GNU 14.2.1-1.1, pandoc and XeLaTeX.

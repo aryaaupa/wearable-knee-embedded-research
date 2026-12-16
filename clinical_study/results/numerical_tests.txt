@@ -1,0 +1,13 @@
+test_conformal_rank_feasibility (__main__.NumericalChecks.test_conformal_rank_feasibility) ... ok
+test_marker_frame_and_angular_velocity (__main__.NumericalChecks.test_marker_frame_and_angular_velocity) ... ok
+test_real_features_preserve_cycles_and_history (__main__.NumericalChecks.test_real_features_preserve_cycles_and_history) ... ok
+test_reference_units_checked (__main__.NumericalChecks.test_reference_units_checked) ... ok
+test_rotation_bias_recovery (__main__.NumericalChecks.test_rotation_bias_recovery) ... ok
+test_single_axis_calibration_has_null_direction (__main__.NumericalChecks.test_single_axis_calibration_has_null_direction) ... ok
+test_subject_cap_and_disjointness (__main__.NumericalChecks.test_subject_cap_and_disjointness) ... ok
+test_unobservable_output_counterexample (__main__.NumericalChecks.test_unobservable_output_counterexample) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 9.795s
+
+OK

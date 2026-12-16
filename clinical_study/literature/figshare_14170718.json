@@ -1,0 +1,123 @@
+{
+  "files": [
+    {
+      "id": 26707043,
+      "name": "V_Fun_FemFix.mat",
+      "size": 1567423,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/26707043",
+      "supplied_md5": "f142e9e4c867f30e5491d46be363c894",
+      "computed_md5": "f142e9e4c867f30e5491d46be363c894",
+      "mimetype": "application/octet-stream"
+    },
+    {
+      "id": 26707046,
+      "name": "V_Fun_FemFix_rot.mat",
+      "size": 1551671,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/26707046",
+      "supplied_md5": "24c116b5f2c311392b6854167f4e438e",
+      "computed_md5": "24c116b5f2c311392b6854167f4e438e",
+      "mimetype": "application/octet-stream"
+    },
+    {
+      "id": 26707049,
+      "name": "V_Fun_TibFix.mat",
+      "size": 2698808,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/26707049",
+      "supplied_md5": "8a60c70505e58f0ceefaa220b5783f28",
+      "computed_md5": "8a60c70505e58f0ceefaa220b5783f28",
+      "mimetype": "application/octet-stream"
+    },
+    {
+      "id": 26707052,
+      "name": "H_Fun_FemFix.mat",
+      "size": 2707667,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/26707052",
+      "supplied_md5": "3a634c2cc4ac86bbdff355c45641d8f6",
+      "computed_md5": "3a634c2cc4ac86bbdff355c45641d8f6",
+      "mimetype": "application/octet-stream"
+    },
+    {
+      "id": 26707055,
+      "name": "H_Fun_TibFix.mat",
+      "size": 2542828,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/26707055",
+      "supplied_md5": "321934c64e48f427fff5ccc7628dc423",
+      "computed_md5": "321934c64e48f427fff5ccc7628dc423",
+      "mimetype": "application/octet-stream"
+    }
+  ],
+  "folder_structure": {},
+  "authors": [
+    {
+      "id": 7900892,
+      "full_name": "Ive Weygers",
+      "first_name": "Ive",
+      "last_name": "Weygers",
+      "is_active": true,
+      "url_name": "Ive_Weygers",
+      "orcid_id": "0000-0001-9858-1293"
+    }
+  ],
+  "custom_fields": [],
+  "figshare_url": "https://figshare.com/articles/dataset/Functional_movements/14170718",
+  "download_disabled": false,
+  "description": "Additional recordings of functional limb movements.",
+  "funding": null,
+  "funding_list": [],
+  "version": 1,
+  "status": "public",
+  "size": 11068397,
+  "created_date": "2021-03-05T21:28:18Z",
+  "modified_date": "2021-03-05T21:28:21Z",
+  "is_public": true,
+  "is_confidential": false,
+  "is_metadata_record": false,
+  "confidential_reason": "",
+  "metadata_reason": "",
+  "license": {
+    "value": null,
+    "name": null,
+    "url": null
+  },
+  "tags": [
+    "biomechanics, general",
+    "Biomechanics"
+  ],
+  "keywords": [
+    "biomechanics, general",
+    "Biomechanics"
+  ],
+  "categories": [],
+  "references": [],
+  "has_linked_file": false,
+  "citation": "Weygers, Ive (2021). Functional movements. figshare. Dataset. https://doi.org/10.6084/m9.figshare.14170718.v1",
+  "related_materials": [],
+  "is_embargoed": false,
+  "embargo_date": null,
+  "embargo_type": "file",
+  "embargo_title": "",
+  "embargo_reason": "",
+  "embargo_options": [],
+  "id": 14170718,
+  "title": "Functional movements",
+  "doi": "10.6084/m9.figshare.14170718.v1",
+  "handle": "",
+  "url": "https://api.figshare.com/v2/articles/14170718",
+  "published_date": "2021-03-05T21:28:18Z",
+  "thumb": "",
+  "defined_type": 3,
+  "defined_type_name": "dataset",
+  "group_id": null,
+  "url_private_api": "https://api.figshare.com/v2/account/articles/14170718",
+  "url_public_api": "https://api.figshare.com/v2/articles/14170718",
+  "url_private_html": "https://figshare.com/account/articles/14170718",
+  "url_public_html": "https://figshare.com/articles/dataset/Functional_movements/14170718",
+  "timeline": {},
+  "resource_title": null,
+  "resource_doi": null
+}

@@ -1,40 +1,40 @@
-# Calibration-aware wearable inference on constrained microcontrollers
+# Wearable knee biomechanics and embedded research
 
 [![Verify embedded core](https://github.com/aryaaupa/wearable-knee-embedded-research/actions/workflows/verify.yml/badge.svg)](https://github.com/aryaaupa/wearable-knee-embedded-research/actions/workflows/verify.yml)
 
-Research software for developing an embedded-systems paper on sparse wearable knee assessment. Intended targets are the MSPM0G3507 (Cortex-M0+) and an explicitly identified Cortex-M4 device. **This is work in progress, not a validated ACL-monitoring system or a submission-ready paper.**
+An executed public-data investigation of sparse knee sensing, reference validity and constrained embedded inference. Requested journal: **Nature Biotechnology**. **Current status: a research working draft; scientific and human-review prerequisites remain before submission.** No new participants, clinical trial, patient treatment, journal submission or editor contact occurred.
 
-## Current status
+## Manuscript and research package
 
-The requested journal is now **Nature Biotechnology**. The [journal-specific assessment](submission/nature_biotechnology/READINESS_ASSESSMENT.md), [PDF assessment](submission/nature_biotechnology/ASSESSMENT_REPORT.pdf) and [verified checklist](submission/nature_biotechnology/SUBMISSION_CHECKLIST.md) record the current requirements and scientific blockers. **This is not a submission-ready manuscript.** A new biotechnology-relevant capability and independent biomechanical validation have not been demonstrated; the attached research protocol does not restore the missing original manuscript. No submission or editor contact has been made.
+- [Manuscript PDF](clinical_study/manuscript/main.pdf) · [Editable Word](clinical_study/manuscript/main.docx) · [LaTeX](clinical_study/manuscript/main.tex)
+- [Supplement PDF](clinical_study/manuscript/supplementary.pdf) · [Supplement Word](clinical_study/manuscript/supplementary.docx) · [Verified BibTeX](clinical_study/manuscript/references.bib)
+- [Eight reproducible figures](clinical_study/figures) · [All numerical results](clinical_study/results) · [Run instructions](clinical_study/README.md)
+- [Clinical evidence review](clinical_study/CLINICAL_EVIDENCE_REVIEW.md) · [Protocol](clinical_study/PROTOCOL.md) · [Novelty assessment](NOVELTY_ASSESSMENT.md)
+- [Orthopedic co-author work](ORTHOPEDIC_REVIEW.md) · [Critical prerequisites](HUMAN_REVIEW_REQUIRED.md) · [Internal review](clinical_study/INTERNAL_PEER_REVIEW.md) · [Journal strategy](clinical_study/JOURNAL_STRATEGY.md)
 
-The available embedded extension is uploaded to this public repository with the user's explicit approval. GitHub-hosted CI verifies the host tests and Cortex-M0+/M4 cross-compilation; this badge indicates software checks, not scientific or clinical validation.
+## What was actually executed
 
-The previous feasibility archive is absent from this new cloud workspace. See [ARCHIVE_RECOVERY.md](ARCHIVE_RECOVERY.md). Its PDFs, bibliography and prior results are **not yet restored or uploaded**. The importer will preserve them under `research_checkpoint/` once the exact ZIP is available.
+Three legally public datasets were downloaded and checksum-verified. The primary benchmark used 10 healthy adults and 444 right-foot cycles, with participant-held-out evaluation, nested ridge tuning, conventional boosting, a complete rate/channel grid and participant-level uncertainty. A separate bone-mounted dataset supplied 53 trials on one cadaveric limb. An independently collected 25-person dataset supplied 491 valid marker/IMU diagnostic trials. Neither dataset provides validated injury outcomes or a new clinical trial here.
 
-New work in this repository adds a small freestanding integer firmware core, deterministic host tests, target-compilation/resource inspection scripts, CI and an embedded-paper evidence protocol. Its input is **already estimated, unwrapped segment tilt**, not raw accelerometer/gyroscope samples. The cost and error of obtaining that tilt must be included before making end-to-end wearable claims.
+The primary benchmark's physical signal/reference consistency is unresolved. Its errors are therefore **provisional**, not evidence that no sparse sensor can estimate knee motion. An actual OpenSim model audit showed one independent knee coordinate and no ligament elements. The restricted mathematical ambiguity example does not establish a new general observability theorem or ACL-loading limit.
 
-## What would make this a strong embedded-systems paper
+A fitted affine C kernel matched Python on 2,000 held-out inputs and compiled for Cortex-M0+ and Cortex-M4. These are host/compiler results, not measured MCU latency, energy, peak wearable RAM or clinical usefulness. Correct arithmetic and small code do not establish the missing orthopedic/biotechnology capability. See [limitations](LIMITATIONS.md) and [failure log](FAILURE_LOG.md).
 
-The contribution must demonstrate a useful sensing/computation decision under a real MCU resource budget. A candidate question is whether calibration-aware abstention and sample budgeting give better error–coverage–resource trade-offs than fixed-rate/fixed-budget baselines. That advantage is **a hypothesis**, not an established new result. See [the paper protocol](docs/EMBEDDED_PAPER_PROTOCOL.md) for competitors, controls, falsification and stopping criteria.
+## Reproduce
 
-Evidence levels are kept separate: host correctness, target compiler outputs, emulation, analytical models and physical board measurements. Compiler resource estimates alone do not establish energy or latency. Device measurements and independent biomechanical references remain missing.
+```bash
+bash clinical_study/reproduce.sh
+```
 
-## Build and verify
+See [dependencies and external tools](clinical_study/README.md). All quantitative figures come from saved computational outputs. Original third-party archives/full texts/toolchains are excluded from Git; verified metadata, attribution and checksums remain. The user explicitly approved this public upload. Unconfirmed authorship, ethics, funding, conflicts and code rights are not silently declared.
+
+## Earlier embedded continuation
+
+The separate [integer firmware core](firmware) consumes already-estimated unwrapped segment tilt, not raw IMUs. Its host tests and compiler evidence remain available:
 
 ```bash
 make test
 python experiments/compile_targets.py --toolchain /path/to/arm-gnu-toolchain
 ```
 
-Host tests require GCC, Make and Python 3.12. Target inspection uses xPack ARM GNU Toolchain 14.2.1-1.1 (GCC 14.2.1); its exact source/checksum are in configs/toolchain_source.json. Target builds produce Cortex-M0+ and Cortex-M4 freestanding ELF images, disassembly, size and stack-usage reports. They are compiler artifacts, not hardware measurements or a board-ready sensor acquisition application. Executed results are in [reports/TARGET_COMPILATION.md](reports/TARGET_COMPILATION.md).
-
-```bash
-python experiments/import_checkpoint.py /path/to/research_project_checkpoint.zip
-```
-
-The importer restores the exact previous checkpoint only if its recorded SHA256 matches. Do not replace missing original artifacts with invented files or repeat prior numerical claims without restoring and checking their evidence.
-
-## Research boundaries
-
-The code conditions uncertainty on supplied sensor-error/calibration variances. It cannot detect an incorrect calibration distribution from signals alone, estimate ACL force, or issue return-to-sport clearance. Anatomical modelling and clinical validity are separate requirements. No human co-author roles, conflicts or ethics determinations are invented. Third-party data/toolchains retain their licences; no broad licence is assigned on behalf of unconfirmed human authors.
+The existing CI badge covers those original embedded tests/builds, not clinical validation or the complete data analysis. The [research-artifact workflow](.github/workflows/research-artifacts.yml) separately checks shipped hashes and synthetic C arithmetic, without claiming to rerun public-data analyses or clinical validation. Full local verification outputs are in the research results. The earlier feasibility archive remains missing; [recovery status](ARCHIVE_RECOVERY.md). This newly executed checkpoint does not pretend to recover its files/results.

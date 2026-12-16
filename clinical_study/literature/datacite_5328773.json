@@ -1,0 +1,229 @@
+{
+  "data": {
+    "id": "10.6084/m9.figshare.c.5328773",
+    "type": "dois",
+    "attributes": {
+      "doi": "10.6084/m9.figshare.c.5328773",
+      "prefix": "10.6084",
+      "suffix": "m9.figshare.c.5328773",
+      "identifiers": [],
+      "alternateIdentifiers": [],
+      "creators": [
+        {
+          "name": "Weygers, Ive",
+          "nameType": "Personal",
+          "givenName": "Ive",
+          "familyName": "Weygers",
+          "affiliation": [],
+          "nameIdentifiers": [
+            {
+              "schemeUri": "https://orcid.org",
+              "nameIdentifier": "https://orcid.org/0000-0001-9858-1293",
+              "nameIdentifierScheme": "ORCID"
+            }
+          ]
+        },
+        {
+          "name": "Kok, Manon",
+          "nameType": "Personal",
+          "givenName": "Manon",
+          "familyName": "Kok",
+          "affiliation": [],
+          "nameIdentifiers": []
+        },
+        {
+          "name": "Seel, Thomas",
+          "nameType": "Personal",
+          "givenName": "Thomas",
+          "familyName": "Seel",
+          "affiliation": [],
+          "nameIdentifiers": []
+        },
+        {
+          "name": "Shah, Darshan",
+          "nameType": "Personal",
+          "givenName": "Darshan",
+          "familyName": "Shah",
+          "affiliation": [],
+          "nameIdentifiers": []
+        },
+        {
+          "name": "Taylan, Or\u00e7un",
+          "nameType": "Personal",
+          "givenName": "Or\u00e7un",
+          "familyName": "Taylan",
+          "affiliation": [],
+          "nameIdentifiers": []
+        },
+        {
+          "name": "Scheys, Lennart",
+          "nameType": "Personal",
+          "givenName": "Lennart",
+          "familyName": "Scheys",
+          "affiliation": [],
+          "nameIdentifiers": []
+        },
+        {
+          "name": "Hallez, Hans",
+          "nameType": "Personal",
+          "givenName": "Hans",
+          "familyName": "Hallez",
+          "affiliation": [],
+          "nameIdentifiers": []
+        },
+        {
+          "name": "Claeys, Kurt",
+          "nameType": "Personal",
+          "givenName": "Kurt",
+          "familyName": "Claeys",
+          "affiliation": [],
+          "nameIdentifiers": []
+        }
+      ],
+      "titles": [
+        {
+          "title": "Reference in-vitro dataset for inertial-sensor-to-bone alignment applied to the tibiofemoral joint"
+        }
+      ],
+      "publisher": "figshare",
+      "container": {},
+      "publicationYear": 2021,
+      "subjects": [
+        {
+          "subject": "110601 Biomechanics",
+          "subjectScheme": "FOR"
+        },
+        {
+          "subject": "FOS: Health sciences",
+          "schemeUri": "http://www.oecd.org/science/inno/38235147.pdf",
+          "subjectScheme": "Fields of Science and Technology (FOS)"
+        },
+        {
+          "subject": "FOS: Health sciences",
+          "subjectScheme": "Fields of Science and Technology (FOS)"
+        },
+        {
+          "subject": "90305 Rehabilitation Engineering",
+          "subjectScheme": "FOR"
+        },
+        {
+          "subject": "FOS: Medical engineering",
+          "schemeUri": "http://www.oecd.org/science/inno/38235147.pdf",
+          "subjectScheme": "Fields of Science and Technology (FOS)"
+        },
+        {
+          "subject": "FOS: Medical engineering",
+          "subjectScheme": "Fields of Science and Technology (FOS)"
+        }
+      ],
+      "contributors": [],
+      "dates": [
+        {
+          "date": "2021-03-05",
+          "dateType": "Created"
+        },
+        {
+          "date": "2021-03-05",
+          "dateType": "Updated"
+        },
+        {
+          "date": "2021",
+          "dateType": "Issued"
+        }
+      ],
+      "language": null,
+      "types": {
+        "ris": "GEN",
+        "bibtex": "misc",
+        "citeproc": "article",
+        "schemaOrg": "Collection",
+        "resourceType": "Collection",
+        "resourceTypeGeneral": "Collection"
+      },
+      "relatedIdentifiers": [],
+      "relatedItems": [],
+      "sizes": [],
+      "formats": [],
+      "version": null,
+      "rightsList": [
+        {
+          "rights": "Creative Commons Attribution 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        }
+      ],
+      "descriptions": [
+        {
+          "description": "Authors: <br>Ive Weygers (1), Manon Kok (2), Thomas Seel (3), Darshan Shah (4), Or\u00e7un Taylan (4), Lennart Scheys (4, 5), Hans Hallez (6), and Kurt Claeys (1) <br>Affiliations: 1. KU Leuven campus Bruges, Department of Rehabilitation Sciences, Bruges, 8200, Belgium 2. TU Delft, Department of Mechanical, Maritime and Materials Engineering, Delft, 2628 CD, the Netherlands 3. Technische Universit\u00e4t Berlin, Control Systems Group, Berlin, 10623, Germany 4. KU Leuven, Department of Development and Regeneration, Institute for Orthopaedic Research and Training (IORT), Leuven, 3000, Belgium 5. University Hospitals Leuven, Division of Orthopaedics, Leuven, 3000, Belgium 6. KU Leuven campus Bruges, Department of Computer Sciences, Bruges, 8200, Belgium<br> This dataset comprises extensive dynamic movements that are recorded with multimodal measurements including trajectories of optical and virtual (via computed tomography) anatomical markers, reference kinematics, inertial measurements, transformation matrices and visualization tools. The dataset can be used either as a ground-truth reference or to advance research in inertial-sensor-to-bone-alignment.<br><br>Corresponding author contact info: ive.weygers@kuleuven.be<br>GitHub Repository with related code: https://github.com/IveW/IS2B<br><br>",
+          "descriptionType": "Abstract"
+        }
+      ],
+      "geoLocations": [],
+      "fundingReferences": [],
+      "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjEvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC42MDg0L005LkZJR1NIQVJFLkMuNTMyODc3MzwvaWRlbnRpZmllcj4KICA8Y3JlYXRvcnM+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lPkl2ZSBXZXlnZXJzPC9jcmVhdG9yTmFtZT4KICAgICAgPG5hbWVJZGVudGlmaWVyIG5hbWVJZGVudGlmaWVyU2NoZW1lPSJPUkNJRCIgc2NoZW1lVVJJPSJodHRwOi8vb3JjaWQub3JnIj4wMDAwLTAwMDEtOTg1OC0xMjkzPC9uYW1lSWRlbnRpZmllcj4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWU+TWFub24gS29rPC9jcmVhdG9yTmFtZT4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWU+VGhvbWFzIFNlZWw8L2NyZWF0b3JOYW1lPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZT5EYXJzaGFuIFNoYWg8L2NyZWF0b3JOYW1lPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZT5PcsOndW4gVGF5bGFuPC9jcmVhdG9yTmFtZT4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWU+TGVubmFydCBTY2hleXM8L2NyZWF0b3JOYW1lPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZT5IYW5zIEhhbGxlejwvY3JlYXRvck5hbWU+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lPkt1cnQgQ2xhZXlzPC9jcmVhdG9yTmFtZT4KICAgIDwvY3JlYXRvcj4KICA8L2NyZWF0b3JzPgogIDx0aXRsZXM+CiAgICA8dGl0bGU+UmVmZXJlbmNlIGluLXZpdHJvIGRhdGFzZXQgZm9yIGluZXJ0aWFsLXNlbnNvci10by1ib25lIGFsaWdubWVudCBhcHBsaWVkIHRvIHRoZSB0aWJpb2ZlbW9yYWwgam9pbnQ8L3RpdGxlPgogIDwvdGl0bGVzPgogIDxkZXNjcmlwdGlvbnM+CiAgICA8ZGVzY3JpcHRpb24gZGVzY3JpcHRpb25UeXBlPSJBYnN0cmFjdCI+QXV0aG9yczogJmx0O2RpdiZndDsmbHQ7YnImZ3Q7Jmx0Oy9kaXYmZ3Q7Jmx0O2RpdiZndDtJdmUgV2V5Z2VycyAoMSksIE1hbm9uIEtvayAoMiksIFRob21hcyBTZWVsICgzKSwgRGFyc2hhbiBTaGFoICg0KSwgT3LDp3VuIFRheWxhbiAoNCksIExlbm5hcnQgU2NoZXlzICg0LCA1KSwgSGFucyBIYWxsZXogKDYpLCBhbmQgS3VydCBDbGFleXMgKDEpICZsdDsvZGl2Jmd0OyZsdDtkaXYmZ3Q7Jmx0O2JyJmd0OyZsdDsvZGl2Jmd0OyZsdDtkaXYmZ3Q7QWZmaWxpYXRpb25zOiAmbHQ7L2RpdiZndDsmbHQ7ZGl2Jmd0OzEuIEtVIExldXZlbiBjYW1wdXMgQnJ1Z2VzLCBEZXBhcnRtZW50IG9mIFJlaGFiaWxpdGF0aW9uIFNjaWVuY2VzLCBCcnVnZXMsIDgyMDAsIEJlbGdpdW0gJmx0Oy9kaXYmZ3Q7Jmx0O2RpdiZndDsyLiBUVSBEZWxmdCwgRGVwYXJ0bWVudCBvZiBNZWNoYW5pY2FsLCBNYXJpdGltZSBhbmQgTWF0ZXJpYWxzIEVuZ2luZWVyaW5nLCBEZWxmdCwgMjYyOCBDRCwgdGhlIE5ldGhlcmxhbmRzICZsdDsvZGl2Jmd0OyZsdDtkaXYmZ3Q7My4gVGVjaG5pc2NoZSBVbml2ZXJzaXTDpHQgQmVybGluLCBDb250cm9sIFN5c3RlbXMgR3JvdXAsIEJlcmxpbiwgMTA2MjMsIEdlcm1hbnkgJmx0Oy9kaXYmZ3Q7Jmx0O2RpdiZndDs0LiBLVSBMZXV2ZW4sIERlcGFydG1lbnQgb2YgRGV2ZWxvcG1lbnQgYW5kIFJlZ2VuZXJhdGlvbiwgSW5zdGl0dXRlIGZvciBPcnRob3BhZWRpYyBSZXNlYXJjaCBhbmQgVHJhaW5pbmcgKElPUlQpLCBMZXV2ZW4sIDMwMDAsIEJlbGdpdW0gJmx0Oy9kaXYmZ3Q7Jmx0O2RpdiZndDs1LiBVbml2ZXJzaXR5IEhvc3BpdGFscyBMZXV2ZW4sIERpdmlzaW9uIG9mIE9ydGhvcGFlZGljcywgTGV1dmVuLCAzMDAwLCBCZWxnaXVtICZsdDsvZGl2Jmd0OyZsdDtkaXYmZ3Q7Ni4gS1UgTGV1dmVuIGNhbXB1cyBCcnVnZXMsIERlcGFydG1lbnQgb2YgQ29tcHV0ZXIgU2NpZW5jZXMsIEJydWdlcywgODIwMCwgQmVsZ2l1bSZsdDsvZGl2Jmd0OyZsdDtkaXYmZ3Q7Jmx0O2JyJmd0OyZsdDsvZGl2Jmd0OyZsdDtkaXYmZ3Q7ICAgJmx0O2RpdiZndDtUaGlzIGRhdGFzZXQgY29tcHJpc2VzIGV4dGVuc2l2ZSBkeW5hbWljIG1vdmVtZW50cyB0aGF0IGFyZSByZWNvcmRlZCB3aXRoIG11bHRpbW9kYWwgbWVhc3VyZW1lbnRzIGluY2x1ZGluZyB0cmFqZWN0b3JpZXMgb2Ygb3B0aWNhbCBhbmQgdmlydHVhbCAodmlhIGNvbXB1dGVkIHRvbW9ncmFwaHkpIGFuYXRvbWljYWwgbWFya2VycywgcmVmZXJlbmNlIGtpbmVtYXRpY3MsIGluZXJ0aWFsIG1lYXN1cmVtZW50cywgdHJhbnNmb3JtYXRpb24gbWF0cmljZXMgYW5kIHZpc3VhbGl6YXRpb24gdG9vbHMuIFRoZSBkYXRhc2V0IGNhbiBiZSB1c2VkIGVpdGhlciBhcyBhIGdyb3VuZC10cnV0aCByZWZlcmVuY2Ugb3IgdG8gYWR2YW5jZSByZXNlYXJjaCBpbiBpbmVydGlhbC1zZW5zb3ItdG8tYm9uZS1hbGlnbm1lbnQuJmx0O2JyJmd0OyZsdDsvZGl2Jmd0OyZsdDtkaXYmZ3Q7Jmx0O2JyJmd0OyZsdDsvZGl2Jmd0OyZsdDtkaXYmZ3Q7Jmx0O2RpdiZndDtDb3JyZXNwb25kaW5nIGF1dGhvciBjb250YWN0IGluZm86IGl2ZS53ZXlnZXJzQGt1bGV1dmVuLmJlJmx0Oy9kaXYmZ3Q7Jmx0O2RpdiZndDsmbHQ7YnImZ3Q7Jmx0Oy9kaXYmZ3Q7Jmx0O2RpdiZndDtHaXRIdWIgUmVwb3NpdG9yeSB3aXRoIHJlbGF0ZWQgY29kZTogaHR0cHM6Ly9naXRodWIuY29tL0l2ZVcvSVMyQiZsdDsvZGl2Jmd0OyZsdDsvZGl2Jmd0OyZsdDtkaXYmZ3Q7Jmx0O2JyJmd0OyZsdDsvZGl2Jmd0OyZsdDtkaXYmZ3Q7Jmx0O2JyJmd0OyZsdDsvZGl2Jmd0OyZsdDsvZGl2Jmd0OzwvZGVzY3JpcHRpb24+CiAgPC9kZXNjcmlwdGlvbnM+CiAgPHN1YmplY3RzPgogICAgPHN1YmplY3Qgc2NoZW1lVVJJPSJodHRwOi8vd3d3LmFicy5nb3YuYXUvYXVzc3RhdHMvYWJzQC5uc2YvMC82QkI0MjdBQjk2OTZDMjI1Q0EyNTc0MTgwMDA0NDYzRSIgc3ViamVjdFNjaGVtZT0iRk9SIj4xMTA2MDEgQmlvbWVjaGFuaWNzPC9zdWJqZWN0PgogICAgPHN1YmplY3Qgc2NoZW1lVVJJPSJodHRwOi8vd3d3LmFicy5nb3YuYXUvYXVzc3RhdHMvYWJzQC5uc2YvMC82QkI0MjdBQjk2OTZDMjI1Q0EyNTc0MTgwMDA0NDYzRSIgc3ViamVjdFNjaGVtZT0iRk9SIj45MDMwNSBSZWhhYmlsaXRhdGlvbiBFbmdpbmVlcmluZzwvc3ViamVjdD4KICA8L3N1YmplY3RzPgogIDxwdWJsaXNoZXI+Zmlnc2hhcmU8L3B1Ymxpc2hlcj4KICA8cHVibGljYXRpb25ZZWFyPjIwMjE8L3B1YmxpY2F0aW9uWWVhcj4KICA8ZGF0ZXM+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iQ3JlYXRlZCI+MjAyMS0wMy0wNTwvZGF0ZT4KICAgIDxkYXRlIGRhdGVUeXBlPSJVcGRhdGVkIj4yMDIxLTAzLTA1PC9kYXRlPgogIDwvZGF0ZXM+CiAgPHJlc291cmNlVHlwZSByZXNvdXJjZVR5cGVHZW5lcmFsPSJDb2xsZWN0aW9uIj5Db2xsZWN0aW9uPC9yZXNvdXJjZVR5cGU+CiAgPHJpZ2h0c0xpc3Q+CiAgICA8cmlnaHRzIHJpZ2h0c1VSST0iaHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LzQuMC8iPkNDIEJZIDQuMDwvcmlnaHRzPgogIDwvcmlnaHRzTGlzdD4KPC9yZXNvdXJjZT4=",
+      "url": "https://figshare.com/collections/Reference_in-vitro_dataset_for_inertial-sensor-to-bone_alignment_applied_to_the_tibiofemoral_joint/5328773",
+      "contentUrl": null,
+      "metadataVersion": 1,
+      "schemaVersion": "http://datacite.org/schema/kernel-4",
+      "source": "mds",
+      "isActive": true,
+      "state": "findable",
+      "reason": null,
+      "viewCount": 0,
+      "viewsOverTime": [],
+      "downloadCount": 0,
+      "downloadsOverTime": [],
+      "referenceCount": 0,
+      "citationCount": 0,
+      "citationsOverTime": [],
+      "partCount": 0,
+      "partOfCount": 0,
+      "versionCount": 0,
+      "versionOfCount": 0,
+      "created": "2021-03-05T15:19:30.000Z",
+      "registered": "2021-03-05T15:19:30.000Z",
+      "published": "2021",
+      "updated": "2021-03-05T21:38:52.000Z"
+    },
+    "relationships": {
+      "client": {
+        "data": {
+          "id": "figshare.ars",
+          "type": "clients"
+        }
+      },
+      "provider": {
+        "data": {
+          "id": "otjm",
+          "type": "providers"
+        }
+      },
+      "media": {
+        "data": {
+          "id": "10.6084/m9.figshare.c.5328773",
+          "type": "media"
+        }
+      },
+      "references": {
+        "data": []
+      },
+      "citations": {
+        "data": []
+      },
+      "parts": {
+        "data": []
+      },
+      "partOf": {
+        "data": []
+      },
+      "versions": {
+        "data": []
+      },
+      "versionOf": {
+        "data": []
+      }
+    }
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "data": {
+    "id": "10.6084/m9.figshare.14727231.v1",
+    "type": "dois",
+    "attributes": {
+      "doi": "10.6084/m9.figshare.14727231.v1",
+      "prefix": "10.6084",
+      "suffix": "m9.figshare.14727231.v1",
+      "identifiers": [],
+      "alternateIdentifiers": [],
+      "creators": [
+        {
+          "name": "Santos, Geise",
+          "givenName": "Geise",
+          "familyName": "Santos",
+          "affiliation": [],
+          "nameIdentifiers": []
+        },
+        {
+          "name": "Wanderley, Marcelo M.",
+          "givenName": "Marcelo M.",
+          "familyName": "Wanderley",
+          "affiliation": [],
+          "nameIdentifiers": []
+        },
+        {
+          "name": "tavares, Tiago",
+          "givenName": "Tiago",
+          "familyName": "tavares",
+          "nameIdentifiers": [
+            {
+              "schemeUri": "https://orcid.org",
+              "nameIdentifier": "https://orcid.org/0000-0002-9104-613X",
+              "nameIdentifierScheme": "ORCID"
+            }
+          ],
+          "affiliation": []
+        },
+        {
+          "name": "Rocha, Anderson",
+          "givenName": "Anderson",
+          "familyName": "Rocha",
+          "affiliation": [],
+          "nameIdentifiers": []
+        }
+      ],
+      "titles": [
+        {
+          "title": "A multi-sensor and cross-session human gait dataset captured through an optical system and inertial measurement units"
+        }
+      ],
+      "publisher": "figshare",
+      "container": {},
+      "publicationYear": 2021,
+      "subjects": [
+        {
+          "subject": "110601 Biomechanics",
+          "schemeUri": "http://www.abs.gov.au/ausstats/abs@.nsf/0/6BB427AB9696C225CA2574180004463E",
+          "subjectScheme": "FOR"
+        },
+        {
+          "subject": "FOS: Health sciences",
+          "schemeUri": "http://www.oecd.org/science/inno/38235147.pdf",
+          "subjectScheme": "Fields of Science and Technology (FOS)"
+        },
+        {
+          "subject": "110699 Human Movement and Sports Science not elsewhere classified",
+          "schemeUri": "http://www.abs.gov.au/ausstats/abs@.nsf/0/6BB427AB9696C225CA2574180004463E",
+          "subjectScheme": "FOR"
+        }
+      ],
+      "contributors": [],
+      "dates": [
+        {
+          "date": "2021-06-03",
+          "dateType": "Created"
+        },
+        {
+          "date": "2021-06-03",
+          "dateType": "Updated"
+        },
+        {
+          "date": "2021",
+          "dateType": "Issued"
+        }
+      ],
+      "language": null,
+      "types": {
+        "ris": "DATA",
+        "bibtex": "misc",
+        "citeproc": "dataset",
+        "schemaOrg": "Dataset",
+        "resourceType": "Dataset",
+        "resourceTypeGeneral": "Dataset"
+      },
+      "relatedIdentifiers": [
+        {
+          "relationType": "IsPreviousVersionOf",
+          "relatedIdentifier": "10.6084/m9.figshare.14727231",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "relatedItems": [],
+      "sizes": [
+        "1144297088 Bytes"
+      ],
+      "formats": [],
+      "version": null,
+      "rightsList": [
+        {
+          "rights": "Creative Commons Attribution 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        }
+      ],
+      "descriptions": [
+        {
+          "description": "This multi-sensor gait dataset comprises inertial and optical motion data from 25 subjects free of lower-limb injury, aged between 18 and 47 years. A smartphone and an IMU were attached to one of the subject's legs to capture accelerometer data, and 42 reflexive markers were taped over the whole body to record three-dimensional trajectories. The participants were instructed to walk on a straight-level walkway at their normal pace. Ten trials for each participant were recorded and preprocessed in each of two sessions, performed on different days. This amounts to 500 trials of three-dimensional trajectories, 500 trials of accelerations from the IMU, and 500 trials of accelerations from the smartphone.",
+          "descriptionType": "Abstract"
+        }
+      ],
+      "geoLocations": [],
+      "fundingReferences": [],
+      "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjEvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC42MDg0L005LkZJR1NIQVJFLjE0NzI3MjMxLlYxPC9pZGVudGlmaWVyPgogIDxjcmVhdG9ycz4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWU+R2Vpc2UgU2FudG9zPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5HZWlzZTwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5TYW50b3M8L2ZhbWlseU5hbWU+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lPk1hcmNlbG8gTS4gV2FuZGVybGV5PC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5NYXJjZWxvIE0uPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPldhbmRlcmxleTwvZmFtaWx5TmFtZT4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWU+VGlhZ28gdGF2YXJlczwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+VGlhZ288L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+dGF2YXJlczwvZmFtaWx5TmFtZT4KICAgICAgPG5hbWVJZGVudGlmaWVyIG5hbWVJZGVudGlmaWVyU2NoZW1lPSJPUkNJRCIgc2NoZW1lVVJJPSJodHRwOi8vb3JjaWQub3JnIj4wMDAwLTAwMDItOTEwNC02MTNYPC9uYW1lSWRlbnRpZmllcj4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWU+QW5kZXJzb24gUm9jaGE8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPkFuZGVyc29uPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPlJvY2hhPC9mYW1pbHlOYW1lPgogICAgPC9jcmVhdG9yPgogIDwvY3JlYXRvcnM+CiAgPHRpdGxlcz4KICAgIDx0aXRsZT5BIG11bHRpLXNlbnNvciBhbmQgY3Jvc3Mtc2Vzc2lvbiBodW1hbiBnYWl0IGRhdGFzZXQgY2FwdHVyZWQgdGhyb3VnaCBhbiBvcHRpY2FsIHN5c3RlbSBhbmQgaW5lcnRpYWwgbWVhc3VyZW1lbnQgdW5pdHM8L3RpdGxlPgogIDwvdGl0bGVzPgogIDxkZXNjcmlwdGlvbnM+CiAgICA8ZGVzY3JpcHRpb24gZGVzY3JpcHRpb25UeXBlPSJBYnN0cmFjdCI+VGhpcyBtdWx0aS1zZW5zb3IgZ2FpdCBkYXRhc2V0IGNvbXByaXNlcyBpbmVydGlhbCBhbmQgb3B0aWNhbCBtb3Rpb24gZGF0YSBmcm9tIDI1IHN1YmplY3RzIGZyZWUgb2YgbG93ZXItbGltYiBpbmp1cnksIGFnZWQgYmV0d2VlbiAxOCBhbmQgNDcgeWVhcnMuIEEgc21hcnRwaG9uZSBhbmQgYW4gSU1VIHdlcmUgYXR0YWNoZWQgdG8gb25lIG9mIHRoZSBzdWJqZWN0J3MgbGVncyB0byBjYXB0dXJlIGFjY2VsZXJvbWV0ZXIgZGF0YSwgYW5kIDQyIHJlZmxleGl2ZSBtYXJrZXJzIHdlcmUgdGFwZWQgb3ZlciB0aGUgd2hvbGUgYm9keSB0byByZWNvcmQgdGhyZWUtZGltZW5zaW9uYWwgdHJhamVjdG9yaWVzLiBUaGUgcGFydGljaXBhbnRzIHdlcmUgaW5zdHJ1Y3RlZCB0byB3YWxrIG9uIGEgc3RyYWlnaHQtbGV2ZWwgd2Fsa3dheSBhdCB0aGVpciBub3JtYWwgcGFjZS4gIFRlbiB0cmlhbHMgZm9yIGVhY2ggcGFydGljaXBhbnQgd2VyZSByZWNvcmRlZCBhbmQgcHJlcHJvY2Vzc2VkIGluIGVhY2ggb2YgdHdvIHNlc3Npb25zLCBwZXJmb3JtZWQgb24gZGlmZmVyZW50IGRheXMuIFRoaXMgYW1vdW50cyB0byA1MDAgdHJpYWxzIG9mIHRocmVlLWRpbWVuc2lvbmFsIHRyYWplY3RvcmllcywgNTAwIHRyaWFscyBvZiBhY2NlbGVyYXRpb25zIGZyb20gdGhlIElNVSwgYW5kIDUwMCB0cmlhbHMgb2YgYWNjZWxlcmF0aW9ucyBmcm9tIHRoZSBzbWFydHBob25lLjwvZGVzY3JpcHRpb24+CiAgPC9kZXNjcmlwdGlvbnM+CiAgPHN1YmplY3RzPgogICAgPHN1YmplY3Qgc2NoZW1lVVJJPSJodHRwOi8vd3d3LmFicy5nb3YuYXUvYXVzc3RhdHMvYWJzQC5uc2YvMC82QkI0MjdBQjk2OTZDMjI1Q0EyNTc0MTgwMDA0NDYzRSIgc3ViamVjdFNjaGVtZT0iRk9SIj4xMTA2MDEgQmlvbWVjaGFuaWNzPC9zdWJqZWN0PgogICAgPHN1YmplY3Qgc2NoZW1lVVJJPSJodHRwOi8vd3d3LmFicy5nb3YuYXUvYXVzc3RhdHMvYWJzQC5uc2YvMC82QkI0MjdBQjk2OTZDMjI1Q0EyNTc0MTgwMDA0NDYzRSIgc3ViamVjdFNjaGVtZT0iRk9SIj4xMTA2OTkgSHVtYW4gTW92ZW1lbnQgYW5kIFNwb3J0cyBTY2llbmNlIG5vdCBlbHNld2hlcmUgY2xhc3NpZmllZDwvc3ViamVjdD4KICA8L3N1YmplY3RzPgogIDxwdWJsaXNoZXI+Zmlnc2hhcmU8L3B1Ymxpc2hlcj4KICA8cHVibGljYXRpb25ZZWFyPjIwMjE8L3B1YmxpY2F0aW9uWWVhcj4KICA8ZGF0ZXM+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iQ3JlYXRlZCI+MjAyMS0wNi0wMzwvZGF0ZT4KICAgIDxkYXRlIGRhdGVUeXBlPSJVcGRhdGVkIj4yMDIxLTA2LTAzPC9kYXRlPgogIDwvZGF0ZXM+CiAgPHJlc291cmNlVHlwZSByZXNvdXJjZVR5cGVHZW5lcmFsPSJEYXRhc2V0Ij5EYXRhc2V0PC9yZXNvdXJjZVR5cGU+CiAgPHNpemVzPgogICAgPHNpemU+MTE0NDI5NzA4OCBCeXRlczwvc2l6ZT4KICA8L3NpemVzPgogIDxyZWxhdGVkSWRlbnRpZmllcnM+CiAgICA8cmVsYXRlZElkZW50aWZpZXIgcmVsYXRlZElkZW50aWZpZXJUeXBlPSJET0kiIHJlbGF0aW9uVHlwZT0iSXNQcmV2aW91c1ZlcnNpb25PZiI+MTAuNjA4NC9tOS5maWdzaGFyZS4xNDcyNzIzMTwvcmVsYXRlZElkZW50aWZpZXI+CiAgPC9yZWxhdGVkSWRlbnRpZmllcnM+CiAgPHJpZ2h0c0xpc3Q+CiAgICA8cmlnaHRzIHJpZ2h0c1VSST0iaHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LzQuMC8iPkNDIEJZIDQuMDwvcmlnaHRzPgogIDwvcmlnaHRzTGlzdD4KPC9yZXNvdXJjZT4=",
+      "url": "https://figshare.com/articles/dataset/A_multi-sensor_and_cross-session_human_gait_dataset_captured_through_an_optical_system_and_inertial_measurement_units/14727231/1",
+      "contentUrl": null,
+      "metadataVersion": 1,
+      "schemaVersion": "http://datacite.org/schema/kernel-4",
+      "source": "mds",
+      "isActive": true,
+      "state": "findable",
+      "reason": null,
+      "viewCount": 0,
+      "viewsOverTime": [],
+      "downloadCount": 0,
+      "downloadsOverTime": [],
+      "referenceCount": 0,
+      "citationCount": 0,
+      "citationsOverTime": [],
+      "partCount": 0,
+      "partOfCount": 0,
+      "versionCount": 0,
+      "versionOfCount": 0,
+      "created": "2021-06-03T18:47:18.000Z",
+      "registered": "2021-06-03T18:47:19.000Z",
+      "published": "2021",
+      "updated": "2021-06-03T20:19:59.000Z"
+    },
+    "relationships": {
+      "client": {
+        "data": {
+          "id": "figshare.ars",
+          "type": "clients"
+        }
+      },
+      "provider": {
+        "data": {
+          "id": "otjm",
+          "type": "providers"
+        }
+      },
+      "media": {
+        "data": {
+          "id": "10.6084/m9.figshare.14727231.v1",
+          "type": "media"
+        }
+      },
+      "references": {
+        "data": []
+      },
+      "citations": {
+        "data": []
+      },
+      "parts": {
+        "data": []
+      },
+      "partOf": {
+        "data": []
+      },
+      "versions": {
+        "data": []
+      },
+      "versionOf": {
+        "data": []
+      }
+    }
+  }
+}

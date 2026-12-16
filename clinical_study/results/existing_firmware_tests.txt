@@ -1,0 +1,35 @@
+mkdir -p build/host
+cc -std=c11 -O2 -Wall -Wextra -Werror -pedantic -Ifirmware/include -shared -fPIC firmware/src/wearable.c -o build/host/libwearable.so
+python3 -m unittest discover -s firmware/tests -v
+test_calibration_floor_prevents_acceptance (test_firmware.FirmwareTests.test_calibration_floor_prevents_acceptance) ... ok
+test_max_variances (test_firmware.FirmwareTests.test_max_variances) ... ok
+test_more_samples_reduces_conditional_width (test_firmware.FirmwareTests.test_more_samples_reduces_conditional_width) ... ok
+test_overflow_guard (test_firmware.FirmwareTests.test_overflow_guard) ... ok
+test_randomized_integer_oracle (test_firmware.FirmwareTests.test_randomized_integer_oracle) ... ok
+test_range_rejection_no_mutation (test_firmware.FirmwareTests.test_range_rejection_no_mutation) ... ok
+test_reset (test_firmware.FirmwareTests.test_reset) ... ok
+test_zero_samples_rejected (test_firmware.FirmwareTests.test_zero_samples_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.033s
+
+OK
+python3 experiments/host_validation.py
+{
+  "evidence_class": "native_host_correctness",
+  "seed": 20261212,
+  "sequences": 1400,
+  "quantities": "already estimated unwrapped tilt; millidegrees",
+  "max_mean_truncation_mdeg": 0.9899999999997817,
+  "max_conservative_halfwidth_excess_mdeg": 4.774594234426331,
+  "compiler": "cc (Debian 14.2.0-19) 14.2.0",
+  "python": "3.12.14",
+  "unit_tests": 8,
+  "status": "passed",
+  "limitations": [
+    "No raw-IMU fusion or dataset validation",
+    "No target execution, hardware timing or energy measurement",
+    "Conditional Gaussian uncertainty with externally specified variances",
+    "No originality or clinical-validity inference"
+  ]
+}

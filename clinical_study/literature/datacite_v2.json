@@ -1,0 +1,341 @@
+{
+  "data": {
+    "id": "10.6084/m9.figshare.22227337.v2",
+    "type": "dois",
+    "attributes": {
+      "doi": "10.6084/m9.figshare.22227337.v2",
+      "prefix": "10.6084",
+      "suffix": "m9.figshare.22227337.v2",
+      "identifiers": [],
+      "alternateIdentifiers": [],
+      "creators": [
+        {
+          "name": "Dimitrov, Hristo",
+          "givenName": "Hristo",
+          "familyName": "Dimitrov",
+          "nameIdentifiers": [
+            {
+              "schemeUri": "https://orcid.org",
+              "nameIdentifier": "https://orcid.org/0000-0003-1139-1003",
+              "nameIdentifierScheme": "ORCID"
+            }
+          ],
+          "affiliation": []
+        },
+        {
+          "name": "Bull, Anthony M. J.",
+          "givenName": "Anthony M. J.",
+          "familyName": "Bull",
+          "affiliation": [],
+          "nameIdentifiers": []
+        },
+        {
+          "name": "Farina, Dario",
+          "givenName": "Dario",
+          "familyName": "Farina",
+          "affiliation": [],
+          "nameIdentifiers": []
+        }
+      ],
+      "titles": [
+        {
+          "title": "High-density EMG, IMU, Kinetic, and Kinematic Open-Source Dataset"
+        }
+      ],
+      "publisher": "figshare",
+      "container": {},
+      "publicationYear": 2023,
+      "subjects": [
+        {
+          "subject": "Biomechanical engineering",
+          "schemeUri": "http://www.abs.gov.au/ausstats/abs@.nsf/0/6BB427AB9696C225CA2574180004463E",
+          "subjectScheme": "ANZSRC Fields of Research",
+          "classificationCode": "400303"
+        },
+        {
+          "subject": "Rehabilitation engineering",
+          "schemeUri": "http://www.abs.gov.au/ausstats/abs@.nsf/0/6BB427AB9696C225CA2574180004463E",
+          "subjectScheme": "ANZSRC Fields of Research",
+          "classificationCode": "400310"
+        },
+        {
+          "subject": "Neural engineering",
+          "schemeUri": "http://www.abs.gov.au/ausstats/abs@.nsf/0/6BB427AB9696C225CA2574180004463E",
+          "subjectScheme": "ANZSRC Fields of Research",
+          "classificationCode": "400309"
+        }
+      ],
+      "contributors": [],
+      "dates": [
+        {
+          "date": "2023-10-04",
+          "dateType": "Created"
+        },
+        {
+          "date": "2023-10-04",
+          "dateType": "Updated"
+        },
+        {
+          "date": "2023",
+          "dateType": "Issued"
+        }
+      ],
+      "language": null,
+      "types": {
+        "ris": "DATA",
+        "bibtex": "misc",
+        "citeproc": "dataset",
+        "schemaOrg": "Dataset",
+        "resourceType": "Dataset",
+        "resourceTypeGeneral": "Dataset"
+      },
+      "relatedIdentifiers": [
+        {
+          "relationType": "IsIdenticalTo",
+          "relatedIdentifier": "10.6084/m9.figshare.22227337",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "relatedItems": [],
+      "sizes": [
+        "2787014912 Bytes"
+      ],
+      "formats": [],
+      "version": null,
+      "rightsList": [
+        {
+          "rights": "Creative Commons Attribution 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        }
+      ],
+      "descriptions": [
+        {
+          "description": "This dataset contains high-density EMG and biomechanics data from 10 healthy human participants (five females) walking at a variety of walking speeds and ambulation conditions. Each condition was completed at three different walking speeds (slow, self-selected, and fast) with the exception of stand-to-walk, sit-to-stand-to-walk, and sidestepping, where the trials were completed at self-selected walking speed under two different conditions for the starting/stepping leg (either left or right). The dataset contains three trials per condition for a total of 27 trials during level ground walking and 54 trials during stairs (170mm step height, 410mm step depth) and ramps (5\u00b0 and 15\u00b0 ramps) walking. High-density EMG data contains 64 channels of bipolar EMG recordings from the tibialis anterior, peroneal, and the gastrocnemius lateralis and medialis muscles. Biomechanics data include the 3D positions of motion capture markers attached according to the modified Cleveland marker placement protocol, and ground reaction forces recorded with two force platforms. The data set contains both processed and segmented inverse kinematics (IK), inverse dynamics (ID), HD-EMG, IMU, and foot event time stamps, as well as raw markers' positions, forces from the force platforms, HD-EMG, and IMU data. Example scripts for how to compute IK and ID as well as how to access, interpolate, and plot data means and standard deviations are also provided, including a README text file on how to use them.",
+          "descriptionType": "Abstract"
+        }
+      ],
+      "geoLocations": [],
+      "fundingReferences": [
+        {
+          "schemeUri": "https://ror.org",
+          "awardTitle": "EPSRC Centre for Doctoral Training in Neurotechnology for Life and Health",
+          "funderName": "Engineering and Physical Sciences Research Council",
+          "awardNumber": "EP/L016737/1",
+          "funderIdentifier": "https://ror.org/0439y7842",
+          "funderIdentifierType": "ROR"
+        }
+      ],
+      "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjQvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC42MDg0L005LkZJR1NIQVJFLjIyMjI3MzM3LlYyPC9pZGVudGlmaWVyPgogIDxjcmVhdG9ycz4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWU+SHJpc3RvIERpbWl0cm92PC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5IcmlzdG88L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+RGltaXRyb3Y8L2ZhbWlseU5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iT1JDSUQiIHNjaGVtZVVSST0iaHR0cHM6Ly9vcmNpZC5vcmciPjAwMDAtMDAwMy0xMTM5LTEwMDM8L25hbWVJZGVudGlmaWVyPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZT5BbnRob255IE0uIEouIEJ1bGw8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPkFudGhvbnkgTS4gSi48L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+QnVsbDwvZmFtaWx5TmFtZT4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWU+RGFyaW8gRmFyaW5hPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5EYXJpbzwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5GYXJpbmE8L2ZhbWlseU5hbWU+CiAgICA8L2NyZWF0b3I+CiAgPC9jcmVhdG9ycz4KICA8dGl0bGVzPgogICAgPHRpdGxlPkhpZ2gtZGVuc2l0eSBFTUcsIElNVSwgS2luZXRpYywgYW5kIEtpbmVtYXRpYyBPcGVuLVNvdXJjZSBEYXRhc2V0PC90aXRsZT4KICA8L3RpdGxlcz4KICA8ZGVzY3JpcHRpb25zPgogICAgPGRlc2NyaXB0aW9uIGRlc2NyaXB0aW9uVHlwZT0iQWJzdHJhY3QiPiZsdDtwJmd0O1RoaXMgZGF0YXNldCBjb250YWlucyBoaWdoLWRlbnNpdHkgRU1HIGFuZCBiaW9tZWNoYW5pY3MgZGF0YSBmcm9tIDEwIGhlYWx0aHkgaHVtYW4gcGFydGljaXBhbnRzIChmaXZlIGZlbWFsZXMpIHdhbGtpbmcgYXQgYSB2YXJpZXR5IG9mIHdhbGtpbmcgc3BlZWRzIGFuZCBhbWJ1bGF0aW9uIGNvbmRpdGlvbnMuIEVhY2ggY29uZGl0aW9uIHdhcyBjb21wbGV0ZWQgYXQgdGhyZWUgZGlmZmVyZW50IHdhbGtpbmcgc3BlZWRzIChzbG93LCBzZWxmLXNlbGVjdGVkLCBhbmQgZmFzdCkgd2l0aCB0aGUgZXhjZXB0aW9uIG9mIHN0YW5kLXRvLXdhbGssIHNpdC10by1zdGFuZC10by13YWxrLCBhbmQgc2lkZXN0ZXBwaW5nLCB3aGVyZSB0aGUgdHJpYWxzIHdlcmUgY29tcGxldGVkIGF0IHNlbGYtc2VsZWN0ZWQgd2Fsa2luZyBzcGVlZCB1bmRlciB0d28gZGlmZmVyZW50IGNvbmRpdGlvbnMgZm9yIHRoZSBzdGFydGluZy9zdGVwcGluZyBsZWcgKGVpdGhlciBsZWZ0IG9yIHJpZ2h0KS4gVGhlIGRhdGFzZXQgY29udGFpbnMgdGhyZWUgdHJpYWxzIHBlciBjb25kaXRpb24gZm9yIGEgdG90YWwgb2YgMjcgdHJpYWxzIGR1cmluZyBsZXZlbCBncm91bmQgd2Fsa2luZyBhbmQgNTQgdHJpYWxzIGR1cmluZyBzdGFpcnMgKDE3MG1tIHN0ZXAgaGVpZ2h0LCA0MTBtbSBzdGVwIGRlcHRoKSBhbmQgcmFtcHMgKDXCsCBhbmQgMTXCsCByYW1wcykgd2Fsa2luZy4gSGlnaC1kZW5zaXR5IEVNRyBkYXRhIGNvbnRhaW5zIDY0IGNoYW5uZWxzIG9mIGJpcG9sYXIgRU1HIHJlY29yZGluZ3MgZnJvbSB0aGUgdGliaWFsaXMgYW50ZXJpb3IsIHBlcm9uZWFsLCBhbmQgdGhlIGdhc3Ryb2NuZW1pdXMgbGF0ZXJhbGlzIGFuZCBtZWRpYWxpcyBtdXNjbGVzLiBCaW9tZWNoYW5pY3MgZGF0YSBpbmNsdWRlIHRoZSAzRCBwb3NpdGlvbnMgb2YgbW90aW9uIGNhcHR1cmUgbWFya2VycyBhdHRhY2hlZCBhY2NvcmRpbmcgdG8gdGhlIG1vZGlmaWVkIENsZXZlbGFuZCBtYXJrZXIgcGxhY2VtZW50IHByb3RvY29sLCBhbmQgZ3JvdW5kIHJlYWN0aW9uIGZvcmNlcyByZWNvcmRlZCB3aXRoIHR3byBmb3JjZSBwbGF0Zm9ybXMuIFRoZSBkYXRhIHNldCBjb250YWlucyBib3RoIHByb2Nlc3NlZCBhbmQgc2VnbWVudGVkIGludmVyc2Uga2luZW1hdGljcyAoSUspLCBpbnZlcnNlIGR5bmFtaWNzIChJRCksIEhELUVNRywgSU1VLCBhbmQgZm9vdCBldmVudCB0aW1lIHN0YW1wcywgYXMgd2VsbCBhcyByYXcgbWFya2VycycgcG9zaXRpb25zLCBmb3JjZXMgZnJvbSB0aGUgZm9yY2UgcGxhdGZvcm1zLCBIRC1FTUcsIGFuZCBJTVUgZGF0YS4gRXhhbXBsZSBzY3JpcHRzIGZvciBob3cgdG8gY29tcHV0ZSBJSyBhbmQgSUQgYXMgd2VsbCBhcyBob3cgdG8gYWNjZXNzLCBpbnRlcnBvbGF0ZSwgYW5kIHBsb3QgZGF0YSBtZWFucyBhbmQgc3RhbmRhcmQgZGV2aWF0aW9ucyBhcmUgYWxzbyBwcm92aWRlZCwgaW5jbHVkaW5nIGEgUkVBRE1FIHRleHQgZmlsZSBvbiBob3cgdG8gdXNlIHRoZW0uJmx0Oy9wJmd0OzwvZGVzY3JpcHRpb24+CiAgPC9kZXNjcmlwdGlvbnM+CiAgPHN1YmplY3RzPgogICAgPHN1YmplY3Qgc2NoZW1lVVJJPSJodHRwOi8vd3d3LmFicy5nb3YuYXUvYXVzc3RhdHMvYWJzQC5uc2YvMC82QkI0MjdBQjk2OTZDMjI1Q0EyNTc0MTgwMDA0NDYzRSIgc3ViamVjdFNjaGVtZT0iQU5aU1JDIEZpZWxkcyBvZiBSZXNlYXJjaCIgY2xhc3NpZmljYXRpb25Db2RlPSI0MDAzMDMiPkJpb21lY2hhbmljYWwgZW5naW5lZXJpbmc8L3N1YmplY3Q+CiAgICA8c3ViamVjdCBzY2hlbWVVUkk9Imh0dHA6Ly93d3cuYWJzLmdvdi5hdS9hdXNzdGF0cy9hYnNALm5zZi8wLzZCQjQyN0FCOTY5NkMyMjVDQTI1NzQxODAwMDQ0NjNFIiBzdWJqZWN0U2NoZW1lPSJBTlpTUkMgRmllbGRzIG9mIFJlc2VhcmNoIiBjbGFzc2lmaWNhdGlvbkNvZGU9IjQwMDMxMCI+UmVoYWJpbGl0YXRpb24gZW5naW5lZXJpbmc8L3N1YmplY3Q+CiAgICA8c3ViamVjdCBzY2hlbWVVUkk9Imh0dHA6Ly93d3cuYWJzLmdvdi5hdS9hdXNzdGF0cy9hYnNALm5zZi8wLzZCQjQyN0FCOTY5NkMyMjVDQTI1NzQxODAwMDQ0NjNFIiBzdWJqZWN0U2NoZW1lPSJBTlpTUkMgRmllbGRzIG9mIFJlc2VhcmNoIiBjbGFzc2lmaWNhdGlvbkNvZGU9IjQwMDMwOSI+TmV1cmFsIGVuZ2luZWVyaW5nPC9zdWJqZWN0PgogIDwvc3ViamVjdHM+CiAgPHB1Ymxpc2hlcj5maWdzaGFyZTwvcHVibGlzaGVyPgogIDxwdWJsaWNhdGlvblllYXI+MjAyMzwvcHVibGljYXRpb25ZZWFyPgogIDxkYXRlcz4KICAgIDxkYXRlIGRhdGVUeXBlPSJDcmVhdGVkIj4yMDIzLTEwLTA0PC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IlVwZGF0ZWQiPjIwMjMtMTAtMDQ8L2RhdGU+CiAgPC9kYXRlcz4KICA8cmVzb3VyY2VUeXBlIHJlc291cmNlVHlwZUdlbmVyYWw9IkRhdGFzZXQiPkRhdGFzZXQ8L3Jlc291cmNlVHlwZT4KICA8c2l6ZXM+CiAgICA8c2l6ZT4yNzg3MDE0OTEyIEJ5dGVzPC9zaXplPgogIDwvc2l6ZXM+CiAgPHJlbGF0ZWRJZGVudGlmaWVycz4KICAgIDxyZWxhdGVkSWRlbnRpZmllciByZWxhdGVkSWRlbnRpZmllclR5cGU9IkRPSSIgcmVsYXRpb25UeXBlPSJJc0lkZW50aWNhbFRvIj4xMC42MDg0L205LmZpZ3NoYXJlLjIyMjI3MzM3PC9yZWxhdGVkSWRlbnRpZmllcj4KICA8L3JlbGF0ZWRJZGVudGlmaWVycz4KICA8cmlnaHRzTGlzdD4KICAgIDxyaWdodHMgcmlnaHRzVVJJPSJodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wLyI+Q0MgQlkgNC4wPC9yaWdodHM+CiAgPC9yaWdodHNMaXN0PgogIDxmdW5kaW5nUmVmZXJlbmNlcz4KICAgIDxmdW5kaW5nUmVmZXJlbmNlPgogICAgICA8ZnVuZGVyTmFtZT5FbmdpbmVlcmluZyBhbmQgUGh5c2ljYWwgU2NpZW5jZXMgUmVzZWFyY2ggQ291bmNpbDwvZnVuZGVyTmFtZT4KICAgICAgPGZ1bmRlcklkZW50aWZpZXIgZnVuZGVySWRlbnRpZmllclR5cGU9IlJPUiIgc2NoZW1lVVJJPSJodHRwczovL3Jvci5vcmcvIj5odHRwczovL3Jvci5vcmcvMDQzOXk3ODQyPC9mdW5kZXJJZGVudGlmaWVyPgogICAgICA8YXdhcmROdW1iZXI+RVAvTDAxNjczNy8xPC9hd2FyZE51bWJlcj4KICAgICAgPGF3YXJkVGl0bGU+RVBTUkMgQ2VudHJlIGZvciBEb2N0b3JhbCBUcmFpbmluZyBpbiBOZXVyb3RlY2hub2xvZ3kgZm9yIExpZmUgYW5kIEhlYWx0aDwvYXdhcmRUaXRsZT4KICAgIDwvZnVuZGluZ1JlZmVyZW5jZT4KICA8L2Z1bmRpbmdSZWZlcmVuY2VzPgo8L3Jlc291cmNlPg==",
+      "url": "https://figshare.com/articles/dataset/High-density_EMG_IMU_Kinetic_and_Kinematic_Open-Source_Dataset/22227337/2",
+      "contentUrl": null,
+      "metadataVersion": 1,
+      "schemaVersion": "http://datacite.org/schema/kernel-4",
+      "source": "mds",
+      "isActive": true,
+      "state": "findable",
+      "reason": null,
+      "viewCount": 1127,
+      "viewsOverTime": [
+        {
+          "yearMonth": "2025-02",
+          "total": 2
+        },
+        {
+          "yearMonth": "2025-02",
+          "total": 2
+        },
+        {
+          "yearMonth": "2025-03",
+          "total": 105
+        },
+        {
+          "yearMonth": "2025-03",
+          "total": 105
+        },
+        {
+          "yearMonth": "2025-04",
+          "total": 117
+        },
+        {
+          "yearMonth": "2025-04",
+          "total": 117
+        },
+        {
+          "yearMonth": "2025-05",
+          "total": 98
+        },
+        {
+          "yearMonth": "2025-06",
+          "total": 75
+        },
+        {
+          "yearMonth": "2025-06",
+          "total": 1
+        },
+        {
+          "yearMonth": "2025-09",
+          "total": 56
+        },
+        {
+          "yearMonth": "2025-10",
+          "total": 77
+        },
+        {
+          "yearMonth": "2025-12",
+          "total": 50
+        },
+        {
+          "yearMonth": "2026-01",
+          "total": 57
+        },
+        {
+          "yearMonth": "2026-03",
+          "total": 52
+        },
+        {
+          "yearMonth": "2026-05",
+          "total": 70
+        },
+        {
+          "yearMonth": "2026-06",
+          "total": 53
+        },
+        {
+          "yearMonth": "2026-07",
+          "total": 44
+        },
+        {
+          "yearMonth": "2026-08",
+          "total": 46
+        }
+      ],
+      "downloadCount": 392,
+      "downloadsOverTime": [
+        {
+          "yearMonth": "2025-02",
+          "total": 0
+        },
+        {
+          "yearMonth": "2025-02",
+          "total": 0
+        },
+        {
+          "yearMonth": "2025-03",
+          "total": 35
+        },
+        {
+          "yearMonth": "2025-03",
+          "total": 35
+        },
+        {
+          "yearMonth": "2025-04",
+          "total": 45
+        },
+        {
+          "yearMonth": "2025-04",
+          "total": 45
+        },
+        {
+          "yearMonth": "2025-05",
+          "total": 31
+        },
+        {
+          "yearMonth": "2025-06",
+          "total": 27
+        },
+        {
+          "yearMonth": "2025-06",
+          "total": 0
+        },
+        {
+          "yearMonth": "2025-09",
+          "total": 19
+        },
+        {
+          "yearMonth": "2025-10",
+          "total": 22
+        },
+        {
+          "yearMonth": "2025-12",
+          "total": 18
+        },
+        {
+          "yearMonth": "2026-01",
+          "total": 28
+        },
+        {
+          "yearMonth": "2026-03",
+          "total": 13
+        },
+        {
+          "yearMonth": "2026-05",
+          "total": 22
+        },
+        {
+          "yearMonth": "2026-06",
+          "total": 18
+        },
+        {
+          "yearMonth": "2026-07",
+          "total": 17
+        },
+        {
+          "yearMonth": "2026-08",
+          "total": 17
+        }
+      ],
+      "referenceCount": 0,
+      "citationCount": 0,
+      "citationsOverTime": [],
+      "partCount": 0,
+      "partOfCount": 0,
+      "versionCount": 0,
+      "versionOfCount": 0,
+      "created": "2023-10-04T09:12:56.000Z",
+      "registered": "2023-10-04T09:12:56.000Z",
+      "published": "2023",
+      "updated": "2025-06-01T07:03:10.000Z"
+    },
+    "relationships": {
+      "client": {
+        "data": {
+          "id": "figshare.ars",
+          "type": "clients"
+        }
+      },
+      "provider": {
+        "data": {
+          "id": "otjm",
+          "type": "providers"
+        }
+      },
+      "media": {
+        "data": {
+          "id": "10.6084/m9.figshare.22227337.v2",
+          "type": "media"
+        }
+      },
+      "references": {
+        "data": []
+      },
+      "citations": {
+        "data": []
+      },
+      "parts": {
+        "data": []
+      },
+      "partOf": {
+        "data": []
+      },
+      "versions": {
+        "data": []
+      },
+      "versionOf": {
+        "data": []
+      }
+    }
+  }
+}

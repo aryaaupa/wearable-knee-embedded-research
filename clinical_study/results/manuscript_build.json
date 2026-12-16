@@ -1,0 +1,16 @@
+{
+  "abstract_whitespace_words": 134,
+  "main_whitespace_words": 1665,
+  "abstract_has_citations": false,
+  "main_display_items": 6,
+  "guideline_status": "Checked against official NBT initial submission/content-type requirements retrieved 14 December 2026; this is not editorial approval. Nature CSL is an independently maintained formatting aid, not official production formatting.",
+  "artifacts": {
+    "manuscript/main.tex": "2d713447f6fc71d32a23493fa09f8ffc338c4ee784c61dfbc216cd1e91dd84a6",
+    "manuscript/supplementary.docx": "68b839546d4d0b6bb713491d1421be1043046b0ce9a13c83e71a0781a08df081",
+    "manuscript/main.docx": "b0e201876c86991cb07eaa82a933d2f6f486ac7b651627636f1b3a69663974be",
+    "manuscript/main.pdf": "8a9842e6a88d2ff0d061c9cc3281bcf757701b756727270bf9f8387b76c81d19",
+    "manuscript/supplementary.pdf": "c7b66746c1379d1efa1236d325e241424b7426f178bc8504d2acb60516c95115",
+    "manuscript/references.bib": "26c22738c4bd5eb4ef3e15496a3be74bb31f823fe32993dd15c17182e461e301",
+    "manuscript/supplementary.tex": "531dde5fca46c8754709f16dead7a93dda9b1d4691f28f308a281f95e09fba22"
+  }
+}

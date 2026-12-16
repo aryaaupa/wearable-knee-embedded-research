@@ -1,0 +1,28 @@
+{
+  "training_subjects": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "test_subject": 10,
+  "host_check_samples": 2000,
+  "max_absolute_C_vs_float64_error": [
+    3.281966937151992e-05,
+    1.563735893550522e-07
+  ],
+  "tolerance": 0.001,
+  "parameters_float32": 62,
+  "parameter_bytes": 248,
+  "multiply_operations_per_prediction": 60,
+  "add_operations_per_prediction": 60,
+  "lag_history_for_streaming_50hz_bytes_analytical": 264,
+  "feature_array_bytes": 120,
+  "output_array_bytes": 8,
+  "limitations": "No on-board execution, timing, energy, acquisition, filters, streaming-history code or calibrated clinical uncertainty. Stack frames are not peak RAM. M4 uses soft float, not M4F hardware."
+}

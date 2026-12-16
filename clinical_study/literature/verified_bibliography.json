@@ -1,0 +1,1421 @@
+[
+  {
+    "key": "pmid420384",
+    "pmid": "420384",
+    "doi": "10.1177/036354657900700106",
+    "title": "Anterior cruciate ligament: functional anatomy of its bundles in rotatory instabilities",
+    "journal": "The American journal of sports medicine",
+    "year": "1979",
+    "volume": "7",
+    "pages": "23",
+    "authors": [
+      "Norwood, L A",
+      "Cross, M J"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/420384/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid2005151",
+    "pmid": "2005151",
+    "doi": "10.1302/0301-620X.73B2.2005151",
+    "title": "Functional anatomy of the anterior cruciate ligament. Fibre bundle actions related to ligament replacements and injuries",
+    "journal": "The Journal of bone and joint surgery. British volume",
+    "year": "1991",
+    "volume": "73",
+    "pages": "260",
+    "authors": [
+      "Amis, A A",
+      "Dawkins, G P"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/2005151/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid2293634",
+    "pmid": "2293634",
+    "doi": "10.1002/jor.1100080107",
+    "title": "An in vitro study of anterior cruciate ligament strain induced by quadriceps and hamstrings forces",
+    "journal": "Journal of orthopaedic research : official publication of the Orthopaedic Research Society",
+    "year": "1990",
+    "volume": "8",
+    "pages": "57",
+    "authors": [
+      "Draganich, L F",
+      "Vahey, J W"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/2293634/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid7726347",
+    "pmid": "7726347",
+    "doi": "10.1177/036354659502300105",
+    "title": "Anterior cruciate ligament strain behavior during rehabilitation exercises in vivo",
+    "journal": "The American journal of sports medicine",
+    "year": "1995",
+    "volume": "23",
+    "pages": "24",
+    "authors": [
+      "Beynnon, B D",
+      "Fleming, B C",
+      "Johnson, R J",
+      "Nichols, C E",
+      "Renstr\u00f6m, P A",
+      "Pope, M H"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/7726347/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid15722287",
+    "pmid": "15722287",
+    "doi": "10.1177/0363546504269591",
+    "title": "Biomechanical measures of neuromuscular control and valgus loading of the knee predict anterior cruciate ligament injury risk in female athletes: a prospective study",
+    "journal": "The American journal of sports medicine",
+    "year": "2005",
+    "volume": "33",
+    "pages": "492",
+    "authors": [
+      "Hewett, Timothy E",
+      "Myer, Gregory D",
+      "Ford, Kevin R",
+      "Heidt, Robert S",
+      "Colosimo, Angelo J",
+      "McLean, Scott G",
+      "van den Bogert, Antonie J",
+      "Paterno, Mark V",
+      "Succop, Paul"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15722287/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid19760399",
+    "pmid": "19760399",
+    "doi": "10.1007/s00167-009-0901-2",
+    "title": "A meta-analysis of the effect of neuromuscular training on the prevention of the anterior cruciate ligament injury in female athletes",
+    "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
+    "year": "2010",
+    "volume": "18",
+    "pages": "824",
+    "authors": [
+      "Yoo, Jae Ho",
+      "Lim, Bee Oh",
+      "Ha, Mina",
+      "Lee, Soo Won",
+      "Oh, Soo Jin",
+      "Lee, Yong Seuk",
+      "Kim, Jin Goo"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19760399/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid21515807",
+    "pmid": "21515807",
+    "doi": "10.1177/0363546511405147",
+    "title": "Mechanisms of anterior cruciate ligament injury in World Cup alpine skiing: a systematic video analysis of 20 cases",
+    "journal": "The American journal of sports medicine",
+    "year": "2011",
+    "volume": "39",
+    "pages": "1421",
+    "authors": [
+      "Bere, Tone",
+      "Fl\u00f8renes, Tonje W\u00e5le",
+      "Krosshaug, Tron",
+      "Koga, Hideyuki",
+      "Nordsletten, Lars",
+      "Irving, Christopher",
+      "Muller, Erich",
+      "Reid, Robert Cortas",
+      "Senner, Veit",
+      "Bahr, Roald"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21515807/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid21823747",
+    "pmid": "21823747",
+    "doi": "10.1115/1.4004413",
+    "title": "A wearable system to assess risk for anterior cruciate ligament injury during jump landing: measurements of temporal events, jump height, and sagittal plane kinematics",
+    "journal": "Journal of biomechanical engineering",
+    "year": "2011",
+    "volume": "133",
+    "pages": "071008",
+    "authors": [
+      "Dowling, Ariel V",
+      "Favre, Julien",
+      "Andriacchi, Thomas P"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21823747/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid22222615",
+    "pmid": "22222615",
+    "doi": "10.1007/s00167-011-1865-6",
+    "title": "Quantitative assessment of pivot-shift using inertial sensors",
+    "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
+    "year": "2012",
+    "volume": "20",
+    "pages": "713",
+    "authors": [
+      "Lopomo, Nicola",
+      "Signorelli, Cecilia",
+      "Bonanzinga, Tommaso",
+      "Marcheggiani Muccioli, Giulio Maria",
+      "Visani, Andrea",
+      "Zaffagnini, Stefano"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22222615/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid22459239",
+    "pmid": "22459239",
+    "doi": "10.1177/0363546512437529",
+    "title": "Inertial sensor-based feedback can reduce key risk metrics for anterior cruciate ligament injury during jump landings",
+    "journal": "The American journal of sports medicine",
+    "year": "2012",
+    "volume": "40",
+    "pages": "1075",
+    "authors": [
+      "Dowling, Ariel V",
+      "Favre, Julien",
+      "Andriacchi, Thomas P"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22459239/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid23182020",
+    "pmid": "23182020",
+    "doi": "10.4085/1062-6050-47.6.10",
+    "title": "Compliance with neuromuscular training and anterior cruciate ligament injury risk reduction in female athletes: a meta-analysis",
+    "journal": "Journal of athletic training",
+    "year": "2012",
+    "volume": "47",
+    "pages": "714",
+    "authors": [
+      "Sugimoto, Dai",
+      "Myer, Gregory D",
+      "Bush, Heather M",
+      "Klugman, Maddie F",
+      "Medina McKeon, Jennifer M",
+      "Hewett, Timothy E"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23182020/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid23449837",
+    "pmid": "23449837",
+    "doi": "10.1177/0363546513479341",
+    "title": "Kinematics of anterior cruciate ligament ruptures in World Cup alpine skiing: 2 case reports of the slip-catch mechanism",
+    "journal": "The American journal of sports medicine",
+    "year": "2013",
+    "volume": "41",
+    "pages": "1067",
+    "authors": [
+      "Bere, Tone",
+      "Mok, Kam-Ming",
+      "Koga, Hideyuki",
+      "Krosshaug, Tron",
+      "Nordsletten, Lars",
+      "Bahr, Roald"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23449837/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid23517757",
+    "pmid": "23517757",
+    "doi": "10.1186/1743-0003-10-31",
+    "title": "Automatic identification of inertial sensor placement on human body segments during walking",
+    "journal": "Journal of neuroengineering and rehabilitation",
+    "year": "2013",
+    "volume": "10",
+    "pages": "31",
+    "authors": [
+      "Weenk, Dirk",
+      "van Beijnum, Bert-Jan F",
+      "Baten, Chris T M",
+      "Hermens, Hermie J",
+      "Veltink, Peter H"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23517757/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid24117351",
+    "pmid": "24117351",
+    "doi": "10.3109/03091902.2013.837529",
+    "title": "Assessing post-anterior cruciate ligament reconstruction ambulation using wireless wearable integrated sensors",
+    "journal": "Journal of medical engineering & technology",
+    "year": "2013",
+    "volume": "37",
+    "pages": "498",
+    "authors": [
+      "Arosha Senanayake, S M N",
+      "Ahmed Malik, Owais",
+      "Mohammad Iskandar, Pg",
+      "Zaheer, Dansih"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24117351/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid24451464",
+    "pmid": "24451464",
+    "doi": "10.3390/s140100887",
+    "title": "An ambulatory method of identifying anterior cruciate ligament reconstructed gait patterns",
+    "journal": "Sensors (Basel, Switzerland)",
+    "year": "2014",
+    "volume": "14",
+    "pages": "887",
+    "authors": [
+      "Patterson, Matthew R",
+      "Delahunt, Eamonn",
+      "Sweeney, Kevin T",
+      "Caulfield, Brian"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24451464/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid25452612",
+    "pmid": "25452612",
+    "doi": "10.1136/bjsports-2014-093461",
+    "title": "Specific exercise effects of preventive neuromuscular training intervention on anterior cruciate ligament injury risk reduction in young females: meta-analysis and subgroup analysis",
+    "journal": "British journal of sports medicine",
+    "year": "2015",
+    "volume": "49",
+    "pages": "282",
+    "authors": [
+      "Sugimoto, Dai",
+      "Myer, Gregory D",
+      "Foss, Kim D Barber",
+      "Hewett, Timothy E"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25452612/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid26867936",
+    "pmid": "26867936",
+    "doi": "10.1177/0363546515625048",
+    "title": "The Vertical Drop Jump Is a Poor Screening Test for ACL Injuries in Female Elite Soccer and Handball Players: A Prospective Cohort Study of 710 Athletes",
+    "journal": "The American journal of sports medicine",
+    "year": "2016",
+    "volume": "44",
+    "pages": "874",
+    "authors": [
+      "Krosshaug, Tron",
+      "Steffen, Kathrin",
+      "Kristianslund, Eirik",
+      "Nilstad, Agnethe",
+      "Mok, Kam-Ming",
+      "Myklebust, Grethe",
+      "Andersen, Thor Einar",
+      "Holme, Ingar",
+      "Engebretsen, Lars",
+      "Bahr, Roald"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26867936/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid27362757",
+    "pmid": "27362757",
+    "doi": "10.1109/TBME.2016.2585926",
+    "title": "Development of an Open-Source, Discrete Element Knee Model",
+    "journal": "IEEE transactions on bio-medical engineering",
+    "year": "2016",
+    "volume": "63",
+    "pages": "2056",
+    "authors": [
+      "Schmitz, Anne",
+      "Piovesan, Davide"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/27362757/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid27371547",
+    "pmid": "27371547",
+    "doi": "10.1177/0363546516650667",
+    "title": "Validation of Quantitative Measures of Rotatory Knee Laxity",
+    "journal": "The American journal of sports medicine",
+    "year": "2016",
+    "volume": "44",
+    "pages": "2393",
+    "authors": [
+      "Musahl, Volker",
+      "Griffith, Chad",
+      "Irrgang, James J",
+      "Hoshino, Yuichi",
+      "Kuroda, Ryosuke",
+      "Lopomo, Nicola",
+      "Zaffagnini, Stefano",
+      "Samuelsson, Kristian",
+      "Karlsson, Jon",
+      "{PIVOT Study Group}"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/27371547/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid30326570",
+    "pmid": "30326570",
+    "doi": "10.3390/s18103460",
+    "title": "Inertial Sensor Angular Velocities Reflect Dynamic Knee Loading during Single Limb Loading in Individuals Following Anterior Cruciate Ligament Reconstruction",
+    "journal": "Sensors (Basel, Switzerland)",
+    "year": "2018",
+    "volume": "18",
+    "pages": "",
+    "authors": [
+      "Pratt, Kristamarie A",
+      "Sigward, Susan M"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30326570/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid30466335",
+    "pmid": "30466335",
+    "doi": "10.1080/17434440.2018.1551130",
+    "title": "Gait-training devices in the treatment of lower extremity injuries in sports medicine: current status and future prospects",
+    "journal": "Expert review of medical devices",
+    "year": "2018",
+    "volume": "15",
+    "pages": "891",
+    "authors": [
+      "DeJong, Alexandra F",
+      "Hertel, Jay"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30466335/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid30777341",
+    "pmid": "30777341",
+    "doi": "10.1016/j.jbiomech.2019.01.055",
+    "title": "Evaluation of an accelerometer to assess knee mechanics during a drop landing",
+    "journal": "Journal of biomechanics",
+    "year": "2019",
+    "volume": "86",
+    "pages": "125",
+    "authors": [
+      "Morgan, Alexander M",
+      "O'Connor, Kristian M"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30777341/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid30977558",
+    "pmid": "30977558",
+    "doi": "10.1002/jor.24313",
+    "title": "Knee Abduction and Internal Rotation Moments Increase ACL Force During Landing Through the Posterior Slope of the Tibia",
+    "journal": "Journal of orthopaedic research : official publication of the Orthopaedic Research Society",
+    "year": "2019",
+    "volume": "37",
+    "pages": "1730",
+    "authors": [
+      "Navacchia, Alessandro",
+      "Bates, Nathaniel A",
+      "Schilaty, Nathan D",
+      "Krych, Aaron J",
+      "Hewett, Timothy E"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30977558/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid31947187",
+    "pmid": "31947187",
+    "doi": "10.1109/EMBC.2019.8857431",
+    "title": "IMU Sensor Fusion Algorithm for Monitoring Knee Kinematics in ACL Reconstructed Patients",
+    "journal": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference",
+    "year": "2019",
+    "volume": "2019",
+    "pages": "5877",
+    "authors": [
+      "Bravo-Illanes, G",
+      "Halvorson, R T",
+      "Matthew, R P",
+      "Lansdown, D",
+      "Ma, C B",
+      "Bajcsy, R"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31947187/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid32245187",
+    "pmid": "32245187",
+    "doi": "10.3390/s20061747",
+    "title": "Validation of a Device to Measure Knee Joint Angles for a Dynamic Movement",
+    "journal": "Sensors (Basel, Switzerland)",
+    "year": "2020",
+    "volume": "20",
+    "pages": "",
+    "authors": [
+      "Ajdaroski, Mirel",
+      "Tadakala, Ruchika",
+      "Nichols, Lorraine",
+      "Esquivel, Amanda"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32245187/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid32345924",
+    "pmid": "32345924",
+    "doi": "10.1097/JSA.0000000000000260",
+    "title": "Objectifying the Pivot Shift Test",
+    "journal": "Sports medicine and arthroscopy review",
+    "year": "2020",
+    "volume": "28",
+    "pages": "36",
+    "authors": [
+      "Horvath, Alexandra",
+      "Meredith, Sean J",
+      "Nishida, Kyohei",
+      "Hoshino, Yuichi",
+      "Musahl, Volker"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32345924/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid32347344",
+    "pmid": "32347344",
+    "doi": "10.1007/s00167-020-06009-1",
+    "title": "Return to sport after anterior cruciate ligament injury: Panther Symposium ACL Injury Return to Sport Consensus Group",
+    "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
+    "year": "2020",
+    "volume": "28",
+    "pages": "2403",
+    "authors": [
+      "Meredith, Sean J",
+      "Rauer, Thomas",
+      "Chmielewski, Terese L",
+      "Fink, Christian",
+      "Diermeier, Theresa",
+      "Rothrauff, Benjamin B",
+      "Svantesson, Eleonor",
+      "Hamrin Senorski, Eric",
+      "Hewett, Timothy E",
+      "Sherman, Seth L",
+      "Lesniak, Bryson P",
+      "{Panther Symposium ACL Injury Return to Sport Consensus Group}"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32347344/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid32471051",
+    "pmid": "32471051",
+    "doi": "10.3390/s20113029",
+    "title": "Motion Sensors-Based Machine Learning Approach for the Identification of Anterior Cruciate Ligament Gait Patterns in On-the-Field Activities in Rugby Players",
+    "journal": "Sensors (Basel, Switzerland)",
+    "year": "2020",
+    "volume": "20",
+    "pages": "",
+    "authors": [
+      "Tedesco, Salvatore",
+      "Crowe, Colum",
+      "Ryan, Andrew",
+      "Sica, Marco",
+      "Scheurer, Sebastian",
+      "Clifford, Amanda M",
+      "Brown, Kenneth N",
+      "O'Flynn, Brendan"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32471051/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid32543446",
+    "pmid": "32543446",
+    "doi": "10.2196/17872",
+    "title": "A Nonproprietary Movement Analysis System (MoJoXlab) Based on Wearable Inertial Measurement Units Applicable to Healthy Participants and Those With Anterior Cruciate Ligament Reconstruction Across a Range of Complex Tasks: Validation Study",
+    "journal": "JMIR mHealth and uHealth",
+    "year": "2020",
+    "volume": "8",
+    "pages": "e17872",
+    "authors": [
+      "Islam, Riasat",
+      "Bennasar, Mohamed",
+      "Nicholas, Kevin",
+      "Button, Kate",
+      "Holland, Simon",
+      "Mulholland, Paul",
+      "Price, Blaine",
+      "Al-Amri, Mohammad"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32543446/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid33604139",
+    "pmid": "33604139",
+    "doi": "10.26603/001c.18717",
+    "title": "The Immediate Effects of Expert and Dyad External Focus Feedback on Drop Landing Biomechanics in Female Athletes: An Instrumented Field Study",
+    "journal": "International journal of sports physical therapy",
+    "year": "2021",
+    "volume": "16",
+    "pages": "96",
+    "authors": [
+      "Leonard, Kelly A",
+      "Simon, Janet E",
+      "Yom, Jae",
+      "Grooms, Dustin R"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33604139/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid33810610",
+    "pmid": "33810610",
+    "doi": "10.3390/s21072331",
+    "title": "Rehabilitation and Return to Sport Assessment after Anterior Cruciate Ligament Injury: Quantifying Joint Kinematics during Complex High-Speed Tasks through Wearable Sensors",
+    "journal": "Sensors (Basel, Switzerland)",
+    "year": "2021",
+    "volume": "21",
+    "pages": "",
+    "authors": [
+      "Di Paolo, Stefano",
+      "Lopomo, Nicola Francesco",
+      "Della Villa, Francesco",
+      "Paolini, Gabriele",
+      "Figari, Giulio",
+      "Bragonzoni, Laura",
+      "Grassi, Alberto",
+      "Zaffagnini, Stefano"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33810610/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid33957846",
+    "pmid": "33957846",
+    "doi": "10.1080/14763141.2021.1916578",
+    "title": "Loading mechanisms of the anterior cruciate ligament",
+    "journal": "Sports biomechanics",
+    "year": "2023",
+    "volume": "22",
+    "pages": "1",
+    "authors": [
+      "Beaulieu, M\u00e9lanie L",
+      "Ashton-Miller, James A",
+      "Wojtys, Edward M"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33957846/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid34098326",
+    "pmid": "34098326",
+    "doi": "10.1016/j.ptsp.2021.05.010",
+    "title": "The relationship between injury-related fear and physical activity in people with a history of anterior cruciate ligament reconstruction",
+    "journal": "Physical therapy in sport : official journal of the Association of Chartered Physiotherapists in Sports Medicine",
+    "year": "2021",
+    "volume": "50",
+    "pages": "201",
+    "authors": [
+      "Barchek, Amy R",
+      "Dlugonski, Dee",
+      "Baez, Shelby E",
+      "Hoch, Matthew C",
+      "Hoch, Johanna"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34098326/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid34206782",
+    "pmid": "34206782",
+    "doi": "10.3390/s21134383",
+    "title": "Combining Inertial Sensors and Machine Learning to Predict vGRF and Knee Biomechanics during a Double Limb Jump Landing Task",
+    "journal": "Sensors (Basel, Switzerland)",
+    "year": "2021",
+    "volume": "21",
+    "pages": "",
+    "authors": [
+      "Chaaban, Courtney R",
+      "Berry, Nathaniel T",
+      "Armitano-Lago, Cortney",
+      "Kiefer, Adam W",
+      "Mazzoleni, Michael J",
+      "Padua, Darin A"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34206782/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid34354084",
+    "pmid": "34354084",
+    "doi": "10.1038/s41597-021-00995-8",
+    "title": "Reference in-vitro dataset for inertial-sensor-to-bone alignment applied to the tibiofemoral joint",
+    "journal": "Scientific data",
+    "year": "2021",
+    "volume": "8",
+    "pages": "208",
+    "authors": [
+      "Weygers, Ive",
+      "Kok, Manon",
+      "Seel, Thomas",
+      "Shah, Darshan",
+      "Taylan, Or\u00e7un",
+      "Scheys, Lennart",
+      "Hallez, Hans",
+      "Claeys, Kurt"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34354084/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid34496728",
+    "pmid": "34496728",
+    "doi": "10.1080/14763141.2021.1959947",
+    "title": "The future of in-field sports biomechanics: wearables plus modelling compute real-time in vivo tissue loading to prevent and repair musculoskeletal injuries",
+    "journal": "Sports biomechanics",
+    "year": "2024",
+    "volume": "23",
+    "pages": "1284",
+    "authors": [
+      "Lloyd, David"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34496728/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid35131534",
+    "pmid": "35131534",
+    "doi": "10.1016/j.ptsp.2022.01.004",
+    "title": "The use of wearable technology as an assessment tool to identify between-limb differences during functional tasks following ACL reconstruction. A scoping review",
+    "journal": "Physical therapy in sport : official journal of the Association of Chartered Physiotherapists in Sports Medicine",
+    "year": "2022",
+    "volume": "55",
+    "pages": "1",
+    "authors": [
+      "Marques, Joao B",
+      "Auliffe, Sean Mc",
+      "Thomson, Athol",
+      "Sideris, Vasileios",
+      "Santiago, Paulo",
+      "Read, Paul J"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35131534/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid35362777",
+    "pmid": "35362777",
+    "doi": "10.1007/s00590-022-03247-6",
+    "title": "Biomechanics of hamstring tendon, quadriceps tendon, and bone-patellar tendon-bone grafts for anterior cruciate ligament reconstruction: a cadaveric study",
+    "journal": "European journal of orthopaedic surgery & traumatology : orthopedie traumatologie",
+    "year": "2023",
+    "volume": "33",
+    "pages": "1067",
+    "authors": [
+      "Hart, Darren",
+      "Gurney-Dunlop, Tanner",
+      "Leiter, Jeff",
+      "Longstaffe, Robert",
+      "Eid, Ahmed Shawky",
+      "McRae, Sheila",
+      "MacDonald, Peter"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35362777/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid35400311",
+    "pmid": "35400311",
+    "doi": "10.1080/17461391.2022.2064771",
+    "title": "Comparing lab and field agility kinematics in young talented female football players: Implications for ACL injury prevention",
+    "journal": "European journal of sport science",
+    "year": "2023",
+    "volume": "23",
+    "pages": "859",
+    "authors": [
+      "Di Paolo, Stefano",
+      "Nijmeijer, Eline",
+      "Bragonzoni, Laura",
+      "Dingshoff, Evelien",
+      "Gokeler, Alli",
+      "Benjaminse, Anne"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35400311/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid35957372",
+    "pmid": "35957372",
+    "doi": "10.3390/s22155815",
+    "title": "Smart Brace for Static and Dynamic Knee Laxity Measurement",
+    "journal": "Sensors (Basel, Switzerland)",
+    "year": "2022",
+    "volume": "22",
+    "pages": "",
+    "authors": [
+      "Bellitti, Paolo",
+      "Borghetti, Michela",
+      "Lopomo, Nicola Francesco",
+      "Sardini, Emilio",
+      "Serpelloni, Mauro"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35957372/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid36934194",
+    "pmid": "36934194",
+    "doi": "10.1038/s41746-023-00782-2",
+    "title": "A scoping review of portable sensing for out-of-lab anterior cruciate ligament injury prevention and rehabilitation",
+    "journal": "NPJ digital medicine",
+    "year": "2023",
+    "volume": "6",
+    "pages": "46",
+    "authors": [
+      "Tan, Tian",
+      "Gatti, Anthony A",
+      "Fan, Bingfei",
+      "Shea, Kevin G",
+      "Sherman, Seth L",
+      "Uhlrich, Scott D",
+      "Hicks, Jennifer L",
+      "Delp, Scott L",
+      "Shull, Peter B",
+      "Chaudhari, Akshay S"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36934194/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid37068566",
+    "pmid": "37068566",
+    "doi": "10.1016/j.arth.2023.04.015",
+    "title": "Novel Use of an Accelerometer to Assess Load Asymmetry Over Time After Hip Resurfacing Arthroplasty",
+    "journal": "The Journal of arthroplasty",
+    "year": "2023",
+    "volume": "38",
+    "pages": "S58",
+    "authors": [
+      "Ren, Renee",
+      "Spaan, Jonathan",
+      "Jordan, Andrew",
+      "Shafiro, Alexander",
+      "Su, Edwin P"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37068566/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid37314868",
+    "pmid": "37314868",
+    "doi": "10.1080/24733938.2023.2225481",
+    "title": "Single leg drop jump is affected by physical capacities in male soccer players following ACL reconstruction",
+    "journal": "Science & medicine in football",
+    "year": "2024",
+    "volume": "8",
+    "pages": "201",
+    "authors": [
+      "Maestroni, Luca",
+      "Turner, Anthony",
+      "Papadopoulos, Konstantinos",
+      "Pedley, Jason",
+      "Sideris, Vasileios",
+      "Read, Paul"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37314868/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid37514921",
+    "pmid": "37514921",
+    "doi": "10.3390/s23146627",
+    "title": "Can Wearable Sensors Provide Accurate and Reliable 3D Tibiofemoral Angle Estimates during Dynamic Actions?",
+    "journal": "Sensors (Basel, Switzerland)",
+    "year": "2023",
+    "volume": "23",
+    "pages": "",
+    "authors": [
+      "Ajdaroski, Mirel",
+      "Esquivel, Amanda"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37514921/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid37655252",
+    "pmid": "37655252",
+    "doi": "10.1177/23259671231191134",
+    "title": "Monitoring External Workload With Wearable Technology After Anterior Cruciate Ligament Reconstruction: A Scoping Review",
+    "journal": "Orthopaedic journal of sports medicine",
+    "year": "2023",
+    "volume": "11",
+    "pages": "23259671231191134",
+    "authors": [
+      "Golberg, Eric",
+      "Pinkoski, Adam",
+      "Beaupre, Lauren",
+      "Rouhani, Hossein"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37655252/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid37763164",
+    "pmid": "37763164",
+    "doi": "10.3390/jpm13091398",
+    "title": "A Novel Sensor-Based Application for Home-Based Rehabilitation Can Objectively Measure Postoperative Outcomes following Anterior Cruciate Ligament Reconstruction",
+    "journal": "Journal of personalized medicine",
+    "year": "2023",
+    "volume": "13",
+    "pages": "",
+    "authors": [
+      "Mengis, Natalie",
+      "Schmidt, Sebastian",
+      "Ellermann, Andree",
+      "Sobau, Christian",
+      "Egloff, Christian",
+      "Kreher, Mahli Megan",
+      "Ksoll, Korbinian",
+      "Schmidt-Lucke, Caroline",
+      "Rippke, Jules-Nikolaus"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37763164/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid37949938",
+    "pmid": "37949938",
+    "doi": "10.1038/s41597-023-02679-x",
+    "title": "High-density EMG, IMU, kinetic, and kinematic open-source data for comprehensive locomotion activities",
+    "journal": "Scientific data",
+    "year": "2023",
+    "volume": "10",
+    "pages": "789",
+    "authors": [
+      "Dimitrov, Hristo",
+      "Bull, Anthony M J",
+      "Farina, Dario"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37949938/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid38474989",
+    "pmid": "38474989",
+    "doi": "10.3390/s24051454",
+    "title": "Relationship of Knee Abduction Moment to Trunk and Lower Extremity Segment Acceleration during Sport-Specific Movements",
+    "journal": "Sensors (Basel, Switzerland)",
+    "year": "2024",
+    "volume": "24",
+    "pages": "",
+    "authors": [
+      "Ekdahl, Mitchell",
+      "Ulman, Sophia",
+      "Butler, Lauren"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38474989/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid38610374",
+    "pmid": "38610374",
+    "doi": "10.3390/s24072163",
+    "title": "Estimation of Kinetics Using IMUs to Monitor and Aid in Clinical Decision-Making during ACL Rehabilitation: A Systematic Review",
+    "journal": "Sensors (Basel, Switzerland)",
+    "year": "2024",
+    "volume": "24",
+    "pages": "",
+    "authors": [
+      "Krishnakumar, Sanchana",
+      "van Beijnum, Bert-Jan F",
+      "Baten, Chris T M",
+      "Veltink, Peter H",
+      "Buurke, Jaap H"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38610374/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid38628437",
+    "pmid": "38628437",
+    "doi": "10.3389/fbioe.2024.1285845",
+    "title": "Estimating 3D kinematics and kinetics from virtual inertial sensor data through musculoskeletal movement simulations",
+    "journal": "Frontiers in bioengineering and biotechnology",
+    "year": "2024",
+    "volume": "12",
+    "pages": "1285845",
+    "authors": [
+      "Nitschke, Marlies",
+      "Dorschky, Eva",
+      "Leyendecker, Sigrid",
+      "Eskofier, Bjoern M",
+      "Koelewijn, Anne D"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38628437/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid38894442",
+    "pmid": "38894442",
+    "doi": "10.3390/s24113652",
+    "title": "Application of Machine Learning Methods to Investigate Joint Load in Agility on the Football Field: Creating the Model, Part I",
+    "journal": "Sensors (Basel, Switzerland)",
+    "year": "2024",
+    "volume": "24",
+    "pages": "",
+    "authors": [
+      "Benjaminse, Anne",
+      "Nijmeijer, Eline M",
+      "Gokeler, Alli",
+      "Di Paolo, Stefano"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38894442/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid38910352",
+    "pmid": "38910352",
+    "doi": "10.1177/03635465241260054",
+    "title": "The Biomechanical, Biochemical, and Morphological Properties of 19 Human Cadaveric Lower Limb Tendons and Ligaments: An Open-Access Data Set",
+    "journal": "The American journal of sports medicine",
+    "year": "2024",
+    "volume": "52",
+    "pages": "2391",
+    "authors": [
+      "Ashton, Dylan M",
+      "Blaker, Carina L",
+      "Hartnell, Nicholas",
+      "Haubruck, Patrick",
+      "Liu, Ying",
+      "Hefferan, Samantha A",
+      "Little, Christopher B",
+      "Clarke, Elizabeth C"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38910352/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid39590887",
+    "pmid": "39590887",
+    "doi": "10.1519/JSC.0000000000004983",
+    "title": "Inertial One-Leg Squat Training and Drop Jump Biomechanics in Athletes With Anterior Cruciate Ligament Reconstruction After Return to Sport",
+    "journal": "Journal of strength and conditioning research",
+    "year": "2025",
+    "volume": "39",
+    "pages": "156",
+    "authors": [
+      "Henderson, Frederick J",
+      "Shimokochi, Yohei"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39590887/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid39844737",
+    "pmid": "39844737",
+    "doi": "10.1177/03635465241310400",
+    "title": "Patients With a Quadriceps Tendon Autograft Demonstrate Greater Asymmetry in Landing Kinetics Than Patients With a Bone-Patellar Tendon-Bone Autograft 6 Months After Anterior Cruciate Ligament Reconstruction",
+    "journal": "The American journal of sports medicine",
+    "year": "2025",
+    "volume": "53",
+    "pages": "623",
+    "authors": [
+      "Cherelstein, Rachel E",
+      "Kuenze, Christopher M",
+      "Walaszek, Michelle C",
+      "Brumfield, Emily R",
+      "Lewis, Jennifer N",
+      "Hughes, Garrison A",
+      "Chang, Edward S"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39844737/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid40231346",
+    "pmid": "40231346",
+    "doi": "10.1002/ksa.12679",
+    "title": "Wearable technology identifies differences in change of direction kinetics and kinematics in soccer players with a history of anterior cruciate ligament reconstruction",
+    "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
+    "year": "2026",
+    "volume": "34",
+    "pages": "402",
+    "authors": [
+      "Marques, Joao Belleboni",
+      "Sideris, Vasileios",
+      "Whiteley, Rodney",
+      "Read, Paul James",
+      "Gomes, Matheus Machado",
+      "Santiago, Paulo Roberto Pereira"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40231346/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid40342351",
+    "pmid": "40342351",
+    "doi": "10.1177/23259671251317208",
+    "title": "A Guideline for Validated Return-to-Sport Testing in Everyday Clinical Practice: A Focused Review on the Validity, Reliability, and Feasibility of Tests Estimating the Risk of Reinjury After ACL Reconstruction",
+    "journal": "Orthopaedic journal of sports medicine",
+    "year": "2025",
+    "volume": "13",
+    "pages": "23259671251317208",
+    "authors": [
+      "Mengis, Natalie",
+      "H\u00f6her, J\u00fcrgen",
+      "Ellermann, Andree",
+      "Eberle, Christian",
+      "Hartner, Christian",
+      "Keller, Matthias",
+      "Rippke, Jules-Nikolaus",
+      "Sprenger, Nina",
+      "Stein, Thomas",
+      "Stoffels, Thomas",
+      "Egloff, Christian",
+      "Niederer, Daniel"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40342351/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid41013074",
+    "pmid": "41013074",
+    "doi": "10.3390/s25185837",
+    "title": "Wearable Devices for the Quantitative Assessment of Knee Joint Function After Anterior Cruciate Ligament Injury or Reconstruction: A Scoping Review",
+    "journal": "Sensors (Basel, Switzerland)",
+    "year": "2025",
+    "volume": "25",
+    "pages": "",
+    "authors": [
+      "Ptaszyk, Oliwia",
+      "Boutefnouchet, Tarek",
+      "Cummins, Gerard",
+      "Kim, Jin Min",
+      "Ding, Ziyun"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41013074/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid41513936",
+    "pmid": "41513936",
+    "doi": "10.1038/s41598-025-34551-w",
+    "title": "Real-time wearable biomechanics framework for sports injury prevention and rehabilitation optimization",
+    "journal": "Scientific reports",
+    "year": "2026",
+    "volume": "16",
+    "pages": "4436",
+    "authors": [
+      "Alzahrani, Abdullah",
+      "Aljohany, Maysa",
+      "Alsirhani, Hadeel"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41513936/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid41669221",
+    "pmid": "41669221",
+    "doi": "10.1007/s43465-025-01615-y",
+    "title": "Evidence-Based Interventions and Functional Outcomes for Return to Sport After ACL Reconstruction: A Systematic Review and Meta-analysis",
+    "journal": "Indian journal of orthopaedics",
+    "year": "2026",
+    "volume": "60",
+    "pages": "272",
+    "authors": [
+      "Kumar, Ravinder",
+      "Singh, Avishek",
+      "Singh, Vikram"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41669221/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid41775671",
+    "pmid": "41775671",
+    "doi": "10.1111/os.70261",
+    "title": "Advances in Gait Alterations and Rehabilitation After Anterior Cruciate Ligament Reconstruction: Biomechanics and Emerging Technologies",
+    "journal": "Orthopaedic surgery",
+    "year": "2026",
+    "volume": "18",
+    "pages": "599",
+    "authors": [
+      "Yu, TszLeung",
+      "Liao, HengYu",
+      "Huo, ZhenQiang",
+      "Huang, ZhiYu",
+      "Li, JieRuo",
+      "Fang, XinYu"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41775671/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid41793229",
+    "pmid": "41793229",
+    "doi": "10.1002/ksa.70374",
+    "title": "Machine learning applications for anterior cruciate ligament injury prediction and rehabilitation in sports: A scoping review with evidence synthesis",
+    "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
+    "year": "2026",
+    "volume": "34",
+    "pages": "2268",
+    "authors": [
+      "Kumar, Ravinder",
+      "Singh, Vikram",
+      "Reddy, Onima"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41793229/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid42076671",
+    "pmid": "42076671",
+    "doi": "10.3390/s26082562",
+    "title": "On-Field Assessment of Joint Load in Football Using Machine Learning (Part II)",
+    "journal": "Sensors (Basel, Switzerland)",
+    "year": "2026",
+    "volume": "26",
+    "pages": "",
+    "authors": [
+      "Benjaminse, Anne",
+      "Mendicino, Margherita",
+      "Nijmeijer, Eline M",
+      "Margheriti, Pietro",
+      "Gokeler, Alli",
+      "Di Paolo, Stefano"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42076671/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid42090888",
+    "pmid": "42090888",
+    "doi": "10.1016/j.knee.2026.104484",
+    "title": "Exploring the role of artificial intelligence in anterior cruciate ligament injuries in high-performing & elite athletes",
+    "journal": "The Knee",
+    "year": "2026",
+    "volume": "61",
+    "pages": "104484",
+    "authors": [
+      "Lisacek-Kiosoglous, Anthony",
+      "Latoo, Armaan",
+      "Peach, Younis",
+      "Fontannaz, Daniel",
+      "Boubaris, Jonathon",
+      "Fontalis, Andreas",
+      "Haddad, Fares"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42090888/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid42315273",
+    "pmid": "42315273",
+    "doi": "10.1136/bmjopen-2025-107409",
+    "title": "Wearable sensor technology and machine learning for anterior cruciate ligament injury diagnosis: an exploratory feasibility study",
+    "journal": "BMJ open",
+    "year": "2026",
+    "volume": "16",
+    "pages": "e107409",
+    "authors": [
+      "Allott, Natasha E H",
+      "Bicer, Metin",
+      "Korgaonkar, Jonathan",
+      "Thomas, Rhidian",
+      "Banger, Matthew S",
+      "McGregor, Alison H"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42315273/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid42355854",
+    "pmid": "42355854",
+    "doi": "10.3390/jcm15124686",
+    "title": "Motion Analysis Technologies for ACL Injury Prevention: From Laboratory Assessment to Field-Based Clinical Screening",
+    "journal": "Journal of clinical medicine",
+    "year": "2026",
+    "volume": "15",
+    "pages": "",
+    "authors": [
+      "Alfayyadh, Abdulmajeed"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42355854/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid42367678",
+    "pmid": "42367678",
+    "doi": "10.3389/fresc.2026.1822939",
+    "title": "Closed-Loop digital therapeutics empowered by deep reinforcement learning and wearable sensing for precision orthopedic rehabilitation: a simulation-based proof-of-concept study",
+    "journal": "Frontiers in rehabilitation sciences",
+    "year": "2026",
+    "volume": "7",
+    "pages": "1822939",
+    "authors": [
+      "Dong, Jiahao",
+      "Chen, Tao",
+      "Peng, Zhongyu"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42367678/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid42382450",
+    "pmid": "42382450",
+    "doi": "10.3389/fspor.2026.1862870",
+    "title": "Predictive accuracy of machine learning and markerless gait analysis for return-to-sport following lower extremity injury: a systematic review and meta-analysis",
+    "journal": "Frontiers in sports and active living",
+    "year": "2026",
+    "volume": "8",
+    "pages": "1862870",
+    "authors": [
+      "Satija, Rajat",
+      "Dkhar, Daphika"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42382450/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid42398124",
+    "pmid": "42398124",
+    "doi": "10.1016/j.jbiomech.2026.113379",
+    "title": "The gait lab effect: symmetry restoration strategy after anterior cruciate ligament reconstruction is different in natural environments than the gait laboratory",
+    "journal": "Journal of biomechanics",
+    "year": "2026",
+    "volume": "205",
+    "pages": "113379",
+    "authors": [
+      "Phan, Vu",
+      "Meinders, Evy",
+      "Kiani, Rozhan",
+      "Sprague, Andrew L",
+      "Irrgang, James J",
+      "Hughes, Jonathan D",
+      "Rabuck, Stephen J",
+      "Lesniak, Bryson P",
+      "Musahl, Volker",
+      "Halilaj, Eni"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42398124/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid42449305",
+    "pmid": "42449305",
+    "doi": "10.1186/s12891-026-10137-z",
+    "title": "Comparative biomechanical strength of autografts for ligament reconstruction: quadriceps, rectus femoris, peroneus longus, patellar, hamstring configurations (quadruple and braided) and iliotibial band: an exploratory cadaveric biomechanical study",
+    "journal": "BMC musculoskeletal disorders",
+    "year": "2026",
+    "volume": "27",
+    "pages": "",
+    "authors": [
+      "Gadelha Lopes, M\u00e1rcio Bezerra",
+      "Ariel de Lima, Diego",
+      "de Alencar Neto, Jonatas Brito",
+      "Canuto, Sergio Marinho de Gusm\u00e3o",
+      "Clazzer, Renata",
+      "Helito, Camilo Partezani",
+      "Franciozi, Carlos Eduardo da Silveira"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42449305/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  },
+  {
+    "key": "pmid43164956",
+    "pmid": "43164956",
+    "doi": "10.1007/s40279-026-02563-9",
+    "title": "Movement Assessment to Inform Rehabilitation After Anterior Cruciate Ligament Injury: from Biomechanical Evidence to Clinical Practice",
+    "journal": "Sports medicine (Auckland, N.Z.)",
+    "year": "2026",
+    "volume": "",
+    "pages": "",
+    "authors": [
+      "Smeets, Annemie",
+      "Vanrenterghem, Jos"
+    ],
+    "verification": "PubMed ArticleId DOI + indexed article metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/43164956/",
+    "review_depth": "metadata/abstract; full text only for the two acquired dataset papers"
+  }
+]

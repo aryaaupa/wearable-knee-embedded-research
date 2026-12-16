@@ -1,0 +1,162 @@
+[
+  {
+    "subject": "P01",
+    "kind": "IK",
+    "matching_source_files": [
+      "P01/RawData/Level Ground/LG_Walk_SelfSelected/LG_Walk_Normal09_ik.mot"
+    ],
+    "verified": true
+  },
+  {
+    "subject": "P01",
+    "kind": "ID",
+    "matching_source_files": [
+      "P01/RawData/Level Ground/LG_Walk_SelfSelected/LG_Walk_Normal09_id.sto"
+    ],
+    "verified": true
+  },
+  {
+    "subject": "P02",
+    "kind": "IK",
+    "matching_source_files": [
+      "P02/RawData/Level Ground/LG_Walk_SelfSelected/LG_Walking_Normal01_IK.mot"
+    ],
+    "verified": true
+  },
+  {
+    "subject": "P02",
+    "kind": "ID",
+    "matching_source_files": [
+      "P02/RawData/Level Ground/LG_Walk_SelfSelected/LG_Walking_Normal01_ID.sto"
+    ],
+    "verified": true
+  },
+  {
+    "subject": "P03",
+    "kind": "IK",
+    "matching_source_files": [
+      "P03/RawData/Level Ground/LG_Walk_SelfSelected/LG_Walking_Normal07_ik.mot"
+    ],
+    "verified": true
+  },
+  {
+    "subject": "P03",
+    "kind": "ID",
+    "matching_source_files": [
+      "P03/RawData/Level Ground/LG_Walk_SelfSelected/LG_Walking_Normal07_id.sto"
+    ],
+    "verified": true
+  },
+  {
+    "subject": "P04",
+    "kind": "IK",
+    "matching_source_files": [
+      "P04/RawData/Level Ground/LG_Walk_SelfSelected/LG_Walk_Normal061_IK.mot"
+    ],
+    "verified": true
+  },
+  {
+    "subject": "P04",
+    "kind": "ID",
+    "matching_source_files": [
+      "P04/RawData/Level Ground/LG_Walk_SelfSelected/LG_Walk_Normal061_ID.sto"
+    ],
+    "verified": true
+  },
+  {
+    "subject": "P05",
+    "kind": "IK",
+    "matching_source_files": [
+      "P05/RawData/Level Ground/LG_Walk_SelfSelected/LG_Walking03_ik.mot"
+    ],
+    "verified": true
+  },
+  {
+    "subject": "P05",
+    "kind": "ID",
+    "matching_source_files": [
+      "P05/RawData/Level Ground/LG_Walk_SelfSelected/LG_Walking03_id.sto"
+    ],
+    "verified": true
+  },
+  {
+    "subject": "P06",
+    "kind": "IK",
+    "matching_source_files": [
+      "P06/RawData/Level Ground/LG_Walk_SelfSelected/LG_Walk_Normal02_ik.mot"
+    ],
+    "verified": true
+  },
+  {
+    "subject": "P06",
+    "kind": "ID",
+    "matching_source_files": [
+      "P06/RawData/Level Ground/LG_Walk_SelfSelected/LG_Walk_Normal02_id.sto"
+    ],
+    "verified": true
+  },
+  {
+    "subject": "P07",
+    "kind": "IK",
+    "matching_source_files": [
+      "P07/RawData/Level Ground/LG_Walk_SelfSelected/LG_Walking_Normal_02_ik.mot"
+    ],
+    "verified": true
+  },
+  {
+    "subject": "P07",
+    "kind": "ID",
+    "matching_source_files": [
+      "P07/RawData/Level Ground/LG_Walk_SelfSelected/LG_Walking_Normal_02_id.sto"
+    ],
+    "verified": true
+  },
+  {
+    "subject": "P08",
+    "kind": "IK",
+    "matching_source_files": [
+      "P08/RawData/Level Ground/LG_Walk_SelfSelected/LG_Walk_Normal02_ik.mot"
+    ],
+    "verified": true
+  },
+  {
+    "subject": "P08",
+    "kind": "ID",
+    "matching_source_files": [
+      "P08/RawData/Level Ground/LG_Walk_SelfSelected/LG_Walk_Normal02_id.sto"
+    ],
+    "verified": true
+  },
+  {
+    "subject": "P09",
+    "kind": "IK",
+    "matching_source_files": [
+      "P09/RawData/Level Ground/LG_Walk_SelfSelected/LG_Walking_Normal01_ik.mot"
+    ],
+    "verified": true
+  },
+  {
+    "subject": "P09",
+    "kind": "ID",
+    "matching_source_files": [
+      "P09/RawData/Level Ground/LG_Walk_SelfSelected/LG_Walking_Normal01_id.sto"
+    ],
+    "verified": true
+  },
+  {
+    "subject": "P10",
+    "kind": "IK",
+    "matching_source_files": [
+      "P10/RawData/Level Ground/LG_Walk_SelfSelected/LG_Walking_Normal03_ik.mot"
+    ],
+    "verified": true
+  },
+  {
+    "subject": "P10",
+    "kind": "ID",
+    "matching_source_files": [
+      "P10/RawData/Level Ground/LG_Walk_SelfSelected/LG_Walking_Normal03_id.sto"
+    ],
+    "verified": true
+  }
+]

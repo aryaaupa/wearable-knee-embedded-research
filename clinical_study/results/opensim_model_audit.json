@@ -1,0 +1,18 @@
+{
+  "opensim_version": "4.6-2026-06-22-85aaf64",
+  "model_sha256": "2e192f7f9a15936fab49cbe9b1095098611b960569ca5c90f3e562301d86545d",
+  "model_license": "CC BY 3.0, explicitly stated in model credits",
+  "coordinates": 23,
+  "right_knee_independent_coordinates": 1,
+  "right_knee_coordinate": "knee_angle_r",
+  "right_knee_coordinate_range_rad": [
+    -2.0943951,
+    0.17453293
+  ],
+  "muscles": 92,
+  "force_types": {
+    "Thelen2003Muscle": 92
+  },
+  "ligament_elements": [],
+  "claim": "Executed forward geometry and virtual sensing only. No inverse problem solved, muscle recruitment inferred, ACL force/strain computed, or synthetic-to-real validation established. Supplied IK/ID references were computed by dataset authors. Prescribed translations are deterministic model functions, not independent measured laxity."
+}

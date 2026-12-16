@@ -1,0 +1,107 @@
+[
+  {
+    "key": "multisensor2022",
+    "doi": "10.1038/s41597-022-01638-2",
+    "title": "A multi-sensor human gait dataset captured through an optical system and inertial measurement units",
+    "authors": [
+      "Santos, Geise",
+      "Wanderley, Marcelo",
+      "Tavares, Tiago",
+      "Rocha, Anderson"
+    ],
+    "journal": "Scientific Data",
+    "year": 2022,
+    "volume": "9",
+    "pages": "",
+    "source": "https://doi.org/10.1038/s41597-022-01638-2",
+    "verification": "Exact DOI Crossref metadata"
+  },
+  {
+    "key": "opensim2018",
+    "doi": "10.1371/journal.pcbi.1006223",
+    "title": "OpenSim: Simulating musculoskeletal dynamics and neuromuscular control to study human and animal movement",
+    "authors": [
+      "Seth, Ajay",
+      "Hicks, Jennifer L.",
+      "Uchida, Thomas K.",
+      "Habib, Ayman",
+      "Dembia, Christopher L.",
+      "Dunne, James J.",
+      "Ong, Carmichael F.",
+      "DeMers, Matthew S.",
+      "Rajagopal, Apoorva",
+      "Millard, Matthew",
+      "Hamner, Samuel R.",
+      "Arnold, Edith M.",
+      "Yong, Jennifer R.",
+      "Lakshmikanth, Shrinidhi K.",
+      "Sherman, Michael A.",
+      "Ku, Joy P.",
+      "Delp, Scott L."
+    ],
+    "journal": "PLOS Computational Biology",
+    "year": 2018,
+    "volume": "14",
+    "pages": "e1006223",
+    "source": "https://doi.org/10.1371/journal.pcbi.1006223",
+    "verification": "Exact DOI Crossref metadata"
+  },
+  {
+    "key": "observability2022",
+    "doi": "10.1016/j.conengprac.2022.105206",
+    "title": "Observability of the relative motion from inertial data in kinematic chains",
+    "authors": [
+      "Kok, Manon",
+      "Eckhoff, Karsten",
+      "Weygers, Ive",
+      "Seel, Thomas"
+    ],
+    "journal": "Control Engineering Practice",
+    "year": 2022,
+    "volume": "125",
+    "pages": "105206",
+    "source": "https://doi.org/10.1016/j.conengprac.2022.105206",
+    "verification": "Exact DOI Crossref metadata"
+  },
+  {
+    "key": "pip2022",
+    "doi": "10.1109/cvpr52688.2022.01282",
+    "title": "Physical Inertial Poser (PIP): Physics-aware Real-time Human Motion Tracking from Sparse Inertial Sensors",
+    "authors": [
+      "Yi, Xinyu",
+      "Zhou, Yuxiao",
+      "Habermann, Marc",
+      "Shimada, Soshi",
+      "Golyanik, Vladislav",
+      "Theobalt, Christian",
+      "Xu, Feng"
+    ],
+    "journal": "2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "year": 2022,
+    "volume": "",
+    "pages": "13157-13168",
+    "source": "https://doi.org/10.1109/cvpr52688.2022.01282",
+    "verification": "Exact DOI Crossref metadata"
+  },
+  {
+    "key": "sparse2025",
+    "doi": "10.3389/fbioe.2025.1507162",
+    "title": "Comparing sparse inertial sensor setups for sagittal-plane walking and running reconstructions",
+    "authors": [
+      "Dorschky, Eva",
+      "Nitschke, Marlies",
+      "Mayer, Matthias",
+      "Weygers, Ive",
+      "Gassner, Heiko",
+      "Seel, Thomas",
+      "Eskofier, Bjoern M.",
+      "Koelewijn, Anne D."
+    ],
+    "journal": "Frontiers in Bioengineering and Biotechnology",
+    "year": 2025,
+    "volume": "13",
+    "pages": "",
+    "source": "https://doi.org/10.3389/fbioe.2025.1507162",
+    "verification": "Exact DOI Crossref metadata"
+  }
+]
