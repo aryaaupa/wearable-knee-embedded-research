@@ -4,7 +4,11 @@
 
 An executed public-data investigation of sparse knee sensing, reference validity and constrained embedded inference. Requested journal: **Nature Biotechnology**. **Current status: a research working draft; scientific and human-review prerequisites remain before submission.** No new participants, clinical trial, patient treatment, journal submission or editor contact occurred.
 
-## Manuscript and research package
+## Nature Biotechnology Article revision (28 December 2026)
+
+Start with the [new manuscript source](clinical_study/nbt_revision/manuscript.md), [supplement](clinical_study/nbt_revision/supplementary.md), [reproduction instructions](clinical_study/nbt_revision/README.md) and [submission gates](clinical_study/nbt_revision/SUBMISSION_GATE.md). An independent 25-person, 491-trial reference-pair stress test adds 5,401 controlled perturbation/wrong-trial cases. In 12 held-out participants the gate accepted 67.8% of clean shifted pairs and 0.83% of wrong-trial pairs; a simple peak-only threshold gave identical decisions. This is a negative novelty result; not physical synchronization or clinical validation. See the original manuscript and evidence below as a preserved checkpoint.
+
+## Original manuscript and research package
 
 - [Manuscript PDF](clinical_study/manuscript/main.pdf) · [Editable Word](clinical_study/manuscript/main.docx) · [LaTeX](clinical_study/manuscript/main.tex)
 - [Supplement PDF](clinical_study/manuscript/supplementary.pdf) · [Supplement Word](clinical_study/manuscript/supplementary.docx) · [Verified BibTeX](clinical_study/manuscript/references.bib)
