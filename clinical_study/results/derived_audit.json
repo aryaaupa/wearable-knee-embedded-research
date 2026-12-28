@@ -1,0 +1,263 @@
+{
+  "evidence_class": "post-hoc derived-artifact audit; provisional primary pairing",
+  "limitations": "Does not refit models, verify fold training inputs, establish physical alignment, or validate performance. Contrasts are descriptive; overlapping training folds and ten participants preclude treating samples as independent replicates. No model selection or new claims.",
+  "source_sha256": {
+    "primary_predictions.parquet": "8d942ee46b02c202fbf90b67fabe5e9f4e75b1fd460e4c3b9d9f3091d673e024",
+    "participant_metrics.csv": "8a7284f6b90ca0c0a623f9bf50da7460095bb0a25d08f75d09a28e95532a5d83",
+    "cycle_inventory.json": "ab4f318d34c060bb836a6d8777cbc42d57305179e8b8c7544b8571431bf75e24",
+    "physical_pairing_traces.csv": "c3588da690acf273efe98a668a40f728811a457e5d5e456757594b885cb9dbc7",
+    "physical_pairing.json": "08dc1a866b88f6869aa44aeb4a211fa71d90df2a59cd581c13f7e5e37ba42b27",
+    "positive_control_trials.csv": "07bdbc1e51ac2d781b3d8c30ca0a50522ea24aa301caed7946fc063532bd5041",
+    "positive_control_participants.csv": "4fdcb373568f133b8272cb88c1db4b2326dc0c81c7959101cecab46e1cfb9f31",
+    "positive_control_summary.json": "ac997b50df3aa11f325b9653ceeaa88e26ea971af93beca8276bc844aec0b525"
+  },
+  "primary": {
+    "prediction_rows": 152358,
+    "unique_participant_cycle_time_keys": 25393,
+    "participants": 10,
+    "cycles": 444,
+    "metric_rows_recomputed": 60,
+    "paired_baseline_contrasts": [
+      {
+        "target": "flexion_deg",
+        "model": "ridge",
+        "comparator": "mean",
+        "participant_mean_rmse_model": 24.780431395316928,
+        "participant_mean_rmse_baseline": 26.725751427080176,
+        "mean_paired_rmse_difference": -1.9453200317632526,
+        "participants_lower_rmse": 7,
+        "participants_higher_rmse": 3,
+        "participants_equal_rmse": 0,
+        "leave_one_participant_out_difference_range": [
+          -2.3179741909035045,
+          -1.323469968314497
+        ],
+        "participant_differences": [
+          {
+            "subject": 1,
+            "model_minus_mean_rmse": 1.3027483394186596
+          },
+          {
+            "subject": 2,
+            "model_minus_mean_rmse": 1.4085674004990167
+          },
+          {
+            "subject": 3,
+            "model_minus_mean_rmse": -2.533406851399892
+          },
+          {
+            "subject": 4,
+            "model_minus_mean_rmse": -0.7748335717157069
+          },
+          {
+            "subject": 5,
+            "model_minus_mean_rmse": -3.426979780587505
+          },
+          {
+            "subject": 6,
+            "model_minus_mean_rmse": 0.11488065911973067
+          },
+          {
+            "subject": 7,
+            "model_minus_mean_rmse": -1.8218802680662023
+          },
+          {
+            "subject": 8,
+            "model_minus_mean_rmse": -7.541970602802053
+          },
+          {
+            "subject": 9,
+            "model_minus_mean_rmse": -2.1616993476503517
+          },
+          {
+            "subject": 10,
+            "model_minus_mean_rmse": -4.018626294448222
+          }
+        ]
+      },
+      {
+        "target": "flexion_deg",
+        "model": "boosting",
+        "comparator": "mean",
+        "participant_mean_rmse_model": 24.017989409954605,
+        "participant_mean_rmse_baseline": 26.725751427080176,
+        "mean_paired_rmse_difference": -2.7077620171255745,
+        "participants_lower_rmse": 8,
+        "participants_higher_rmse": 2,
+        "participants_equal_rmse": 0,
+        "leave_one_participant_out_difference_range": [
+          -3.233045794802009,
+          -2.061235549630984
+        ],
+        "participant_differences": [
+          {
+            "subject": 1,
+            "model_minus_mean_rmse": 1.707856917259864
+          },
+          {
+            "subject": 2,
+            "model_minus_mean_rmse": 2.019791981962335
+          },
+          {
+            "subject": 3,
+            "model_minus_mean_rmse": -2.810046610744987
+          },
+          {
+            "subject": 4,
+            "model_minus_mean_rmse": -2.597026036225536
+          },
+          {
+            "subject": 5,
+            "model_minus_mean_rmse": -4.143984744346408
+          },
+          {
+            "subject": 6,
+            "model_minus_mean_rmse": -0.6678616637222667
+          },
+          {
+            "subject": 7,
+            "model_minus_mean_rmse": -4.214292633461138
+          },
+          {
+            "subject": 8,
+            "model_minus_mean_rmse": -8.526500224576889
+          },
+          {
+            "subject": 9,
+            "model_minus_mean_rmse": -3.398420218922471
+          },
+          {
+            "subject": 10,
+            "model_minus_mean_rmse": -4.447136938478248
+          }
+        ]
+      },
+      {
+        "target": "net_torque_Nm_kg",
+        "model": "ridge",
+        "comparator": "mean",
+        "participant_mean_rmse_model": 0.38771839086356197,
+        "participant_mean_rmse_baseline": 0.38894430795658985,
+        "mean_paired_rmse_difference": -0.0012259170930279117,
+        "participants_lower_rmse": 5,
+        "participants_higher_rmse": 5,
+        "participants_equal_rmse": 0,
+        "leave_one_participant_out_difference_range": [
+          -0.0034713739107770708,
+          0.0015728846167473473
+        ],
+        "participant_differences": [
+          {
+            "subject": 1,
+            "model_minus_mean_rmse": 0.01898319426671452
+          },
+          {
+            "subject": 2,
+            "model_minus_mean_rmse": 0.015315814605307954
+          },
+          {
+            "subject": 3,
+            "model_minus_mean_rmse": -0.008805590022519405
+          },
+          {
+            "subject": 4,
+            "model_minus_mean_rmse": 0.006147868744352691
+          },
+          {
+            "subject": 5,
+            "model_minus_mean_rmse": -0.007496784352902297
+          },
+          {
+            "subject": 6,
+            "model_minus_mean_rmse": 0.01773419132868026
+          },
+          {
+            "subject": 7,
+            "model_minus_mean_rmse": -0.02624315788049536
+          },
+          {
+            "subject": 8,
+            "model_minus_mean_rmse": -0.026415132481005243
+          },
+          {
+            "subject": 9,
+            "model_minus_mean_rmse": 0.010011410675566379
+          },
+          {
+            "subject": 10,
+            "model_minus_mean_rmse": -0.011490985813978616
+          }
+        ]
+      },
+      {
+        "target": "net_torque_Nm_kg",
+        "model": "boosting",
+        "comparator": "mean",
+        "participant_mean_rmse_model": 0.3725652332016966,
+        "participant_mean_rmse_baseline": 0.38894430795658985,
+        "mean_paired_rmse_difference": -0.016379074754893315,
+        "participants_lower_rmse": 7,
+        "participants_higher_rmse": 3,
+        "participants_equal_rmse": 0,
+        "leave_one_participant_out_difference_range": [
+          -0.02274593762655714,
+          -0.011990801997220715
+        ],
+        "participant_differences": [
+          {
+            "subject": 1,
+            "model_minus_mean_rmse": 0.04092269109008112
+          },
+          {
+            "subject": 2,
+            "model_minus_mean_rmse": 0.009748968507083955
+          },
+          {
+            "subject": 3,
+            "model_minus_mean_rmse": -0.02319232033047519
+          },
+          {
+            "subject": 4,
+            "model_minus_mean_rmse": -0.013814728410406929
+          },
+          {
+            "subject": 5,
+            "model_minus_mean_rmse": -0.04671295542064252
+          },
+          {
+            "subject": 6,
+            "model_minus_mean_rmse": 0.003521495978652922
+          },
+          {
+            "subject": 7,
+            "model_minus_mean_rmse": -0.0558735295739467
+          },
+          {
+            "subject": 8,
+            "model_minus_mean_rmse": -0.02635051311039105
+          },
+          {
+            "subject": 9,
+            "model_minus_mean_rmse": -0.021842193844190616
+          },
+          {
+            "subject": 10,
+            "model_minus_mean_rmse": -0.030197662434698125
+          }
+        ]
+      }
+    ]
+  },
+  "reference_diagnostic": {
+    "primary_participants": 10,
+    "primary_mean_zero_lag_correlation": 0.0853559999034236,
+    "primary_range": [
+      -0.27011015616657363,
+      0.40542563389279795
+    ],
+    "positive_control_participants": 25,
+    "positive_control_trials": 491,
+    "positive_control_mean_participant_correlation": 0.9049087230301913,
+    "interpretation": "Recomputes saved primary traces and aggregates saved control trial correlations. No raw marker reconstruction, synchronization inference, cross-dataset statistical comparison or clinical validation."
+  }
+}
