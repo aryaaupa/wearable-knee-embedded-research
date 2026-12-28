@@ -2,7 +2,7 @@
 
 **Scientific status: working draft, not approved or ready for Nature Biotechnology submission.** No new clinical study or patient data were collected. Three public datasets were acquired and analyzed. The primary pairing's physical consistency is unresolved, so its estimator errors cannot be interpreted as physiological sensing limits or validated knee/ACL accuracy. Originality and substantive human orthopedic interpretation remain open.
 
-For the latest Article-style revision, see [Nature Biotechnology reference-integrity revision](nbt_revision/README.md), [submission gates](nbt_revision/SUBMISSION_GATE.md) and [manuscript](nbt_revision/manuscript.md). The original checkpoint remains below.
+For the latest independent optical-reference accuracy revision, see [new manuscript and reproducible results](accuracy_revision/README.md). For the earlier Article-style revision, see [Nature Biotechnology reference-integrity revision](nbt_revision/README.md), [submission gates](nbt_revision/SUBMISSION_GATE.md) and [manuscript](nbt_revision/manuscript.md). The original checkpoint remains below.
 
 Start with the [manuscript PDF](manuscript/main.pdf), [editable Word file](manuscript/main.docx), [LaTeX](manuscript/main.tex), [supplement PDF](manuscript/supplementary.pdf), [clinical review](CLINICAL_EVIDENCE_REVIEW.md), [frozen protocol](PROTOCOL.md) and [internal review](INTERNAL_PEER_REVIEW.md). The [journal strategy](JOURNAL_STRATEGY.md) evaluates the requested target candidly. Full checksums, exclusions, tuning, predictions, all participant metrics and source capability results are in `results/`. The data-free CI checks exported artifact hashes and portable C arithmetic, not clinical validation.
 
