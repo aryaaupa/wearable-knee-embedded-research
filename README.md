@@ -34,6 +34,12 @@ make audit-derived
 
 [Next physical experiment](clinical_study/BENCH_VALIDATION_PROTOCOL.md): establish independent sensor/reference synchronization, verify causal preprocessing, measure actual board latency and energy, and only then proceed to independent biomechanics validation. No physical work is represented as completed.
 
+## Timing-check update: original data rerun
+
+[Timing-check code](clinical_study/scripts/timing_check.py) · [Methods, results and poster wording](clinical_study/TIMING_CHECK.md) · [Full receipt](clinical_study/results/timing_report.json).
+
+All 90 level-ground walking cycles were reprocessed from ten checksum-verified participant archives. Candidate timing shifts were more similar within participant and speed (92 vs 145 ms under permutation; fixed-range sensitivity 68 vs 106 ms), but two criteria agreed within 50 ms for only 6/10 participants and some lag estimates reached search bounds. Held-out walking error was unchanged by training-only shift correction (22.96° → 22.99°); separate reference-assisted calibration gave 22.53° → 21.55°, with a descriptive interval spanning no improvement. These are exploratory results, not identification or repair of a physical clock fault.
+
 ## Reproduce
 
 ```bash

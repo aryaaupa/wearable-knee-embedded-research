@@ -24,3 +24,5 @@ Seeds are 20261216; model settings/splits are in `PROTOCOL.md` and executable sc
 - [Prospective synchronized bench protocol](BENCH_VALIDATION_PROTOCOL.md): physical reference and real-board evidence still required.
 
 Run `make test-stream audit-derived` from the root with GCC and pinned NumPy, pandas and PyArrow dependencies. Original benchmark, model export and manuscript artifacts are preserved.
+
+- [Raw-data timing rerun](TIMING_CHECK.md): all 90 walking cycles, two lag criteria, within-participant permutation, fixed-search-range sensitivity and separately calibrated held-out ridge comparisons. Full source and result receipt provided; physical cause remains unresolved.

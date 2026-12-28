@@ -1,0 +1,5221 @@
+{
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0",
+    "opensim": "4.6-2026-06-22-85aaf64"
+  },
+  "evidence_class": "post-hoc timing diagnostic, not causal delay identification",
+  "source_dataset_doi": "10.1038/s41597-023-02679-x",
+  "figshare_doi": "10.6084/m9.figshare.22227337.v2",
+  "max_lag_ms": 400,
+  "minimum_overlap_fraction": 0.6,
+  "cycles": 90,
+  "sources": [
+    {
+      "subject": "P01",
+      "mat_sha256": "c556e354692b1a73699319cd4ec63d327fb5a06b8a388ef5b6172ce4b7afd672",
+      "model_sha256": "2e192f7f9a15936fab49cbe9b1095098611b960569ca5c90f3e562301d86545d",
+      "verified_archive_sha256": "ab1d7e14440e24ed3865ebdcb6952de557d2d4da2608b3070a62503adcbd7f30"
+    },
+    {
+      "subject": "P02",
+      "mat_sha256": "babc2aea6dae1b77169ef312bde8b82a2a9c5cec12656f963569af224b68c7f6",
+      "model_sha256": "e83d70bd5da2fe1bc262796ea561aa8f4730b7a9f41f022784bdd2f15031b600",
+      "verified_archive_sha256": "0945348b26d59f3f25ced61b6d6c22a386edf3627e7a8a43927d89b812a3728b"
+    },
+    {
+      "subject": "P03",
+      "mat_sha256": "bff2f4bc1db561ea6e41234f8fe14e7bcde92f0986754303dd45960985dcb614",
+      "model_sha256": "cf145dd0fa3d790120d42f9f0f014f3483360fd87f032a4f653c16b13eeeb069",
+      "verified_archive_sha256": "028d4cad40683f194ac1dfcbd0d964eeace34f7d51066e145c5d35fd868a6616"
+    },
+    {
+      "subject": "P04",
+      "mat_sha256": "c5b4304618a1b315fbbc9c0c379ceba9068b8deffc2b5a1a91fe1a6dd5486b92",
+      "model_sha256": "280dc8b4acebbfc19ab1073f49e805f4414842e125cbba7f91b1dbe0d154c224",
+      "verified_archive_sha256": "db7516ca03f22628535f223999bf90c260d20f1f1c3117777e49961891f3a72e"
+    },
+    {
+      "subject": "P05",
+      "mat_sha256": "9b1f3d28fdf1acedf22f4d104e473eea476f8b95ea16ba20037426b80c86082a",
+      "model_sha256": "1f9bd20f46ab20db60fe20f986e8f95d2c42c12b495e194cd4598152532a202b",
+      "verified_archive_sha256": "1b8cbbb0ff2b918c6478e262fa3eccdcae425ad54ab8f9c9842d123ea8427d74"
+    },
+    {
+      "subject": "P06",
+      "mat_sha256": "4069342a95870d2907a97e0a9bf26636109967b607c310b0bbeb82369bf91e81",
+      "model_sha256": "390780e000716a10d798a48e1b260debc326d125aef5679f1191d41674523c25",
+      "verified_archive_sha256": "75e0edd0370b6c31e524f64e5cb83c70fcc7aa23f39585e4daf6ad1d2797a7fe"
+    },
+    {
+      "subject": "P07",
+      "mat_sha256": "dcf49ed87f8dc66ab20962b04d20b3144826c2370b72436ce1d7a886e3574ee4",
+      "model_sha256": "f2a34659d497fa065b714eb2a4d56ff604945fd9f5ad350f391799d448e0b417",
+      "verified_archive_sha256": "d165c25f961180816b3b141043c75852585f64efa57d59b87a45f33c47593b36"
+    },
+    {
+      "subject": "P08",
+      "mat_sha256": "813059855696d4ce16b4689e73876e9e1e65265d49b40a39aa0999c5fd027c67",
+      "model_sha256": "6183a434905c8f63eac1cb88a5cf1a18cd74e3d9430960ba9789c91ca54de4cc",
+      "verified_archive_sha256": "1d99ec0e9e77506361e18f44710c2d075496834651f3bbd3707038e2b69fefe4"
+    },
+    {
+      "subject": "P09",
+      "mat_sha256": "e6132c8753c9e60924b9d1624a12bc721b7fef860032343c4715bba59aa529a9",
+      "model_sha256": "8b6f77b6395a82c1db2632e983217f64744411455b9b6e2a5be05ba47a8216bf",
+      "verified_archive_sha256": "b7f4c5dd470e21131704367ad82a9c25480a3a7471c2b9851ee61676472b2dca"
+    },
+    {
+      "subject": "P10",
+      "mat_sha256": "d25b8ad9206564a69c1e7191ff09969fc948e9b9117bc82d4a9e0c3c643301b3",
+      "model_sha256": "33247f9dd59e7dbbf5c759925e5eae496d513aa61b0463ad36cbdcee41380abc",
+      "verified_archive_sha256": "158414df656179b8542b07276b62590ff39ba9cbf486d875c2c17cb98139ab23"
+    }
+  ],
+  "cycle_estimates": [
+    {
+      "subject": 1,
+      "cycle": 0,
+      "speed": "Self_Selected_Speed",
+      "repeat": 0,
+      "path": "Level_Ground/Walking/Self_Selected_Speed/0",
+      "norm": {
+        "lag_ticks_100hz": 12,
+        "lag_ms": 120,
+        "peak_correlation": 0.9916604660105078,
+        "zero_correlation": 0.1647244167697357,
+        "search_limit_ms": 270,
+        "overlap_samples": 84,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 12,
+        "lag_ms": 120,
+        "peak_correlation": 0.966844212591658,
+        "zero_correlation": -0.48275516199894797,
+        "search_limit_ms": 270,
+        "overlap_samples": 84,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 1,
+      "cycle": 1,
+      "speed": "Self_Selected_Speed",
+      "repeat": 1,
+      "path": "Level_Ground/Walking/Self_Selected_Speed/1",
+      "norm": {
+        "lag_ticks_100hz": 13,
+        "lag_ms": 130,
+        "peak_correlation": 0.9888958871298847,
+        "zero_correlation": -0.050206295004349324,
+        "search_limit_ms": 270,
+        "overlap_samples": 83,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 13,
+        "lag_ms": 130,
+        "peak_correlation": 0.939493208420292,
+        "zero_correlation": -0.5962993414740547,
+        "search_limit_ms": 270,
+        "overlap_samples": 83,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 1,
+      "cycle": 2,
+      "speed": "Self_Selected_Speed",
+      "repeat": 2,
+      "path": "Level_Ground/Walking/Self_Selected_Speed/2",
+      "norm": {
+        "lag_ticks_100hz": 12,
+        "lag_ms": 120,
+        "peak_correlation": 0.901765967584646,
+        "zero_correlation": 0.01732278828553031,
+        "search_limit_ms": 270,
+        "overlap_samples": 84,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 11,
+        "lag_ms": 110,
+        "peak_correlation": 0.7576824151339746,
+        "zero_correlation": -0.37481574850303345,
+        "search_limit_ms": 270,
+        "overlap_samples": 84,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 1,
+      "cycle": 3,
+      "speed": "Slow_Speed",
+      "repeat": 0,
+      "path": "Level_Ground/Walking/Slow_Speed/0",
+      "norm": {
+        "lag_ticks_100hz": 40,
+        "lag_ms": 400,
+        "peak_correlation": 0.9438304010313956,
+        "zero_correlation": -0.15577580728124746,
+        "search_limit_ms": 400,
+        "overlap_samples": 158,
+        "at_search_boundary": true
+      },
+      "derivative": {
+        "lag_ticks_100hz": 40,
+        "lag_ms": 400,
+        "peak_correlation": 0.5445403998266581,
+        "zero_correlation": -0.03296271870176801,
+        "search_limit_ms": 400,
+        "overlap_samples": 158,
+        "at_search_boundary": true
+      }
+    },
+    {
+      "subject": 1,
+      "cycle": 4,
+      "speed": "Slow_Speed",
+      "repeat": 1,
+      "path": "Level_Ground/Walking/Slow_Speed/1",
+      "norm": {
+        "lag_ticks_100hz": 19,
+        "lag_ms": 190,
+        "peak_correlation": 0.707693996900234,
+        "zero_correlation": -0.08681967122812906,
+        "search_limit_ms": 350,
+        "overlap_samples": 107,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 18,
+        "lag_ms": 180,
+        "peak_correlation": 0.4126418984114746,
+        "zero_correlation": -0.006626487685264479,
+        "search_limit_ms": 350,
+        "overlap_samples": 107,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 1,
+      "cycle": 5,
+      "speed": "Slow_Speed",
+      "repeat": 2,
+      "path": "Level_Ground/Walking/Slow_Speed/2",
+      "norm": {
+        "lag_ticks_100hz": 17,
+        "lag_ms": 170,
+        "peak_correlation": 0.6470924446861057,
+        "zero_correlation": -0.24751389203630528,
+        "search_limit_ms": 330,
+        "overlap_samples": 103,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 14,
+        "lag_ms": 140,
+        "peak_correlation": 0.5396336323891983,
+        "zero_correlation": 0.02355428520958209,
+        "search_limit_ms": 330,
+        "overlap_samples": 103,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 1,
+      "cycle": 6,
+      "speed": "Fast_Speed",
+      "repeat": 0,
+      "path": "Level_Ground/Walking/Fast_Speed/0",
+      "norm": {
+        "lag_ticks_100hz": -23,
+        "lag_ms": -230,
+        "peak_correlation": 0.39236641934017336,
+        "zero_correlation": 0.1389653447093877,
+        "search_limit_ms": 230,
+        "overlap_samples": 69,
+        "at_search_boundary": true
+      },
+      "derivative": {
+        "lag_ticks_100hz": -4,
+        "lag_ms": -40,
+        "peak_correlation": 0.5302348513477021,
+        "zero_correlation": 0.19369367090398365,
+        "search_limit_ms": 230,
+        "overlap_samples": 69,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 1,
+      "cycle": 7,
+      "speed": "Fast_Speed",
+      "repeat": 1,
+      "path": "Level_Ground/Walking/Fast_Speed/1",
+      "norm": {
+        "lag_ticks_100hz": -6,
+        "lag_ms": -60,
+        "peak_correlation": 0.4509980053820347,
+        "zero_correlation": 0.0665196931707015,
+        "search_limit_ms": 230,
+        "overlap_samples": 69,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": -7,
+        "lag_ms": -70,
+        "peak_correlation": 0.5031358735751398,
+        "zero_correlation": -0.11264070924703691,
+        "search_limit_ms": 230,
+        "overlap_samples": 69,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 1,
+      "cycle": 8,
+      "speed": "Fast_Speed",
+      "repeat": 2,
+      "path": "Level_Ground/Walking/Fast_Speed/2",
+      "norm": {
+        "lag_ticks_100hz": -5,
+        "lag_ms": -50,
+        "peak_correlation": 0.34496842484482804,
+        "zero_correlation": 0.1597532486750342,
+        "search_limit_ms": 220,
+        "overlap_samples": 70,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": -5,
+        "lag_ms": -50,
+        "peak_correlation": 0.49068699593260934,
+        "zero_correlation": 0.19834876738784438,
+        "search_limit_ms": 220,
+        "overlap_samples": 70,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 2,
+      "cycle": 42,
+      "speed": "Self_Selected_Speed",
+      "repeat": 0,
+      "path": "Level_Ground/Walking/Self_Selected_Speed/0",
+      "norm": {
+        "lag_ticks_100hz": 7,
+        "lag_ms": 70,
+        "peak_correlation": 0.5394640353008535,
+        "zero_correlation": 0.08430360213064135,
+        "search_limit_ms": 270,
+        "overlap_samples": 83,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 7,
+        "lag_ms": 70,
+        "peak_correlation": 0.21937495674204602,
+        "zero_correlation": 0.058293059518578404,
+        "search_limit_ms": 270,
+        "overlap_samples": 83,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 2,
+      "cycle": 43,
+      "speed": "Self_Selected_Speed",
+      "repeat": 1,
+      "path": "Level_Ground/Walking/Self_Selected_Speed/1",
+      "norm": {
+        "lag_ticks_100hz": 14,
+        "lag_ms": 140,
+        "peak_correlation": 0.5264695066034473,
+        "zero_correlation": -0.0020499050016002736,
+        "search_limit_ms": 270,
+        "overlap_samples": 84,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 2,
+        "lag_ms": 20,
+        "peak_correlation": 0.24035064941466988,
+        "zero_correlation": 0.22885206827246946,
+        "search_limit_ms": 270,
+        "overlap_samples": 84,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 2,
+      "cycle": 44,
+      "speed": "Self_Selected_Speed",
+      "repeat": 2,
+      "path": "Level_Ground/Walking/Self_Selected_Speed/2",
+      "norm": {
+        "lag_ticks_100hz": 13,
+        "lag_ms": 130,
+        "peak_correlation": 0.4681456226922968,
+        "zero_correlation": -0.03923954490557172,
+        "search_limit_ms": 260,
+        "overlap_samples": 79,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 10,
+        "lag_ms": 100,
+        "peak_correlation": 0.2254856807940592,
+        "zero_correlation": 0.11350255611534253,
+        "search_limit_ms": 260,
+        "overlap_samples": 79,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 2,
+      "cycle": 45,
+      "speed": "Slow_Speed",
+      "repeat": 0,
+      "path": "Level_Ground/Walking/Slow_Speed/0",
+      "norm": {
+        "lag_ticks_100hz": 31,
+        "lag_ms": 310,
+        "peak_correlation": 0.6701401773648737,
+        "zero_correlation": 0.010068363989700816,
+        "search_limit_ms": 310,
+        "overlap_samples": 95,
+        "at_search_boundary": true
+      },
+      "derivative": {
+        "lag_ticks_100hz": 0,
+        "lag_ms": 0,
+        "peak_correlation": 0.23633660220273012,
+        "zero_correlation": 0.23633660220273012,
+        "search_limit_ms": 310,
+        "overlap_samples": 95,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 2,
+      "cycle": 46,
+      "speed": "Slow_Speed",
+      "repeat": 1,
+      "path": "Level_Ground/Walking/Slow_Speed/1",
+      "norm": {
+        "lag_ticks_100hz": 18,
+        "lag_ms": 180,
+        "peak_correlation": 0.42038810939285703,
+        "zero_correlation": -0.17791176535904496,
+        "search_limit_ms": 270,
+        "overlap_samples": 85,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 3,
+        "lag_ms": 30,
+        "peak_correlation": 0.20483891471343657,
+        "zero_correlation": 0.17860215780999542,
+        "search_limit_ms": 270,
+        "overlap_samples": 85,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 2,
+      "cycle": 47,
+      "speed": "Slow_Speed",
+      "repeat": 2,
+      "path": "Level_Ground/Walking/Slow_Speed/2",
+      "norm": {
+        "lag_ticks_100hz": 31,
+        "lag_ms": 310,
+        "peak_correlation": 0.7025275754551269,
+        "zero_correlation": 0.12113682464129913,
+        "search_limit_ms": 310,
+        "overlap_samples": 93,
+        "at_search_boundary": true
+      },
+      "derivative": {
+        "lag_ticks_100hz": 2,
+        "lag_ms": 20,
+        "peak_correlation": 0.21756829342449363,
+        "zero_correlation": 0.2081321519327403,
+        "search_limit_ms": 310,
+        "overlap_samples": 93,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 2,
+      "cycle": 48,
+      "speed": "Fast_Speed",
+      "repeat": 0,
+      "path": "Level_Ground/Walking/Fast_Speed/0",
+      "norm": {
+        "lag_ticks_100hz": 13,
+        "lag_ms": 130,
+        "peak_correlation": 0.2440838533051299,
+        "zero_correlation": -0.41412570455033,
+        "search_limit_ms": 210,
+        "overlap_samples": 67,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 4,
+        "lag_ms": 40,
+        "peak_correlation": 0.18118169179758076,
+        "zero_correlation": 0.10648053444017089,
+        "search_limit_ms": 210,
+        "overlap_samples": 67,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 2,
+      "cycle": 49,
+      "speed": "Fast_Speed",
+      "repeat": 1,
+      "path": "Level_Ground/Walking/Fast_Speed/1",
+      "norm": {
+        "lag_ticks_100hz": 13,
+        "lag_ms": 130,
+        "peak_correlation": 0.296278372999116,
+        "zero_correlation": -0.520273596130563,
+        "search_limit_ms": 210,
+        "overlap_samples": 67,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 11,
+        "lag_ms": 110,
+        "peak_correlation": 0.25002981605536967,
+        "zero_correlation": 0.04103640717735318,
+        "search_limit_ms": 210,
+        "overlap_samples": 67,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 2,
+      "cycle": 50,
+      "speed": "Fast_Speed",
+      "repeat": 2,
+      "path": "Level_Ground/Walking/Fast_Speed/2",
+      "norm": {
+        "lag_ticks_100hz": 14,
+        "lag_ms": 140,
+        "peak_correlation": 0.36849321636416776,
+        "zero_correlation": -0.40635169307491464,
+        "search_limit_ms": 220,
+        "overlap_samples": 70,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 12,
+        "lag_ms": 120,
+        "peak_correlation": 0.3920759052592076,
+        "zero_correlation": 0.12566769517129572,
+        "search_limit_ms": 220,
+        "overlap_samples": 70,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 3,
+      "cycle": 87,
+      "speed": "Self_Selected_Speed",
+      "repeat": 0,
+      "path": "Level_Ground/Walking/Self_Selected_Speed/0",
+      "norm": {
+        "lag_ticks_100hz": 17,
+        "lag_ms": 170,
+        "peak_correlation": 0.960319341473061,
+        "zero_correlation": 0.28586398307660915,
+        "search_limit_ms": 220,
+        "overlap_samples": 69,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 17,
+        "lag_ms": 170,
+        "peak_correlation": 0.7477758367655385,
+        "zero_correlation": -0.1628031875108968,
+        "search_limit_ms": 220,
+        "overlap_samples": 69,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 3,
+      "cycle": 88,
+      "speed": "Self_Selected_Speed",
+      "repeat": 1,
+      "path": "Level_Ground/Walking/Self_Selected_Speed/1",
+      "norm": {
+        "lag_ticks_100hz": 14,
+        "lag_ms": 140,
+        "peak_correlation": 0.976300069127606,
+        "zero_correlation": 0.08436095926674557,
+        "search_limit_ms": 230,
+        "overlap_samples": 73,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 13,
+        "lag_ms": 130,
+        "peak_correlation": 0.8436583440314653,
+        "zero_correlation": -0.32113452790737906,
+        "search_limit_ms": 230,
+        "overlap_samples": 73,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 3,
+      "cycle": 89,
+      "speed": "Self_Selected_Speed",
+      "repeat": 2,
+      "path": "Level_Ground/Walking/Self_Selected_Speed/2",
+      "norm": {
+        "lag_ticks_100hz": 19,
+        "lag_ms": 190,
+        "peak_correlation": 0.9657399298732332,
+        "zero_correlation": 0.32895890946694695,
+        "search_limit_ms": 220,
+        "overlap_samples": 70,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 19,
+        "lag_ms": 190,
+        "peak_correlation": 0.7554697396176324,
+        "zero_correlation": -0.13885850572556824,
+        "search_limit_ms": 220,
+        "overlap_samples": 70,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 3,
+      "cycle": 90,
+      "speed": "Slow_Speed",
+      "repeat": 0,
+      "path": "Level_Ground/Walking/Slow_Speed/0",
+      "norm": {
+        "lag_ticks_100hz": -26,
+        "lag_ms": -260,
+        "peak_correlation": 0.4320709872312597,
+        "zero_correlation": -0.46335913517632654,
+        "search_limit_ms": 290,
+        "overlap_samples": 88,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": -24,
+        "lag_ms": -240,
+        "peak_correlation": 0.5669450749606875,
+        "zero_correlation": 0.12736173030111023,
+        "search_limit_ms": 290,
+        "overlap_samples": 88,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 3,
+      "cycle": 91,
+      "speed": "Slow_Speed",
+      "repeat": 1,
+      "path": "Level_Ground/Walking/Slow_Speed/1",
+      "norm": {
+        "lag_ticks_100hz": -21,
+        "lag_ms": -210,
+        "peak_correlation": 0.2185438545484897,
+        "zero_correlation": -0.6201398985261795,
+        "search_limit_ms": 270,
+        "overlap_samples": 84,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": -16,
+        "lag_ms": -160,
+        "peak_correlation": 0.434396053215572,
+        "zero_correlation": -0.1525378515017463,
+        "search_limit_ms": 270,
+        "overlap_samples": 84,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 3,
+      "cycle": 92,
+      "speed": "Slow_Speed",
+      "repeat": 2,
+      "path": "Level_Ground/Walking/Slow_Speed/2",
+      "norm": {
+        "lag_ticks_100hz": -30,
+        "lag_ms": -300,
+        "peak_correlation": 0.45698702791215134,
+        "zero_correlation": -0.5640729582793569,
+        "search_limit_ms": 300,
+        "overlap_samples": 93,
+        "at_search_boundary": true
+      },
+      "derivative": {
+        "lag_ticks_100hz": -27,
+        "lag_ms": -270,
+        "peak_correlation": 0.41058810054644396,
+        "zero_correlation": -0.031146057423299966,
+        "search_limit_ms": 300,
+        "overlap_samples": 93,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 3,
+      "cycle": 93,
+      "speed": "Fast_Speed",
+      "repeat": 0,
+      "path": "Level_Ground/Walking/Fast_Speed/0",
+      "norm": {
+        "lag_ticks_100hz": 19,
+        "lag_ms": 190,
+        "peak_correlation": 0.31141811483269144,
+        "zero_correlation": -0.6044785303917042,
+        "search_limit_ms": 190,
+        "overlap_samples": 60,
+        "at_search_boundary": true
+      },
+      "derivative": {
+        "lag_ticks_100hz": -19,
+        "lag_ms": -190,
+        "peak_correlation": 0.5190688199801006,
+        "zero_correlation": 0.20735457736790677,
+        "search_limit_ms": 190,
+        "overlap_samples": 60,
+        "at_search_boundary": true
+      }
+    },
+    {
+      "subject": 3,
+      "cycle": 94,
+      "speed": "Fast_Speed",
+      "repeat": 1,
+      "path": "Level_Ground/Walking/Fast_Speed/1",
+      "norm": {
+        "lag_ticks_100hz": -21,
+        "lag_ms": -210,
+        "peak_correlation": 0.942261789555135,
+        "zero_correlation": -0.046778387353279695,
+        "search_limit_ms": 210,
+        "overlap_samples": 64,
+        "at_search_boundary": true
+      },
+      "derivative": {
+        "lag_ticks_100hz": -21,
+        "lag_ms": -210,
+        "peak_correlation": 0.6717913078065071,
+        "zero_correlation": -0.19193060563290032,
+        "search_limit_ms": 210,
+        "overlap_samples": 64,
+        "at_search_boundary": true
+      }
+    },
+    {
+      "subject": 3,
+      "cycle": 95,
+      "speed": "Fast_Speed",
+      "repeat": 2,
+      "path": "Level_Ground/Walking/Fast_Speed/2",
+      "norm": {
+        "lag_ticks_100hz": -20,
+        "lag_ms": -200,
+        "peak_correlation": 0.8751915842838811,
+        "zero_correlation": 0.01907321470353176,
+        "search_limit_ms": 200,
+        "overlap_samples": 61,
+        "at_search_boundary": true
+      },
+      "derivative": {
+        "lag_ticks_100hz": -20,
+        "lag_ms": -200,
+        "peak_correlation": 0.4929703681401307,
+        "zero_correlation": -0.10432986389958408,
+        "search_limit_ms": 200,
+        "overlap_samples": 61,
+        "at_search_boundary": true
+      }
+    },
+    {
+      "subject": 4,
+      "cycle": 132,
+      "speed": "Self_Selected_Speed",
+      "repeat": 0,
+      "path": "Level_Ground/Walking/Self_Selected_Speed/0",
+      "norm": {
+        "lag_ticks_100hz": 13,
+        "lag_ms": 130,
+        "peak_correlation": 0.9149563932705758,
+        "zero_correlation": 0.017737140431712605,
+        "search_limit_ms": 230,
+        "overlap_samples": 69,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 13,
+        "lag_ms": 130,
+        "peak_correlation": 0.6945513373106776,
+        "zero_correlation": -0.08229940738491609,
+        "search_limit_ms": 230,
+        "overlap_samples": 69,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 4,
+      "cycle": 133,
+      "speed": "Self_Selected_Speed",
+      "repeat": 1,
+      "path": "Level_Ground/Walking/Self_Selected_Speed/1",
+      "norm": {
+        "lag_ticks_100hz": 16,
+        "lag_ms": 160,
+        "peak_correlation": 0.9708752487426647,
+        "zero_correlation": 0.08891938381880099,
+        "search_limit_ms": 220,
+        "overlap_samples": 66,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 15,
+        "lag_ms": 150,
+        "peak_correlation": 0.825126001006363,
+        "zero_correlation": -0.004864557494675052,
+        "search_limit_ms": 220,
+        "overlap_samples": 66,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 4,
+      "cycle": 134,
+      "speed": "Self_Selected_Speed",
+      "repeat": 2,
+      "path": "Level_Ground/Walking/Self_Selected_Speed/2",
+      "norm": {
+        "lag_ticks_100hz": 19,
+        "lag_ms": 190,
+        "peak_correlation": 0.88918970768681,
+        "zero_correlation": 0.24078022909867947,
+        "search_limit_ms": 210,
+        "overlap_samples": 65,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 19,
+        "lag_ms": 190,
+        "peak_correlation": 0.4877399072942648,
+        "zero_correlation": 0.015124734404261235,
+        "search_limit_ms": 210,
+        "overlap_samples": 65,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 4,
+      "cycle": 135,
+      "speed": "Slow_Speed",
+      "repeat": 0,
+      "path": "Level_Ground/Walking/Slow_Speed/0",
+      "norm": {
+        "lag_ticks_100hz": 19,
+        "lag_ms": 190,
+        "peak_correlation": 0.8518523275267668,
+        "zero_correlation": 0.18022043413700778,
+        "search_limit_ms": 230,
+        "overlap_samples": 73,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 14,
+        "lag_ms": 140,
+        "peak_correlation": 0.4891135230092029,
+        "zero_correlation": -0.05652630275274348,
+        "search_limit_ms": 230,
+        "overlap_samples": 73,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 4,
+      "cycle": 136,
+      "speed": "Slow_Speed",
+      "repeat": 1,
+      "path": "Level_Ground/Walking/Slow_Speed/1",
+      "norm": {
+        "lag_ticks_100hz": 15,
+        "lag_ms": 150,
+        "peak_correlation": 0.9354518875316236,
+        "zero_correlation": 0.1916168310838618,
+        "search_limit_ms": 240,
+        "overlap_samples": 72,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 13,
+        "lag_ms": 130,
+        "peak_correlation": 0.6147822916754585,
+        "zero_correlation": -0.05114393840686152,
+        "search_limit_ms": 240,
+        "overlap_samples": 72,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 4,
+      "cycle": 137,
+      "speed": "Slow_Speed",
+      "repeat": 2,
+      "path": "Level_Ground/Walking/Slow_Speed/2",
+      "norm": {
+        "lag_ticks_100hz": 16,
+        "lag_ms": 160,
+        "peak_correlation": 0.9239899521167527,
+        "zero_correlation": 0.047583978210214754,
+        "search_limit_ms": 220,
+        "overlap_samples": 70,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 14,
+        "lag_ms": 140,
+        "peak_correlation": 0.7003107832267216,
+        "zero_correlation": -0.008680425775102548,
+        "search_limit_ms": 220,
+        "overlap_samples": 70,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 4,
+      "cycle": 138,
+      "speed": "Fast_Speed",
+      "repeat": 0,
+      "path": "Level_Ground/Walking/Fast_Speed/0",
+      "norm": {
+        "lag_ticks_100hz": 10,
+        "lag_ms": 100,
+        "peak_correlation": 0.9342466355551551,
+        "zero_correlation": -0.09727595321928374,
+        "search_limit_ms": 180,
+        "overlap_samples": 57,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 10,
+        "lag_ms": 100,
+        "peak_correlation": 0.867819787985935,
+        "zero_correlation": -0.3182215577813687,
+        "search_limit_ms": 180,
+        "overlap_samples": 57,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 4,
+      "cycle": 139,
+      "speed": "Fast_Speed",
+      "repeat": 1,
+      "path": "Level_Ground/Walking/Fast_Speed/1",
+      "norm": {
+        "lag_ticks_100hz": 15,
+        "lag_ms": 150,
+        "peak_correlation": 0.8779064008684994,
+        "zero_correlation": -0.27838471410013643,
+        "search_limit_ms": 180,
+        "overlap_samples": 55,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 14,
+        "lag_ms": 140,
+        "peak_correlation": 0.8495228661362262,
+        "zero_correlation": -0.13319682523943938,
+        "search_limit_ms": 180,
+        "overlap_samples": 55,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 4,
+      "cycle": 140,
+      "speed": "Fast_Speed",
+      "repeat": 2,
+      "path": "Level_Ground/Walking/Fast_Speed/2",
+      "norm": {
+        "lag_ticks_100hz": 16,
+        "lag_ms": 160,
+        "peak_correlation": 0.9201852067639124,
+        "zero_correlation": 0.08972160797137707,
+        "search_limit_ms": 190,
+        "overlap_samples": 59,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 15,
+        "lag_ms": 150,
+        "peak_correlation": 0.8137215496848375,
+        "zero_correlation": -0.03694911921570032,
+        "search_limit_ms": 190,
+        "overlap_samples": 59,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 5,
+      "cycle": 174,
+      "speed": "Self_Selected_Speed",
+      "repeat": 0,
+      "path": "Level_Ground/Walking/Self_Selected_Speed/0",
+      "norm": {
+        "lag_ticks_100hz": 26,
+        "lag_ms": 260,
+        "peak_correlation": 0.9749678763490724,
+        "zero_correlation": 0.6843919443378219,
+        "search_limit_ms": 290,
+        "overlap_samples": 88,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 26,
+        "lag_ms": 260,
+        "peak_correlation": 0.8717824419627102,
+        "zero_correlation": 0.35841369639497894,
+        "search_limit_ms": 290,
+        "overlap_samples": 88,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 5,
+      "cycle": 175,
+      "speed": "Self_Selected_Speed",
+      "repeat": 1,
+      "path": "Level_Ground/Walking/Self_Selected_Speed/1",
+      "norm": {
+        "lag_ticks_100hz": 26,
+        "lag_ms": 260,
+        "peak_correlation": 0.9719553340646292,
+        "zero_correlation": 0.5676441859148704,
+        "search_limit_ms": 290,
+        "overlap_samples": 90,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 25,
+        "lag_ms": 250,
+        "peak_correlation": 0.9049193868829855,
+        "zero_correlation": 0.1718350262072234,
+        "search_limit_ms": 290,
+        "overlap_samples": 90,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 5,
+      "cycle": 176,
+      "speed": "Self_Selected_Speed",
+      "repeat": 2,
+      "path": "Level_Ground/Walking/Self_Selected_Speed/2",
+      "norm": {
+        "lag_ticks_100hz": -22,
+        "lag_ms": -220,
+        "peak_correlation": 0.14956965647070675,
+        "zero_correlation": -0.49207105245091143,
+        "search_limit_ms": 240,
+        "overlap_samples": 74,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": -20,
+        "lag_ms": -200,
+        "peak_correlation": 0.43306200702348985,
+        "zero_correlation": -0.11633274220100566,
+        "search_limit_ms": 240,
+        "overlap_samples": 74,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 5,
+      "cycle": 177,
+      "speed": "Slow_Speed",
+      "repeat": 0,
+      "path": "Level_Ground/Walking/Slow_Speed/0",
+      "norm": {
+        "lag_ticks_100hz": 28,
+        "lag_ms": 280,
+        "peak_correlation": -0.06577339662367825,
+        "zero_correlation": -0.5569581338885575,
+        "search_limit_ms": 280,
+        "overlap_samples": 88,
+        "at_search_boundary": true
+      },
+      "derivative": {
+        "lag_ticks_100hz": -26,
+        "lag_ms": -260,
+        "peak_correlation": 0.28551959171350916,
+        "zero_correlation": 0.06700028939183894,
+        "search_limit_ms": 280,
+        "overlap_samples": 88,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 5,
+      "cycle": 178,
+      "speed": "Slow_Speed",
+      "repeat": 1,
+      "path": "Level_Ground/Walking/Slow_Speed/1",
+      "norm": {
+        "lag_ticks_100hz": 31,
+        "lag_ms": 310,
+        "peak_correlation": 0.045056456728423636,
+        "zero_correlation": -0.5048194468147315,
+        "search_limit_ms": 310,
+        "overlap_samples": 97,
+        "at_search_boundary": true
+      },
+      "derivative": {
+        "lag_ticks_100hz": -12,
+        "lag_ms": -120,
+        "peak_correlation": 0.1873276850643382,
+        "zero_correlation": 0.0587339818278828,
+        "search_limit_ms": 310,
+        "overlap_samples": 97,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 5,
+      "cycle": 179,
+      "speed": "Slow_Speed",
+      "repeat": 2,
+      "path": "Level_Ground/Walking/Slow_Speed/2",
+      "norm": {
+        "lag_ticks_100hz": 32,
+        "lag_ms": 320,
+        "peak_correlation": -0.14171956159039437,
+        "zero_correlation": -0.3725747009449168,
+        "search_limit_ms": 320,
+        "overlap_samples": 98,
+        "at_search_boundary": true
+      },
+      "derivative": {
+        "lag_ticks_100hz": -15,
+        "lag_ms": -150,
+        "peak_correlation": 0.2676490985502797,
+        "zero_correlation": 0.0229777560258582,
+        "search_limit_ms": 320,
+        "overlap_samples": 98,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 5,
+      "cycle": 180,
+      "speed": "Fast_Speed",
+      "repeat": 0,
+      "path": "Level_Ground/Walking/Fast_Speed/0",
+      "norm": {
+        "lag_ticks_100hz": -21,
+        "lag_ms": -210,
+        "peak_correlation": 0.5598932311359286,
+        "zero_correlation": 0.18785678843801662,
+        "search_limit_ms": 210,
+        "overlap_samples": 63,
+        "at_search_boundary": true
+      },
+      "derivative": {
+        "lag_ticks_100hz": 2,
+        "lag_ms": 20,
+        "peak_correlation": 0.520619408024064,
+        "zero_correlation": 0.35570297005162654,
+        "search_limit_ms": 210,
+        "overlap_samples": 63,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 5,
+      "cycle": 181,
+      "speed": "Fast_Speed",
+      "repeat": 1,
+      "path": "Level_Ground/Walking/Fast_Speed/1",
+      "norm": {
+        "lag_ticks_100hz": -1,
+        "lag_ms": -10,
+        "peak_correlation": 0.2126554487618711,
+        "zero_correlation": 0.2096630975097284,
+        "search_limit_ms": 200,
+        "overlap_samples": 60,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": -1,
+        "lag_ms": -10,
+        "peak_correlation": 0.5072808660811448,
+        "zero_correlation": 0.49115739525059976,
+        "search_limit_ms": 200,
+        "overlap_samples": 60,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 5,
+      "cycle": 182,
+      "speed": "Fast_Speed",
+      "repeat": 2,
+      "path": "Level_Ground/Walking/Fast_Speed/2",
+      "norm": {
+        "lag_ticks_100hz": -21,
+        "lag_ms": -210,
+        "peak_correlation": 0.6224681997874512,
+        "zero_correlation": 0.019267785113036593,
+        "search_limit_ms": 210,
+        "overlap_samples": 64,
+        "at_search_boundary": true
+      },
+      "derivative": {
+        "lag_ticks_100hz": 2,
+        "lag_ms": 20,
+        "peak_correlation": 0.5154279622076697,
+        "zero_correlation": 0.43965810838221125,
+        "search_limit_ms": 210,
+        "overlap_samples": 64,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 6,
+      "cycle": 219,
+      "speed": "Self_Selected_Speed",
+      "repeat": 0,
+      "path": "Level_Ground/Walking/Self_Selected_Speed/0",
+      "norm": {
+        "lag_ticks_100hz": -20,
+        "lag_ms": -200,
+        "peak_correlation": 0.45318807420685286,
+        "zero_correlation": 0.42727674650581926,
+        "search_limit_ms": 200,
+        "overlap_samples": 64,
+        "at_search_boundary": true
+      },
+      "derivative": {
+        "lag_ticks_100hz": 1,
+        "lag_ms": 10,
+        "peak_correlation": 0.7207722874994799,
+        "zero_correlation": 0.7104307506082992,
+        "search_limit_ms": 200,
+        "overlap_samples": 64,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 6,
+      "cycle": 220,
+      "speed": "Self_Selected_Speed",
+      "repeat": 1,
+      "path": "Level_Ground/Walking/Self_Selected_Speed/1",
+      "norm": {
+        "lag_ticks_100hz": -2,
+        "lag_ms": -20,
+        "peak_correlation": 0.3581700647527335,
+        "zero_correlation": 0.29007558865009186,
+        "search_limit_ms": 210,
+        "overlap_samples": 65,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": -3,
+        "lag_ms": -30,
+        "peak_correlation": 0.5830160452759007,
+        "zero_correlation": 0.3710865246117687,
+        "search_limit_ms": 210,
+        "overlap_samples": 65,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 6,
+      "cycle": 221,
+      "speed": "Self_Selected_Speed",
+      "repeat": 2,
+      "path": "Level_Ground/Walking/Self_Selected_Speed/2",
+      "norm": {
+        "lag_ticks_100hz": -21,
+        "lag_ms": -210,
+        "peak_correlation": 0.30150375711405214,
+        "zero_correlation": 0.22750256743064134,
+        "search_limit_ms": 210,
+        "overlap_samples": 65,
+        "at_search_boundary": true
+      },
+      "derivative": {
+        "lag_ticks_100hz": -1,
+        "lag_ms": -10,
+        "peak_correlation": 0.5194115784432389,
+        "zero_correlation": 0.513735408796585,
+        "search_limit_ms": 210,
+        "overlap_samples": 65,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 6,
+      "cycle": 222,
+      "speed": "Slow_Speed",
+      "repeat": 0,
+      "path": "Level_Ground/Walking/Slow_Speed/0",
+      "norm": {
+        "lag_ticks_100hz": -30,
+        "lag_ms": -300,
+        "peak_correlation": -0.1115770261287207,
+        "zero_correlation": -0.44910872880888486,
+        "search_limit_ms": 300,
+        "overlap_samples": 91,
+        "at_search_boundary": true
+      },
+      "derivative": {
+        "lag_ticks_100hz": 26,
+        "lag_ms": 260,
+        "peak_correlation": 0.15157737421207607,
+        "zero_correlation": 0.089947135820732,
+        "search_limit_ms": 300,
+        "overlap_samples": 91,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 6,
+      "cycle": 223,
+      "speed": "Slow_Speed",
+      "repeat": 1,
+      "path": "Level_Ground/Walking/Slow_Speed/1",
+      "norm": {
+        "lag_ticks_100hz": -26,
+        "lag_ms": -260,
+        "peak_correlation": 0.3882713661385983,
+        "zero_correlation": -0.4915401961783639,
+        "search_limit_ms": 280,
+        "overlap_samples": 84,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": -27,
+        "lag_ms": -270,
+        "peak_correlation": 0.45209518914764,
+        "zero_correlation": -0.0849598586100162,
+        "search_limit_ms": 280,
+        "overlap_samples": 84,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 6,
+      "cycle": 224,
+      "speed": "Slow_Speed",
+      "repeat": 2,
+      "path": "Level_Ground/Walking/Slow_Speed/2",
+      "norm": {
+        "lag_ticks_100hz": -28,
+        "lag_ms": -280,
+        "peak_correlation": 0.27106655261053275,
+        "zero_correlation": -0.6405792032736515,
+        "search_limit_ms": 280,
+        "overlap_samples": 86,
+        "at_search_boundary": true
+      },
+      "derivative": {
+        "lag_ticks_100hz": -28,
+        "lag_ms": -280,
+        "peak_correlation": 0.49437640590142756,
+        "zero_correlation": -0.1590277332583888,
+        "search_limit_ms": 280,
+        "overlap_samples": 86,
+        "at_search_boundary": true
+      }
+    },
+    {
+      "subject": 6,
+      "cycle": 225,
+      "speed": "Fast_Speed",
+      "repeat": 0,
+      "path": "Level_Ground/Walking/Fast_Speed/0",
+      "norm": {
+        "lag_ticks_100hz": -16,
+        "lag_ms": -160,
+        "peak_correlation": 0.8216318477463204,
+        "zero_correlation": -0.3306729608359972,
+        "search_limit_ms": 180,
+        "overlap_samples": 55,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": -17,
+        "lag_ms": -170,
+        "peak_correlation": 0.6297044548371717,
+        "zero_correlation": -0.5218397242645535,
+        "search_limit_ms": 180,
+        "overlap_samples": 55,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 6,
+      "cycle": 226,
+      "speed": "Fast_Speed",
+      "repeat": 1,
+      "path": "Level_Ground/Walking/Fast_Speed/1",
+      "norm": {
+        "lag_ticks_100hz": -12,
+        "lag_ms": -120,
+        "peak_correlation": 0.9388512227024284,
+        "zero_correlation": 0.08489376543801648,
+        "search_limit_ms": 170,
+        "overlap_samples": 53,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": -11,
+        "lag_ms": -110,
+        "peak_correlation": 0.7347717651949157,
+        "zero_correlation": -0.3986752667751931,
+        "search_limit_ms": 170,
+        "overlap_samples": 53,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 6,
+      "cycle": 227,
+      "speed": "Fast_Speed",
+      "repeat": 2,
+      "path": "Level_Ground/Walking/Fast_Speed/2",
+      "norm": {
+        "lag_ticks_100hz": -17,
+        "lag_ms": -170,
+        "peak_correlation": 0.7827163576376274,
+        "zero_correlation": -0.21552201740855592,
+        "search_limit_ms": 180,
+        "overlap_samples": 57,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 8,
+        "lag_ms": 80,
+        "peak_correlation": 0.5133778779872558,
+        "zero_correlation": -0.4080421071064672,
+        "search_limit_ms": 180,
+        "overlap_samples": 57,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 7,
+      "cycle": 264,
+      "speed": "Self_Selected_Speed",
+      "repeat": 0,
+      "path": "Level_Ground/Walking/Self_Selected_Speed/0",
+      "norm": {
+        "lag_ticks_100hz": 18,
+        "lag_ms": 180,
+        "peak_correlation": 0.19007557855921905,
+        "zero_correlation": -0.3200967517060637,
+        "search_limit_ms": 230,
+        "overlap_samples": 69,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": -5,
+        "lag_ms": -50,
+        "peak_correlation": 0.23272210509149263,
+        "zero_correlation": 0.1159907757526418,
+        "search_limit_ms": 230,
+        "overlap_samples": 69,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 7,
+      "cycle": 265,
+      "speed": "Self_Selected_Speed",
+      "repeat": 1,
+      "path": "Level_Ground/Walking/Self_Selected_Speed/1",
+      "norm": {
+        "lag_ticks_100hz": 8,
+        "lag_ms": 80,
+        "peak_correlation": -0.15104949407856277,
+        "zero_correlation": -0.26792739990303616,
+        "search_limit_ms": 220,
+        "overlap_samples": 66,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": -3,
+        "lag_ms": -30,
+        "peak_correlation": 0.2624030695941918,
+        "zero_correlation": 0.1657335414180873,
+        "search_limit_ms": 220,
+        "overlap_samples": 66,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 7,
+      "cycle": 266,
+      "speed": "Self_Selected_Speed",
+      "repeat": 2,
+      "path": "Level_Ground/Walking/Self_Selected_Speed/2",
+      "norm": {
+        "lag_ticks_100hz": 9,
+        "lag_ms": 90,
+        "peak_correlation": 0.3214222107052084,
+        "zero_correlation": -0.24903411340441048,
+        "search_limit_ms": 220,
+        "overlap_samples": 70,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": -5,
+        "lag_ms": -50,
+        "peak_correlation": 0.20792338627438584,
+        "zero_correlation": 0.10847054694096446,
+        "search_limit_ms": 220,
+        "overlap_samples": 70,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 7,
+      "cycle": 267,
+      "speed": "Slow_Speed",
+      "repeat": 0,
+      "path": "Level_Ground/Walking/Slow_Speed/0",
+      "norm": {
+        "lag_ticks_100hz": -24,
+        "lag_ms": -240,
+        "peak_correlation": 0.1814941405594088,
+        "zero_correlation": -0.6580806103032132,
+        "search_limit_ms": 260,
+        "overlap_samples": 81,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": -24,
+        "lag_ms": -240,
+        "peak_correlation": 0.4881201716303248,
+        "zero_correlation": -0.16443324309960738,
+        "search_limit_ms": 260,
+        "overlap_samples": 81,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 7,
+      "cycle": 268,
+      "speed": "Slow_Speed",
+      "repeat": 1,
+      "path": "Level_Ground/Walking/Slow_Speed/1",
+      "norm": {
+        "lag_ticks_100hz": -25,
+        "lag_ms": -250,
+        "peak_correlation": 0.3804973537373261,
+        "zero_correlation": -0.577774026868027,
+        "search_limit_ms": 250,
+        "overlap_samples": 79,
+        "at_search_boundary": true
+      },
+      "derivative": {
+        "lag_ticks_100hz": -24,
+        "lag_ms": -240,
+        "peak_correlation": 0.7163801405522937,
+        "zero_correlation": -0.0638404371644169,
+        "search_limit_ms": 250,
+        "overlap_samples": 79,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 7,
+      "cycle": 269,
+      "speed": "Slow_Speed",
+      "repeat": 2,
+      "path": "Level_Ground/Walking/Slow_Speed/2",
+      "norm": {
+        "lag_ticks_100hz": 27,
+        "lag_ms": 270,
+        "peak_correlation": -0.15594610347167812,
+        "zero_correlation": -0.4908523410203256,
+        "search_limit_ms": 270,
+        "overlap_samples": 85,
+        "at_search_boundary": true
+      },
+      "derivative": {
+        "lag_ticks_100hz": 6,
+        "lag_ms": 60,
+        "peak_correlation": 0.18682643346662042,
+        "zero_correlation": -0.13363018001270166,
+        "search_limit_ms": 270,
+        "overlap_samples": 85,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 7,
+      "cycle": 270,
+      "speed": "Fast_Speed",
+      "repeat": 0,
+      "path": "Level_Ground/Walking/Fast_Speed/0",
+      "norm": {
+        "lag_ticks_100hz": -6,
+        "lag_ms": -60,
+        "peak_correlation": 0.42806693275733065,
+        "zero_correlation": 0.11493658296364935,
+        "search_limit_ms": 200,
+        "overlap_samples": 63,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": -5,
+        "lag_ms": -50,
+        "peak_correlation": 0.6317122187743636,
+        "zero_correlation": 0.008449470360239757,
+        "search_limit_ms": 200,
+        "overlap_samples": 63,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 7,
+      "cycle": 271,
+      "speed": "Fast_Speed",
+      "repeat": 1,
+      "path": "Level_Ground/Walking/Fast_Speed/1",
+      "norm": {
+        "lag_ticks_100hz": 1,
+        "lag_ms": 10,
+        "peak_correlation": 0.9506031695516063,
+        "zero_correlation": 0.9415669931440076,
+        "search_limit_ms": 200,
+        "overlap_samples": 62,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 1,
+        "lag_ms": 10,
+        "peak_correlation": 0.8316915515113666,
+        "zero_correlation": 0.7973777432109915,
+        "search_limit_ms": 200,
+        "overlap_samples": 62,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 7,
+      "cycle": 272,
+      "speed": "Fast_Speed",
+      "repeat": 2,
+      "path": "Level_Ground/Walking/Fast_Speed/2",
+      "norm": {
+        "lag_ticks_100hz": 21,
+        "lag_ms": 210,
+        "peak_correlation": 0.12306673775760454,
+        "zero_correlation": -0.3754155411926983,
+        "search_limit_ms": 210,
+        "overlap_samples": 63,
+        "at_search_boundary": true
+      },
+      "derivative": {
+        "lag_ticks_100hz": -13,
+        "lag_ms": -130,
+        "peak_correlation": 0.15180946222592276,
+        "zero_correlation": 0.10354442023984778,
+        "search_limit_ms": 210,
+        "overlap_samples": 63,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 8,
+      "cycle": 309,
+      "speed": "Self_Selected_Speed",
+      "repeat": 0,
+      "path": "Level_Ground/Walking/Self_Selected_Speed/0",
+      "norm": {
+        "lag_ticks_100hz": 15,
+        "lag_ms": 150,
+        "peak_correlation": 0.9313131626777659,
+        "zero_correlation": 0.12939755591743962,
+        "search_limit_ms": 270,
+        "overlap_samples": 85,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 14,
+        "lag_ms": 140,
+        "peak_correlation": 0.8144548561985969,
+        "zero_correlation": -0.5265448412757406,
+        "search_limit_ms": 270,
+        "overlap_samples": 85,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 8,
+      "cycle": 310,
+      "speed": "Self_Selected_Speed",
+      "repeat": 1,
+      "path": "Level_Ground/Walking/Self_Selected_Speed/1",
+      "norm": {
+        "lag_ticks_100hz": 14,
+        "lag_ms": 140,
+        "peak_correlation": 0.9783985518479505,
+        "zero_correlation": -0.02270168782306773,
+        "search_limit_ms": 260,
+        "overlap_samples": 78,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 14,
+        "lag_ms": 140,
+        "peak_correlation": 0.9007640901750417,
+        "zero_correlation": -0.6764905159823755,
+        "search_limit_ms": 260,
+        "overlap_samples": 78,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 8,
+      "cycle": 311,
+      "speed": "Self_Selected_Speed",
+      "repeat": 2,
+      "path": "Level_Ground/Walking/Self_Selected_Speed/2",
+      "norm": {
+        "lag_ticks_100hz": 15,
+        "lag_ms": 150,
+        "peak_correlation": 0.9544288482597816,
+        "zero_correlation": -0.36105780334170456,
+        "search_limit_ms": 250,
+        "overlap_samples": 77,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 14,
+        "lag_ms": 140,
+        "peak_correlation": 0.850034806144083,
+        "zero_correlation": -0.4574114965641845,
+        "search_limit_ms": 250,
+        "overlap_samples": 77,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 8,
+      "cycle": 312,
+      "speed": "Slow_Speed",
+      "repeat": 0,
+      "path": "Level_Ground/Walking/Slow_Speed/0",
+      "norm": {
+        "lag_ticks_100hz": 15,
+        "lag_ms": 150,
+        "peak_correlation": 0.9605212984040631,
+        "zero_correlation": 0.18705552195401523,
+        "search_limit_ms": 310,
+        "overlap_samples": 94,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 14,
+        "lag_ms": 140,
+        "peak_correlation": 0.8901928831510206,
+        "zero_correlation": -0.42991399430612426,
+        "search_limit_ms": 310,
+        "overlap_samples": 94,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 8,
+      "cycle": 313,
+      "speed": "Slow_Speed",
+      "repeat": 1,
+      "path": "Level_Ground/Walking/Slow_Speed/1",
+      "norm": {
+        "lag_ticks_100hz": 15,
+        "lag_ms": 150,
+        "peak_correlation": 0.9486374697017519,
+        "zero_correlation": 0.030146272224140052,
+        "search_limit_ms": 320,
+        "overlap_samples": 98,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 14,
+        "lag_ms": 140,
+        "peak_correlation": 0.887605680165771,
+        "zero_correlation": -0.5804789768854921,
+        "search_limit_ms": 320,
+        "overlap_samples": 98,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 8,
+      "cycle": 314,
+      "speed": "Slow_Speed",
+      "repeat": 2,
+      "path": "Level_Ground/Walking/Slow_Speed/2",
+      "norm": {
+        "lag_ticks_100hz": 14,
+        "lag_ms": 140,
+        "peak_correlation": 0.9620542762687844,
+        "zero_correlation": 0.22409907704655088,
+        "search_limit_ms": 350,
+        "overlap_samples": 106,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 14,
+        "lag_ms": 140,
+        "peak_correlation": 0.8307840643319765,
+        "zero_correlation": -0.3452582659952403,
+        "search_limit_ms": 350,
+        "overlap_samples": 106,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 8,
+      "cycle": 315,
+      "speed": "Fast_Speed",
+      "repeat": 0,
+      "path": "Level_Ground/Walking/Fast_Speed/0",
+      "norm": {
+        "lag_ticks_100hz": 18,
+        "lag_ms": 180,
+        "peak_correlation": 0.9630886054821043,
+        "zero_correlation": 0.05792425018930628,
+        "search_limit_ms": 240,
+        "overlap_samples": 72,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 18,
+        "lag_ms": 180,
+        "peak_correlation": 0.7936968660698956,
+        "zero_correlation": -0.31755867893269707,
+        "search_limit_ms": 240,
+        "overlap_samples": 72,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 8,
+      "cycle": 316,
+      "speed": "Fast_Speed",
+      "repeat": 1,
+      "path": "Level_Ground/Walking/Fast_Speed/1",
+      "norm": {
+        "lag_ticks_100hz": 16,
+        "lag_ms": 160,
+        "peak_correlation": 0.9572355988048374,
+        "zero_correlation": -0.18698822266839707,
+        "search_limit_ms": 240,
+        "overlap_samples": 72,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 15,
+        "lag_ms": 150,
+        "peak_correlation": 0.8511463889254235,
+        "zero_correlation": -0.47109522507633206,
+        "search_limit_ms": 240,
+        "overlap_samples": 72,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 8,
+      "cycle": 317,
+      "speed": "Fast_Speed",
+      "repeat": 2,
+      "path": "Level_Ground/Walking/Fast_Speed/2",
+      "norm": {
+        "lag_ticks_100hz": 14,
+        "lag_ms": 140,
+        "peak_correlation": 0.9851675849943011,
+        "zero_correlation": -0.14934479204941367,
+        "search_limit_ms": 260,
+        "overlap_samples": 78,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 14,
+        "lag_ms": 140,
+        "peak_correlation": 0.9563336046210863,
+        "zero_correlation": -0.727047770979909,
+        "search_limit_ms": 260,
+        "overlap_samples": 78,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 9,
+      "cycle": 354,
+      "speed": "Self_Selected_Speed",
+      "repeat": 0,
+      "path": "Level_Ground/Walking/Self_Selected_Speed/0",
+      "norm": {
+        "lag_ticks_100hz": 16,
+        "lag_ms": 160,
+        "peak_correlation": 0.9790304818917195,
+        "zero_correlation": -0.1055914324520323,
+        "search_limit_ms": 230,
+        "overlap_samples": 72,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 16,
+        "lag_ms": 160,
+        "peak_correlation": 0.8854103943893717,
+        "zero_correlation": -0.17724376560948601,
+        "search_limit_ms": 230,
+        "overlap_samples": 72,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 9,
+      "cycle": 355,
+      "speed": "Self_Selected_Speed",
+      "repeat": 1,
+      "path": "Level_Ground/Walking/Self_Selected_Speed/1",
+      "norm": {
+        "lag_ticks_100hz": 15,
+        "lag_ms": 150,
+        "peak_correlation": 0.9782717862311922,
+        "zero_correlation": -0.12240685435344885,
+        "search_limit_ms": 220,
+        "overlap_samples": 70,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 15,
+        "lag_ms": 150,
+        "peak_correlation": 0.8472602484700444,
+        "zero_correlation": -0.34412024242420236,
+        "search_limit_ms": 220,
+        "overlap_samples": 70,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 9,
+      "cycle": 356,
+      "speed": "Self_Selected_Speed",
+      "repeat": 2,
+      "path": "Level_Ground/Walking/Self_Selected_Speed/2",
+      "norm": {
+        "lag_ticks_100hz": 17,
+        "lag_ms": 170,
+        "peak_correlation": 0.9740402835045346,
+        "zero_correlation": -0.08728046607127402,
+        "search_limit_ms": 210,
+        "overlap_samples": 67,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 17,
+        "lag_ms": 170,
+        "peak_correlation": 0.854735843848442,
+        "zero_correlation": -0.1813073025689665,
+        "search_limit_ms": 210,
+        "overlap_samples": 67,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 9,
+      "cycle": 357,
+      "speed": "Slow_Speed",
+      "repeat": 0,
+      "path": "Level_Ground/Walking/Slow_Speed/0",
+      "norm": {
+        "lag_ticks_100hz": 17,
+        "lag_ms": 170,
+        "peak_correlation": 0.9535966218518769,
+        "zero_correlation": -0.12135416225441564,
+        "search_limit_ms": 260,
+        "overlap_samples": 82,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 17,
+        "lag_ms": 170,
+        "peak_correlation": 0.8341922193758584,
+        "zero_correlation": -0.16542789161485236,
+        "search_limit_ms": 260,
+        "overlap_samples": 82,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 9,
+      "cycle": 358,
+      "speed": "Slow_Speed",
+      "repeat": 1,
+      "path": "Level_Ground/Walking/Slow_Speed/1",
+      "norm": {
+        "lag_ticks_100hz": 15,
+        "lag_ms": 150,
+        "peak_correlation": 0.9667128654905115,
+        "zero_correlation": -0.11971088513375303,
+        "search_limit_ms": 260,
+        "overlap_samples": 81,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 15,
+        "lag_ms": 150,
+        "peak_correlation": 0.8217288281700855,
+        "zero_correlation": -0.2486958379471034,
+        "search_limit_ms": 260,
+        "overlap_samples": 81,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 9,
+      "cycle": 359,
+      "speed": "Slow_Speed",
+      "repeat": 2,
+      "path": "Level_Ground/Walking/Slow_Speed/2",
+      "norm": {
+        "lag_ticks_100hz": 18,
+        "lag_ms": 180,
+        "peak_correlation": 0.9694267387161648,
+        "zero_correlation": -0.15472410694420363,
+        "search_limit_ms": 260,
+        "overlap_samples": 81,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 18,
+        "lag_ms": 180,
+        "peak_correlation": 0.8433633027308722,
+        "zero_correlation": -0.2669477800518077,
+        "search_limit_ms": 260,
+        "overlap_samples": 81,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 9,
+      "cycle": 360,
+      "speed": "Fast_Speed",
+      "repeat": 0,
+      "path": "Level_Ground/Walking/Fast_Speed/0",
+      "norm": {
+        "lag_ticks_100hz": 15,
+        "lag_ms": 150,
+        "peak_correlation": 0.9497252743214887,
+        "zero_correlation": -0.3311791765953399,
+        "search_limit_ms": 200,
+        "overlap_samples": 62,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 15,
+        "lag_ms": 150,
+        "peak_correlation": 0.7990876292512412,
+        "zero_correlation": -0.3622260157423473,
+        "search_limit_ms": 200,
+        "overlap_samples": 62,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 9,
+      "cycle": 361,
+      "speed": "Fast_Speed",
+      "repeat": 1,
+      "path": "Level_Ground/Walking/Fast_Speed/1",
+      "norm": {
+        "lag_ticks_100hz": 15,
+        "lag_ms": 150,
+        "peak_correlation": 0.9696290560579216,
+        "zero_correlation": -0.25179374275078464,
+        "search_limit_ms": 200,
+        "overlap_samples": 60,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 14,
+        "lag_ms": 140,
+        "peak_correlation": 0.8609486701365027,
+        "zero_correlation": -0.3183731296825313,
+        "search_limit_ms": 200,
+        "overlap_samples": 60,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 9,
+      "cycle": 362,
+      "speed": "Fast_Speed",
+      "repeat": 2,
+      "path": "Level_Ground/Walking/Fast_Speed/2",
+      "norm": {
+        "lag_ticks_100hz": 15,
+        "lag_ms": 150,
+        "peak_correlation": 0.9892512491203622,
+        "zero_correlation": -0.29932132353407037,
+        "search_limit_ms": 190,
+        "overlap_samples": 60,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 15,
+        "lag_ms": 150,
+        "peak_correlation": 0.9191770600913807,
+        "zero_correlation": -0.24170765279994638,
+        "search_limit_ms": 190,
+        "overlap_samples": 60,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 10,
+      "cycle": 399,
+      "speed": "Self_Selected_Speed",
+      "repeat": 0,
+      "path": "Level_Ground/Walking/Self_Selected_Speed/0",
+      "norm": {
+        "lag_ticks_100hz": 14,
+        "lag_ms": 140,
+        "peak_correlation": 0.9559102037859409,
+        "zero_correlation": -0.058928144083101534,
+        "search_limit_ms": 230,
+        "overlap_samples": 69,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 13,
+        "lag_ms": 130,
+        "peak_correlation": 0.8903503835366909,
+        "zero_correlation": -0.34853135968953686,
+        "search_limit_ms": 230,
+        "overlap_samples": 69,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 10,
+      "cycle": 400,
+      "speed": "Self_Selected_Speed",
+      "repeat": 1,
+      "path": "Level_Ground/Walking/Self_Selected_Speed/1",
+      "norm": {
+        "lag_ticks_100hz": 16,
+        "lag_ms": 160,
+        "peak_correlation": 0.961002335146569,
+        "zero_correlation": -0.05719889322225164,
+        "search_limit_ms": 220,
+        "overlap_samples": 68,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 15,
+        "lag_ms": 150,
+        "peak_correlation": 0.8809628686630744,
+        "zero_correlation": -0.22988529946350078,
+        "search_limit_ms": 220,
+        "overlap_samples": 68,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 10,
+      "cycle": 401,
+      "speed": "Self_Selected_Speed",
+      "repeat": 2,
+      "path": "Level_Ground/Walking/Self_Selected_Speed/2",
+      "norm": {
+        "lag_ticks_100hz": 22,
+        "lag_ms": 220,
+        "peak_correlation": 0.014604646104077804,
+        "zero_correlation": -0.42212354814783243,
+        "search_limit_ms": 220,
+        "overlap_samples": 66,
+        "at_search_boundary": true
+      },
+      "derivative": {
+        "lag_ticks_100hz": 8,
+        "lag_ms": 80,
+        "peak_correlation": 0.14237439432075746,
+        "zero_correlation": 0.09080664751210185,
+        "search_limit_ms": 220,
+        "overlap_samples": 66,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 10,
+      "cycle": 402,
+      "speed": "Slow_Speed",
+      "repeat": 0,
+      "path": "Level_Ground/Walking/Slow_Speed/0",
+      "norm": {
+        "lag_ticks_100hz": 40,
+        "lag_ms": 400,
+        "peak_correlation": 0.85704999082617,
+        "zero_correlation": 0.11998774022450714,
+        "search_limit_ms": 400,
+        "overlap_samples": 124,
+        "at_search_boundary": true
+      },
+      "derivative": {
+        "lag_ticks_100hz": 38,
+        "lag_ms": 380,
+        "peak_correlation": 0.3557106529290631,
+        "zero_correlation": -0.006751353686386576,
+        "search_limit_ms": 400,
+        "overlap_samples": 124,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 10,
+      "cycle": 403,
+      "speed": "Slow_Speed",
+      "repeat": 1,
+      "path": "Level_Ground/Walking/Slow_Speed/1",
+      "norm": {
+        "lag_ticks_100hz": -32,
+        "lag_ms": -320,
+        "peak_correlation": 0.16614754184026823,
+        "zero_correlation": -0.5331507525837218,
+        "search_limit_ms": 320,
+        "overlap_samples": 98,
+        "at_search_boundary": true
+      },
+      "derivative": {
+        "lag_ticks_100hz": -32,
+        "lag_ms": -320,
+        "peak_correlation": 0.18832254952992739,
+        "zero_correlation": 0.01347409362750401,
+        "search_limit_ms": 320,
+        "overlap_samples": 98,
+        "at_search_boundary": true
+      }
+    },
+    {
+      "subject": 10,
+      "cycle": 404,
+      "speed": "Slow_Speed",
+      "repeat": 2,
+      "path": "Level_Ground/Walking/Slow_Speed/2",
+      "norm": {
+        "lag_ticks_100hz": -30,
+        "lag_ms": -300,
+        "peak_correlation": 0.34174368002733113,
+        "zero_correlation": -0.4042544909859225,
+        "search_limit_ms": 300,
+        "overlap_samples": 94,
+        "at_search_boundary": true
+      },
+      "derivative": {
+        "lag_ticks_100hz": -30,
+        "lag_ms": -300,
+        "peak_correlation": 0.34294527058615654,
+        "zero_correlation": -0.01300091488454029,
+        "search_limit_ms": 300,
+        "overlap_samples": 94,
+        "at_search_boundary": true
+      }
+    },
+    {
+      "subject": 10,
+      "cycle": 405,
+      "speed": "Fast_Speed",
+      "repeat": 0,
+      "path": "Level_Ground/Walking/Fast_Speed/0",
+      "norm": {
+        "lag_ticks_100hz": 14,
+        "lag_ms": 140,
+        "peak_correlation": 0.9364438943368258,
+        "zero_correlation": -0.11014116526003875,
+        "search_limit_ms": 190,
+        "overlap_samples": 61,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 13,
+        "lag_ms": 130,
+        "peak_correlation": 0.874590995772753,
+        "zero_correlation": -0.3983848739821157,
+        "search_limit_ms": 190,
+        "overlap_samples": 61,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 10,
+      "cycle": 406,
+      "speed": "Fast_Speed",
+      "repeat": 1,
+      "path": "Level_Ground/Walking/Fast_Speed/1",
+      "norm": {
+        "lag_ticks_100hz": 15,
+        "lag_ms": 150,
+        "peak_correlation": 0.9137963652908847,
+        "zero_correlation": -0.1772383989780704,
+        "search_limit_ms": 190,
+        "overlap_samples": 58,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 14,
+        "lag_ms": 140,
+        "peak_correlation": 0.8578068879589047,
+        "zero_correlation": -0.215555458968546,
+        "search_limit_ms": 190,
+        "overlap_samples": 58,
+        "at_search_boundary": false
+      }
+    },
+    {
+      "subject": 10,
+      "cycle": 407,
+      "speed": "Fast_Speed",
+      "repeat": 2,
+      "path": "Level_Ground/Walking/Fast_Speed/2",
+      "norm": {
+        "lag_ticks_100hz": 17,
+        "lag_ms": 170,
+        "peak_correlation": 0.9643922702120191,
+        "zero_correlation": -0.028078069498647752,
+        "search_limit_ms": 180,
+        "overlap_samples": 55,
+        "at_search_boundary": false
+      },
+      "derivative": {
+        "lag_ticks_100hz": 16,
+        "lag_ms": 160,
+        "peak_correlation": 0.9156396487164673,
+        "zero_correlation": -0.19778374955517278,
+        "search_limit_ms": 180,
+        "overlap_samples": 55,
+        "at_search_boundary": false
+      }
+    }
+  ],
+  "within_subject_speed_repeatability": {
+    "observed_mean_pairwise_abs_shift_difference_ms": 92.44444444444444,
+    "permutation_mean_ms": 145.0248222222222,
+    "permutation_95_percent_range_ms": [
+      120.22222222222223,
+      163.55555555555554
+    ],
+    "descriptive_one_sided_permutation_p": 9.999000099990002e-05,
+    "permutations": 10000,
+    "unit": "within participant, shuffle speed labels",
+    "warning": "Post-hoc diagnostic; not a confirmatory synchronization test."
+  },
+  "method_comparison": [
+    {
+      "subject": 1,
+      "norm_median_ms": 120.0,
+      "derivative_median_ms": 120.0,
+      "absolute_median_difference_ms": 0.0
+    },
+    {
+      "subject": 2,
+      "norm_median_ms": 140.0,
+      "derivative_median_ms": 40.0,
+      "absolute_median_difference_ms": 100.0
+    },
+    {
+      "subject": 3,
+      "norm_median_ms": -200.0,
+      "derivative_median_ms": -190.0,
+      "absolute_median_difference_ms": 10.0
+    },
+    {
+      "subject": 4,
+      "norm_median_ms": 160.0,
+      "derivative_median_ms": 140.0,
+      "absolute_median_difference_ms": 20.0
+    },
+    {
+      "subject": 5,
+      "norm_median_ms": 260.0,
+      "derivative_median_ms": -10.0,
+      "absolute_median_difference_ms": 270.0
+    },
+    {
+      "subject": 6,
+      "norm_median_ms": -200.0,
+      "derivative_median_ms": -30.0,
+      "absolute_median_difference_ms": 170.0
+    },
+    {
+      "subject": 7,
+      "norm_median_ms": 80.0,
+      "derivative_median_ms": -50.0,
+      "absolute_median_difference_ms": 130.0
+    },
+    {
+      "subject": 8,
+      "norm_median_ms": 150.0,
+      "derivative_median_ms": 140.0,
+      "absolute_median_difference_ms": 10.0
+    },
+    {
+      "subject": 9,
+      "norm_median_ms": 150.0,
+      "derivative_median_ms": 150.0,
+      "absolute_median_difference_ms": 0.0
+    },
+    {
+      "subject": 10,
+      "norm_median_ms": 150.0,
+      "derivative_median_ms": 130.0,
+      "absolute_median_difference_ms": 20.0
+    }
+  ],
+  "norm_boundary_cycle_count": 24,
+  "derivative_boundary_cycle_count": 7,
+  "fixed_within_person_search_range_sensitivity": {
+    "person_search_limit_ms": {
+      "1": 220,
+      "2": 210,
+      "3": 190,
+      "4": 180,
+      "5": 200,
+      "6": 170,
+      "7": 200,
+      "8": 240,
+      "9": 190,
+      "10": 180
+    },
+    "repeatability": {
+      "observed_mean_pairwise_abs_shift_difference_ms": 67.55555555555556,
+      "permutation_mean_ms": 105.5008,
+      "permutation_95_percent_range_ms": [
+        84.88888888888889,
+        120.88888888888889
+      ],
+      "descriptive_one_sided_permutation_p": 0.00029997000299970003,
+      "permutations": 10000,
+      "unit": "within participant, shuffle speed labels",
+      "warning": "Post-hoc diagnostic; not a confirmatory synchronization test."
+    },
+    "method_comparison": [
+      {
+        "subject": 1,
+        "norm_median_ms": 120.0,
+        "derivative_median_ms": 110.0,
+        "absolute_median_difference_ms": 10.0
+      },
+      {
+        "subject": 2,
+        "norm_median_ms": 90.0,
+        "derivative_median_ms": 40.0,
+        "absolute_median_difference_ms": 50.0
+      },
+      {
+        "subject": 3,
+        "norm_median_ms": -190.0,
+        "derivative_median_ms": 70.0,
+        "absolute_median_difference_ms": 260.0
+      },
+      {
+        "subject": 4,
+        "norm_median_ms": 150.0,
+        "derivative_median_ms": 140.0,
+        "absolute_median_difference_ms": 10.0
+      },
+      {
+        "subject": 5,
+        "norm_median_ms": 200.0,
+        "derivative_median_ms": -50.0,
+        "absolute_median_difference_ms": 250.0
+      },
+      {
+        "subject": 6,
+        "norm_median_ms": -120.0,
+        "derivative_median_ms": -10.0,
+        "absolute_median_difference_ms": 110.0
+      },
+      {
+        "subject": 7,
+        "norm_median_ms": 100.0,
+        "derivative_median_ms": -50.0,
+        "absolute_median_difference_ms": 150.0
+      },
+      {
+        "subject": 8,
+        "norm_median_ms": 150.0,
+        "derivative_median_ms": 140.0,
+        "absolute_median_difference_ms": 10.0
+      },
+      {
+        "subject": 9,
+        "norm_median_ms": 160.0,
+        "derivative_median_ms": 150.0,
+        "absolute_median_difference_ms": 10.0
+      },
+      {
+        "subject": 10,
+        "norm_median_ms": 160.0,
+        "derivative_median_ms": 130.0,
+        "absolute_median_difference_ms": 30.0
+      }
+    ],
+    "median_agreement_within_50ms_count": 6,
+    "norm_boundary_cycle_count": 30,
+    "cycle_estimates": [
+      {
+        "subject": 1,
+        "cycle": 0,
+        "speed": "Self_Selected_Speed",
+        "repeat": 0,
+        "path": "Level_Ground/Walking/Self_Selected_Speed/0",
+        "norm": {
+          "lag_ticks_100hz": 12,
+          "lag_ms": 120,
+          "peak_correlation": 0.993897356072303,
+          "zero_correlation": 0.38409840191079747,
+          "search_limit_ms": 220,
+          "overlap_samples": 94,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 12,
+          "lag_ms": 120,
+          "peak_correlation": 0.9653238649364052,
+          "zero_correlation": -0.4573604449362173,
+          "search_limit_ms": 220,
+          "overlap_samples": 94,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 1,
+        "cycle": 1,
+        "speed": "Self_Selected_Speed",
+        "repeat": 1,
+        "path": "Level_Ground/Walking/Self_Selected_Speed/1",
+        "norm": {
+          "lag_ticks_100hz": 13,
+          "lag_ms": 130,
+          "peak_correlation": 0.9933500323238114,
+          "zero_correlation": 0.11816811384332701,
+          "search_limit_ms": 220,
+          "overlap_samples": 93,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 13,
+          "lag_ms": 130,
+          "peak_correlation": 0.9412140673694317,
+          "zero_correlation": -0.45777359994154965,
+          "search_limit_ms": 220,
+          "overlap_samples": 93,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 1,
+        "cycle": 2,
+        "speed": "Self_Selected_Speed",
+        "repeat": 2,
+        "path": "Level_Ground/Walking/Self_Selected_Speed/2",
+        "norm": {
+          "lag_ticks_100hz": 12,
+          "lag_ms": 120,
+          "peak_correlation": 0.9334462391553078,
+          "zero_correlation": 0.29187564916903636,
+          "search_limit_ms": 220,
+          "overlap_samples": 94,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 11,
+          "lag_ms": 110,
+          "peak_correlation": 0.7706754553117633,
+          "zero_correlation": -0.3800846750027066,
+          "search_limit_ms": 220,
+          "overlap_samples": 94,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 1,
+        "cycle": 3,
+        "speed": "Slow_Speed",
+        "repeat": 0,
+        "path": "Level_Ground/Walking/Slow_Speed/0",
+        "norm": {
+          "lag_ticks_100hz": 22,
+          "lag_ms": 220,
+          "peak_correlation": 0.6664341714723376,
+          "zero_correlation": 0.12311658068220302,
+          "search_limit_ms": 220,
+          "overlap_samples": 194,
+          "at_search_boundary": true
+        },
+        "derivative": {
+          "lag_ticks_100hz": -22,
+          "lag_ms": -220,
+          "peak_correlation": 0.2785181208551522,
+          "zero_correlation": -0.045956306828083424,
+          "search_limit_ms": 220,
+          "overlap_samples": 194,
+          "at_search_boundary": true
+        }
+      },
+      {
+        "subject": 1,
+        "cycle": 4,
+        "speed": "Slow_Speed",
+        "repeat": 1,
+        "path": "Level_Ground/Walking/Slow_Speed/1",
+        "norm": {
+          "lag_ticks_100hz": 20,
+          "lag_ms": 200,
+          "peak_correlation": 0.6584953653832972,
+          "zero_correlation": 0.019927236590858342,
+          "search_limit_ms": 220,
+          "overlap_samples": 133,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 14,
+          "lag_ms": 140,
+          "peak_correlation": 0.25229783330984035,
+          "zero_correlation": 0.057428587443198224,
+          "search_limit_ms": 220,
+          "overlap_samples": 133,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 1,
+        "cycle": 5,
+        "speed": "Slow_Speed",
+        "repeat": 2,
+        "path": "Level_Ground/Walking/Slow_Speed/2",
+        "norm": {
+          "lag_ticks_100hz": 11,
+          "lag_ms": 110,
+          "peak_correlation": 0.5864554729258801,
+          "zero_correlation": 0.04071030695332104,
+          "search_limit_ms": 220,
+          "overlap_samples": 125,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 12,
+          "lag_ms": 120,
+          "peak_correlation": 0.3206975792250022,
+          "zero_correlation": 0.04849265067939161,
+          "search_limit_ms": 220,
+          "overlap_samples": 125,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 1,
+        "cycle": 6,
+        "speed": "Fast_Speed",
+        "repeat": 0,
+        "path": "Level_Ground/Walking/Fast_Speed/0",
+        "norm": {
+          "lag_ticks_100hz": -6,
+          "lag_ms": -60,
+          "peak_correlation": 0.3279519029437849,
+          "zero_correlation": 0.08613423628640414,
+          "search_limit_ms": 220,
+          "overlap_samples": 71,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": -4,
+          "lag_ms": -40,
+          "peak_correlation": 0.5173293285382106,
+          "zero_correlation": 0.1816585582118442,
+          "search_limit_ms": 220,
+          "overlap_samples": 71,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 1,
+        "cycle": 7,
+        "speed": "Fast_Speed",
+        "repeat": 1,
+        "path": "Level_Ground/Walking/Fast_Speed/1",
+        "norm": {
+          "lag_ticks_100hz": -7,
+          "lag_ms": -70,
+          "peak_correlation": 0.4137257862757702,
+          "zero_correlation": 0.029971105028240953,
+          "search_limit_ms": 220,
+          "overlap_samples": 71,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": -7,
+          "lag_ms": -70,
+          "peak_correlation": 0.4839978203939662,
+          "zero_correlation": -0.11452150746575541,
+          "search_limit_ms": 220,
+          "overlap_samples": 71,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 1,
+        "cycle": 8,
+        "speed": "Fast_Speed",
+        "repeat": 2,
+        "path": "Level_Ground/Walking/Fast_Speed/2",
+        "norm": {
+          "lag_ticks_100hz": -5,
+          "lag_ms": -50,
+          "peak_correlation": 0.34496842484482804,
+          "zero_correlation": 0.1597532486750342,
+          "search_limit_ms": 220,
+          "overlap_samples": 70,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": -5,
+          "lag_ms": -50,
+          "peak_correlation": 0.49068699593260934,
+          "zero_correlation": 0.19834876738784438,
+          "search_limit_ms": 220,
+          "overlap_samples": 70,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 2,
+        "cycle": 42,
+        "speed": "Self_Selected_Speed",
+        "repeat": 0,
+        "path": "Level_Ground/Walking/Self_Selected_Speed/0",
+        "norm": {
+          "lag_ticks_100hz": 9,
+          "lag_ms": 90,
+          "peak_correlation": 0.5231644198522765,
+          "zero_correlation": 0.05037767667114142,
+          "search_limit_ms": 210,
+          "overlap_samples": 95,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 8,
+          "lag_ms": 80,
+          "peak_correlation": 0.2714554884334794,
+          "zero_correlation": 0.08423248964219264,
+          "search_limit_ms": 210,
+          "overlap_samples": 95,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 2,
+        "cycle": 43,
+        "speed": "Self_Selected_Speed",
+        "repeat": 1,
+        "path": "Level_Ground/Walking/Self_Selected_Speed/1",
+        "norm": {
+          "lag_ticks_100hz": 9,
+          "lag_ms": 90,
+          "peak_correlation": 0.5811910308721697,
+          "zero_correlation": 0.004242361718224398,
+          "search_limit_ms": 210,
+          "overlap_samples": 96,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 2,
+          "lag_ms": 20,
+          "peak_correlation": 0.24557554266747988,
+          "zero_correlation": 0.2336816523563744,
+          "search_limit_ms": 210,
+          "overlap_samples": 96,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 2,
+        "cycle": 44,
+        "speed": "Self_Selected_Speed",
+        "repeat": 2,
+        "path": "Level_Ground/Walking/Self_Selected_Speed/2",
+        "norm": {
+          "lag_ticks_100hz": 8,
+          "lag_ms": 80,
+          "peak_correlation": 0.5712526227156943,
+          "zero_correlation": 0.005731069166257175,
+          "search_limit_ms": 210,
+          "overlap_samples": 89,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 5,
+          "lag_ms": 50,
+          "peak_correlation": 0.20778908319580436,
+          "zero_correlation": 0.16240195363104667,
+          "search_limit_ms": 210,
+          "overlap_samples": 89,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 2,
+        "cycle": 45,
+        "speed": "Slow_Speed",
+        "repeat": 0,
+        "path": "Level_Ground/Walking/Slow_Speed/0",
+        "norm": {
+          "lag_ticks_100hz": 6,
+          "lag_ms": 60,
+          "peak_correlation": 0.5656653491970409,
+          "zero_correlation": 0.4434961862905542,
+          "search_limit_ms": 210,
+          "overlap_samples": 115,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": -1,
+          "lag_ms": -10,
+          "peak_correlation": 0.2548892724219903,
+          "zero_correlation": 0.24173972544263658,
+          "search_limit_ms": 210,
+          "overlap_samples": 115,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 2,
+        "cycle": 46,
+        "speed": "Slow_Speed",
+        "repeat": 1,
+        "path": "Level_Ground/Walking/Slow_Speed/1",
+        "norm": {
+          "lag_ticks_100hz": 11,
+          "lag_ms": 110,
+          "peak_correlation": 0.48582616281752194,
+          "zero_correlation": -0.08759749205870947,
+          "search_limit_ms": 210,
+          "overlap_samples": 97,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 2,
+          "lag_ms": 20,
+          "peak_correlation": 0.2562648947539667,
+          "zero_correlation": 0.2357367123483198,
+          "search_limit_ms": 210,
+          "overlap_samples": 97,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 2,
+        "cycle": 47,
+        "speed": "Slow_Speed",
+        "repeat": 2,
+        "path": "Level_Ground/Walking/Slow_Speed/2",
+        "norm": {
+          "lag_ticks_100hz": 2,
+          "lag_ms": 20,
+          "peak_correlation": 0.5398329858780639,
+          "zero_correlation": 0.5126136367377253,
+          "search_limit_ms": 210,
+          "overlap_samples": 113,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": -4,
+          "lag_ms": -40,
+          "peak_correlation": 0.20316501048646396,
+          "zero_correlation": 0.1845548689079584,
+          "search_limit_ms": 210,
+          "overlap_samples": 113,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 2,
+        "cycle": 48,
+        "speed": "Fast_Speed",
+        "repeat": 0,
+        "path": "Level_Ground/Walking/Fast_Speed/0",
+        "norm": {
+          "lag_ticks_100hz": 13,
+          "lag_ms": 130,
+          "peak_correlation": 0.2440838533051299,
+          "zero_correlation": -0.41412570455033,
+          "search_limit_ms": 210,
+          "overlap_samples": 67,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 4,
+          "lag_ms": 40,
+          "peak_correlation": 0.18118169179758076,
+          "zero_correlation": 0.10648053444017089,
+          "search_limit_ms": 210,
+          "overlap_samples": 67,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 2,
+        "cycle": 49,
+        "speed": "Fast_Speed",
+        "repeat": 1,
+        "path": "Level_Ground/Walking/Fast_Speed/1",
+        "norm": {
+          "lag_ticks_100hz": 13,
+          "lag_ms": 130,
+          "peak_correlation": 0.296278372999116,
+          "zero_correlation": -0.520273596130563,
+          "search_limit_ms": 210,
+          "overlap_samples": 67,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 11,
+          "lag_ms": 110,
+          "peak_correlation": 0.25002981605536967,
+          "zero_correlation": 0.04103640717735318,
+          "search_limit_ms": 210,
+          "overlap_samples": 67,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 2,
+        "cycle": 50,
+        "speed": "Fast_Speed",
+        "repeat": 2,
+        "path": "Level_Ground/Walking/Fast_Speed/2",
+        "norm": {
+          "lag_ticks_100hz": 14,
+          "lag_ms": 140,
+          "peak_correlation": 0.37061890140625053,
+          "zero_correlation": -0.39930678418630333,
+          "search_limit_ms": 210,
+          "overlap_samples": 72,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 12,
+          "lag_ms": 120,
+          "peak_correlation": 0.39152927920906566,
+          "zero_correlation": 0.10505212155815699,
+          "search_limit_ms": 210,
+          "overlap_samples": 72,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 3,
+        "cycle": 87,
+        "speed": "Self_Selected_Speed",
+        "repeat": 0,
+        "path": "Level_Ground/Walking/Self_Selected_Speed/0",
+        "norm": {
+          "lag_ticks_100hz": 17,
+          "lag_ms": 170,
+          "peak_correlation": 0.957287216464057,
+          "zero_correlation": 0.2903097495109397,
+          "search_limit_ms": 190,
+          "overlap_samples": 75,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 16,
+          "lag_ms": 160,
+          "peak_correlation": 0.7388399464082399,
+          "zero_correlation": -0.17309562522271704,
+          "search_limit_ms": 190,
+          "overlap_samples": 75,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 3,
+        "cycle": 88,
+        "speed": "Self_Selected_Speed",
+        "repeat": 1,
+        "path": "Level_Ground/Walking/Self_Selected_Speed/1",
+        "norm": {
+          "lag_ticks_100hz": 14,
+          "lag_ms": 140,
+          "peak_correlation": 0.9739263633986713,
+          "zero_correlation": 0.2067560046065581,
+          "search_limit_ms": 190,
+          "overlap_samples": 81,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 13,
+          "lag_ms": 130,
+          "peak_correlation": 0.8239003598732161,
+          "zero_correlation": -0.321970484402867,
+          "search_limit_ms": 190,
+          "overlap_samples": 81,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 3,
+        "cycle": 89,
+        "speed": "Self_Selected_Speed",
+        "repeat": 2,
+        "path": "Level_Ground/Walking/Self_Selected_Speed/2",
+        "norm": {
+          "lag_ticks_100hz": 19,
+          "lag_ms": 190,
+          "peak_correlation": 0.9678339600885366,
+          "zero_correlation": 0.2548294964199158,
+          "search_limit_ms": 190,
+          "overlap_samples": 76,
+          "at_search_boundary": true
+        },
+        "derivative": {
+          "lag_ticks_100hz": 19,
+          "lag_ms": 190,
+          "peak_correlation": 0.7471289191064817,
+          "zero_correlation": -0.1537327940257984,
+          "search_limit_ms": 190,
+          "overlap_samples": 76,
+          "at_search_boundary": true
+        }
+      },
+      {
+        "subject": 3,
+        "cycle": 90,
+        "speed": "Slow_Speed",
+        "repeat": 0,
+        "path": "Level_Ground/Walking/Slow_Speed/0",
+        "norm": {
+          "lag_ticks_100hz": -19,
+          "lag_ms": -190,
+          "peak_correlation": -0.15421098019752724,
+          "zero_correlation": -0.577361894018729,
+          "search_limit_ms": 190,
+          "overlap_samples": 108,
+          "at_search_boundary": true
+        },
+        "derivative": {
+          "lag_ticks_100hz": 1,
+          "lag_ms": 10,
+          "peak_correlation": 0.14435703490865562,
+          "zero_correlation": 0.13653625601267808,
+          "search_limit_ms": 190,
+          "overlap_samples": 108,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 3,
+        "cycle": 91,
+        "speed": "Slow_Speed",
+        "repeat": 1,
+        "path": "Level_Ground/Walking/Slow_Speed/1",
+        "norm": {
+          "lag_ticks_100hz": -19,
+          "lag_ms": -190,
+          "peak_correlation": 0.052348913686697446,
+          "zero_correlation": -0.7162366636279613,
+          "search_limit_ms": 190,
+          "overlap_samples": 100,
+          "at_search_boundary": true
+        },
+        "derivative": {
+          "lag_ticks_100hz": -17,
+          "lag_ms": -170,
+          "peak_correlation": 0.3986825459142884,
+          "zero_correlation": -0.16252996774086706,
+          "search_limit_ms": 190,
+          "overlap_samples": 100,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 3,
+        "cycle": 92,
+        "speed": "Slow_Speed",
+        "repeat": 2,
+        "path": "Level_Ground/Walking/Slow_Speed/2",
+        "norm": {
+          "lag_ticks_100hz": -19,
+          "lag_ms": -190,
+          "peak_correlation": -0.29523636121592967,
+          "zero_correlation": -0.6296563418850768,
+          "search_limit_ms": 190,
+          "overlap_samples": 115,
+          "at_search_boundary": true
+        },
+        "derivative": {
+          "lag_ticks_100hz": -2,
+          "lag_ms": -20,
+          "peak_correlation": 0.029447709858680744,
+          "zero_correlation": 0.0186631833320751,
+          "search_limit_ms": 190,
+          "overlap_samples": 115,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 3,
+        "cycle": 93,
+        "speed": "Fast_Speed",
+        "repeat": 0,
+        "path": "Level_Ground/Walking/Fast_Speed/0",
+        "norm": {
+          "lag_ticks_100hz": 19,
+          "lag_ms": 190,
+          "peak_correlation": 0.31141811483269144,
+          "zero_correlation": -0.6044785303917042,
+          "search_limit_ms": 190,
+          "overlap_samples": 60,
+          "at_search_boundary": true
+        },
+        "derivative": {
+          "lag_ticks_100hz": -19,
+          "lag_ms": -190,
+          "peak_correlation": 0.5190688199801006,
+          "zero_correlation": 0.20735457736790677,
+          "search_limit_ms": 190,
+          "overlap_samples": 60,
+          "at_search_boundary": true
+        }
+      },
+      {
+        "subject": 3,
+        "cycle": 94,
+        "speed": "Fast_Speed",
+        "repeat": 1,
+        "path": "Level_Ground/Walking/Fast_Speed/1",
+        "norm": {
+          "lag_ticks_100hz": -19,
+          "lag_ms": -190,
+          "peak_correlation": 0.8829404112657717,
+          "zero_correlation": -0.04423233369320256,
+          "search_limit_ms": 190,
+          "overlap_samples": 68,
+          "at_search_boundary": true
+        },
+        "derivative": {
+          "lag_ticks_100hz": 7,
+          "lag_ms": 70,
+          "peak_correlation": 0.460848298732255,
+          "zero_correlation": -0.1925292835532034,
+          "search_limit_ms": 190,
+          "overlap_samples": 68,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 3,
+        "cycle": 95,
+        "speed": "Fast_Speed",
+        "repeat": 2,
+        "path": "Level_Ground/Walking/Fast_Speed/2",
+        "norm": {
+          "lag_ticks_100hz": -19,
+          "lag_ms": -190,
+          "peak_correlation": 0.8330742219982805,
+          "zero_correlation": 0.04494421272610646,
+          "search_limit_ms": 190,
+          "overlap_samples": 63,
+          "at_search_boundary": true
+        },
+        "derivative": {
+          "lag_ticks_100hz": 8,
+          "lag_ms": 80,
+          "peak_correlation": 0.4030757092892007,
+          "zero_correlation": -0.1116782898609089,
+          "search_limit_ms": 190,
+          "overlap_samples": 63,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 4,
+        "cycle": 132,
+        "speed": "Self_Selected_Speed",
+        "repeat": 0,
+        "path": "Level_Ground/Walking/Self_Selected_Speed/0",
+        "norm": {
+          "lag_ticks_100hz": 13,
+          "lag_ms": 130,
+          "peak_correlation": 0.9400199316433596,
+          "zero_correlation": 0.1565679196800471,
+          "search_limit_ms": 180,
+          "overlap_samples": 79,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 13,
+          "lag_ms": 130,
+          "peak_correlation": 0.6940943014892551,
+          "zero_correlation": -0.1361609302182168,
+          "search_limit_ms": 180,
+          "overlap_samples": 79,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 4,
+        "cycle": 133,
+        "speed": "Self_Selected_Speed",
+        "repeat": 1,
+        "path": "Level_Ground/Walking/Self_Selected_Speed/1",
+        "norm": {
+          "lag_ticks_100hz": 16,
+          "lag_ms": 160,
+          "peak_correlation": 0.9814141385755184,
+          "zero_correlation": -0.06318717784711383,
+          "search_limit_ms": 180,
+          "overlap_samples": 74,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 15,
+          "lag_ms": 150,
+          "peak_correlation": 0.8239066863608343,
+          "zero_correlation": -0.049691955741041495,
+          "search_limit_ms": 180,
+          "overlap_samples": 74,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 4,
+        "cycle": 134,
+        "speed": "Self_Selected_Speed",
+        "repeat": 2,
+        "path": "Level_Ground/Walking/Self_Selected_Speed/2",
+        "norm": {
+          "lag_ticks_100hz": 18,
+          "lag_ms": 180,
+          "peak_correlation": 0.8960336298044455,
+          "zero_correlation": 0.12281293341019317,
+          "search_limit_ms": 180,
+          "overlap_samples": 71,
+          "at_search_boundary": true
+        },
+        "derivative": {
+          "lag_ticks_100hz": 17,
+          "lag_ms": 170,
+          "peak_correlation": 0.4856679613136142,
+          "zero_correlation": -0.0011359543196069544,
+          "search_limit_ms": 180,
+          "overlap_samples": 71,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 4,
+        "cycle": 135,
+        "speed": "Slow_Speed",
+        "repeat": 0,
+        "path": "Level_Ground/Walking/Slow_Speed/0",
+        "norm": {
+          "lag_ticks_100hz": 17,
+          "lag_ms": 170,
+          "peak_correlation": 0.8689151723429516,
+          "zero_correlation": 0.12124591912965037,
+          "search_limit_ms": 180,
+          "overlap_samples": 83,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 14,
+          "lag_ms": 140,
+          "peak_correlation": 0.49437913987156407,
+          "zero_correlation": -0.03217255743522391,
+          "search_limit_ms": 180,
+          "overlap_samples": 83,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 4,
+        "cycle": 136,
+        "speed": "Slow_Speed",
+        "repeat": 1,
+        "path": "Level_Ground/Walking/Slow_Speed/1",
+        "norm": {
+          "lag_ticks_100hz": 14,
+          "lag_ms": 140,
+          "peak_correlation": 0.9543385967958267,
+          "zero_correlation": 0.2305383763039807,
+          "search_limit_ms": 180,
+          "overlap_samples": 84,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 13,
+          "lag_ms": 130,
+          "peak_correlation": 0.6571451676302337,
+          "zero_correlation": -0.2043873190960189,
+          "search_limit_ms": 180,
+          "overlap_samples": 84,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 4,
+        "cycle": 137,
+        "speed": "Slow_Speed",
+        "repeat": 2,
+        "path": "Level_Ground/Walking/Slow_Speed/2",
+        "norm": {
+          "lag_ticks_100hz": 15,
+          "lag_ms": 150,
+          "peak_correlation": 0.9471567091336337,
+          "zero_correlation": 0.03972323765552964,
+          "search_limit_ms": 180,
+          "overlap_samples": 78,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 14,
+          "lag_ms": 140,
+          "peak_correlation": 0.6991987615700256,
+          "zero_correlation": -0.05493759086975742,
+          "search_limit_ms": 180,
+          "overlap_samples": 78,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 4,
+        "cycle": 138,
+        "speed": "Fast_Speed",
+        "repeat": 0,
+        "path": "Level_Ground/Walking/Fast_Speed/0",
+        "norm": {
+          "lag_ticks_100hz": 10,
+          "lag_ms": 100,
+          "peak_correlation": 0.9342466355551551,
+          "zero_correlation": -0.09727595321928374,
+          "search_limit_ms": 180,
+          "overlap_samples": 57,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 10,
+          "lag_ms": 100,
+          "peak_correlation": 0.867819787985935,
+          "zero_correlation": -0.3182215577813687,
+          "search_limit_ms": 180,
+          "overlap_samples": 57,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 4,
+        "cycle": 139,
+        "speed": "Fast_Speed",
+        "repeat": 1,
+        "path": "Level_Ground/Walking/Fast_Speed/1",
+        "norm": {
+          "lag_ticks_100hz": 15,
+          "lag_ms": 150,
+          "peak_correlation": 0.8779064008684994,
+          "zero_correlation": -0.27838471410013643,
+          "search_limit_ms": 180,
+          "overlap_samples": 55,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 14,
+          "lag_ms": 140,
+          "peak_correlation": 0.8495228661362262,
+          "zero_correlation": -0.13319682523943938,
+          "search_limit_ms": 180,
+          "overlap_samples": 55,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 4,
+        "cycle": 140,
+        "speed": "Fast_Speed",
+        "repeat": 2,
+        "path": "Level_Ground/Walking/Fast_Speed/2",
+        "norm": {
+          "lag_ticks_100hz": 16,
+          "lag_ms": 160,
+          "peak_correlation": 0.9276469905454181,
+          "zero_correlation": 0.04557970143947002,
+          "search_limit_ms": 180,
+          "overlap_samples": 61,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 15,
+          "lag_ms": 150,
+          "peak_correlation": 0.8149674529830715,
+          "zero_correlation": -0.05132738660798787,
+          "search_limit_ms": 180,
+          "overlap_samples": 61,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 5,
+        "cycle": 174,
+        "speed": "Self_Selected_Speed",
+        "repeat": 0,
+        "path": "Level_Ground/Walking/Self_Selected_Speed/0",
+        "norm": {
+          "lag_ticks_100hz": 20,
+          "lag_ms": 200,
+          "peak_correlation": 0.7117887897051526,
+          "zero_correlation": 0.6040017713814426,
+          "search_limit_ms": 200,
+          "overlap_samples": 106,
+          "at_search_boundary": true
+        },
+        "derivative": {
+          "lag_ticks_100hz": -10,
+          "lag_ms": -100,
+          "peak_correlation": 0.3191247483197654,
+          "zero_correlation": 0.017649947366782773,
+          "search_limit_ms": 200,
+          "overlap_samples": 106,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 5,
+        "cycle": 175,
+        "speed": "Self_Selected_Speed",
+        "repeat": 1,
+        "path": "Level_Ground/Walking/Self_Selected_Speed/1",
+        "norm": {
+          "lag_ticks_100hz": 20,
+          "lag_ms": 200,
+          "peak_correlation": 0.8605118295953771,
+          "zero_correlation": 0.58333158097209,
+          "search_limit_ms": 200,
+          "overlap_samples": 108,
+          "at_search_boundary": true
+        },
+        "derivative": {
+          "lag_ticks_100hz": -5,
+          "lag_ms": -50,
+          "peak_correlation": 0.2864948402838446,
+          "zero_correlation": 0.06627141483072113,
+          "search_limit_ms": 200,
+          "overlap_samples": 108,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 5,
+        "cycle": 176,
+        "speed": "Self_Selected_Speed",
+        "repeat": 2,
+        "path": "Level_Ground/Walking/Self_Selected_Speed/2",
+        "norm": {
+          "lag_ticks_100hz": -20,
+          "lag_ms": -200,
+          "peak_correlation": 0.12141314367921271,
+          "zero_correlation": -0.5065713922581302,
+          "search_limit_ms": 200,
+          "overlap_samples": 82,
+          "at_search_boundary": true
+        },
+        "derivative": {
+          "lag_ticks_100hz": -20,
+          "lag_ms": -200,
+          "peak_correlation": 0.4372388912529512,
+          "zero_correlation": -0.1036844015926106,
+          "search_limit_ms": 200,
+          "overlap_samples": 82,
+          "at_search_boundary": true
+        }
+      },
+      {
+        "subject": 5,
+        "cycle": 177,
+        "speed": "Slow_Speed",
+        "repeat": 0,
+        "path": "Level_Ground/Walking/Slow_Speed/0",
+        "norm": {
+          "lag_ticks_100hz": 20,
+          "lag_ms": 200,
+          "peak_correlation": -0.3112190088338333,
+          "zero_correlation": -0.598335973450475,
+          "search_limit_ms": 200,
+          "overlap_samples": 104,
+          "at_search_boundary": true
+        },
+        "derivative": {
+          "lag_ticks_100hz": 2,
+          "lag_ms": 20,
+          "peak_correlation": 0.14386284510540165,
+          "zero_correlation": 0.007240969683037013,
+          "search_limit_ms": 200,
+          "overlap_samples": 104,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 5,
+        "cycle": 178,
+        "speed": "Slow_Speed",
+        "repeat": 1,
+        "path": "Level_Ground/Walking/Slow_Speed/1",
+        "norm": {
+          "lag_ticks_100hz": 20,
+          "lag_ms": 200,
+          "peak_correlation": -0.3348696857315616,
+          "zero_correlation": -0.48073167679382983,
+          "search_limit_ms": 200,
+          "overlap_samples": 119,
+          "at_search_boundary": true
+        },
+        "derivative": {
+          "lag_ticks_100hz": -12,
+          "lag_ms": -120,
+          "peak_correlation": 0.16438260377203878,
+          "zero_correlation": 0.0002740334315429857,
+          "search_limit_ms": 200,
+          "overlap_samples": 119,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 5,
+        "cycle": 179,
+        "speed": "Slow_Speed",
+        "repeat": 2,
+        "path": "Level_Ground/Walking/Slow_Speed/2",
+        "norm": {
+          "lag_ticks_100hz": 20,
+          "lag_ms": 200,
+          "peak_correlation": -0.2993950785856191,
+          "zero_correlation": -0.4519330269824818,
+          "search_limit_ms": 200,
+          "overlap_samples": 122,
+          "at_search_boundary": true
+        },
+        "derivative": {
+          "lag_ticks_100hz": -15,
+          "lag_ms": -150,
+          "peak_correlation": 0.24169924705315107,
+          "zero_correlation": 0.004007130724971102,
+          "search_limit_ms": 200,
+          "overlap_samples": 122,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 5,
+        "cycle": 180,
+        "speed": "Fast_Speed",
+        "repeat": 0,
+        "path": "Level_Ground/Walking/Fast_Speed/0",
+        "norm": {
+          "lag_ticks_100hz": -20,
+          "lag_ms": -200,
+          "peak_correlation": 0.539366841235572,
+          "zero_correlation": 0.18972905094071438,
+          "search_limit_ms": 200,
+          "overlap_samples": 65,
+          "at_search_boundary": true
+        },
+        "derivative": {
+          "lag_ticks_100hz": 3,
+          "lag_ms": 30,
+          "peak_correlation": 0.5060942109509794,
+          "zero_correlation": 0.3493983201319714,
+          "search_limit_ms": 200,
+          "overlap_samples": 65,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 5,
+        "cycle": 181,
+        "speed": "Fast_Speed",
+        "repeat": 1,
+        "path": "Level_Ground/Walking/Fast_Speed/1",
+        "norm": {
+          "lag_ticks_100hz": -1,
+          "lag_ms": -10,
+          "peak_correlation": 0.2126554487618711,
+          "zero_correlation": 0.2096630975097284,
+          "search_limit_ms": 200,
+          "overlap_samples": 60,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": -1,
+          "lag_ms": -10,
+          "peak_correlation": 0.5072808660811448,
+          "zero_correlation": 0.49115739525059976,
+          "search_limit_ms": 200,
+          "overlap_samples": 60,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 5,
+        "cycle": 182,
+        "speed": "Fast_Speed",
+        "repeat": 2,
+        "path": "Level_Ground/Walking/Fast_Speed/2",
+        "norm": {
+          "lag_ticks_100hz": -20,
+          "lag_ms": -200,
+          "peak_correlation": 0.565403710552766,
+          "zero_correlation": 0.000471202066581491,
+          "search_limit_ms": 200,
+          "overlap_samples": 66,
+          "at_search_boundary": true
+        },
+        "derivative": {
+          "lag_ticks_100hz": 1,
+          "lag_ms": 10,
+          "peak_correlation": 0.5049676961636074,
+          "zero_correlation": 0.4347301760765001,
+          "search_limit_ms": 200,
+          "overlap_samples": 66,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 6,
+        "cycle": 219,
+        "speed": "Self_Selected_Speed",
+        "repeat": 0,
+        "path": "Level_Ground/Walking/Self_Selected_Speed/0",
+        "norm": {
+          "lag_ticks_100hz": 1,
+          "lag_ms": 10,
+          "peak_correlation": 0.42428629840807164,
+          "zero_correlation": 0.390844408503596,
+          "search_limit_ms": 170,
+          "overlap_samples": 70,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 1,
+          "lag_ms": 10,
+          "peak_correlation": 0.6875589746979893,
+          "zero_correlation": 0.6834045156479884,
+          "search_limit_ms": 170,
+          "overlap_samples": 70,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 6,
+        "cycle": 220,
+        "speed": "Self_Selected_Speed",
+        "repeat": 1,
+        "path": "Level_Ground/Walking/Self_Selected_Speed/1",
+        "norm": {
+          "lag_ticks_100hz": 0,
+          "lag_ms": 0,
+          "peak_correlation": 0.27306140098176296,
+          "zero_correlation": 0.27306140098176296,
+          "search_limit_ms": 170,
+          "overlap_samples": 73,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": -3,
+          "lag_ms": -30,
+          "peak_correlation": 0.5412331709975512,
+          "zero_correlation": 0.334547612477964,
+          "search_limit_ms": 170,
+          "overlap_samples": 73,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 6,
+        "cycle": 221,
+        "speed": "Self_Selected_Speed",
+        "repeat": 2,
+        "path": "Level_Ground/Walking/Self_Selected_Speed/2",
+        "norm": {
+          "lag_ticks_100hz": 0,
+          "lag_ms": 0,
+          "peak_correlation": 0.2779454964020283,
+          "zero_correlation": 0.2779454964020283,
+          "search_limit_ms": 170,
+          "overlap_samples": 73,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": -1,
+          "lag_ms": -10,
+          "peak_correlation": 0.456285922159333,
+          "zero_correlation": 0.45558316122286074,
+          "search_limit_ms": 170,
+          "overlap_samples": 73,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 6,
+        "cycle": 222,
+        "speed": "Slow_Speed",
+        "repeat": 0,
+        "path": "Level_Ground/Walking/Slow_Speed/0",
+        "norm": {
+          "lag_ticks_100hz": 17,
+          "lag_ms": 170,
+          "peak_correlation": -0.4222085324706995,
+          "zero_correlation": -0.5291865653716207,
+          "search_limit_ms": 170,
+          "overlap_samples": 117,
+          "at_search_boundary": true
+        },
+        "derivative": {
+          "lag_ticks_100hz": -3,
+          "lag_ms": -30,
+          "peak_correlation": 0.10379275665557627,
+          "zero_correlation": 0.06329740123942072,
+          "search_limit_ms": 170,
+          "overlap_samples": 117,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 6,
+        "cycle": 223,
+        "speed": "Slow_Speed",
+        "repeat": 1,
+        "path": "Level_Ground/Walking/Slow_Speed/1",
+        "norm": {
+          "lag_ticks_100hz": -17,
+          "lag_ms": -170,
+          "peak_correlation": -0.29952212759551017,
+          "zero_correlation": -0.40371911280838113,
+          "search_limit_ms": 170,
+          "overlap_samples": 106,
+          "at_search_boundary": true
+        },
+        "derivative": {
+          "lag_ticks_100hz": 7,
+          "lag_ms": 70,
+          "peak_correlation": 0.1763499232644192,
+          "zero_correlation": -0.053134281252369145,
+          "search_limit_ms": 170,
+          "overlap_samples": 106,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 6,
+        "cycle": 224,
+        "speed": "Slow_Speed",
+        "repeat": 2,
+        "path": "Level_Ground/Walking/Slow_Speed/2",
+        "norm": {
+          "lag_ticks_100hz": -17,
+          "lag_ms": -170,
+          "peak_correlation": -0.39699945597172404,
+          "zero_correlation": -0.620628732887439,
+          "search_limit_ms": 170,
+          "overlap_samples": 108,
+          "at_search_boundary": true
+        },
+        "derivative": {
+          "lag_ticks_100hz": 10,
+          "lag_ms": 100,
+          "peak_correlation": 0.05634736721980259,
+          "zero_correlation": -0.10013252632855617,
+          "search_limit_ms": 170,
+          "overlap_samples": 108,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 6,
+        "cycle": 225,
+        "speed": "Fast_Speed",
+        "repeat": 0,
+        "path": "Level_Ground/Walking/Fast_Speed/0",
+        "norm": {
+          "lag_ticks_100hz": -17,
+          "lag_ms": -170,
+          "peak_correlation": 0.8304966101653157,
+          "zero_correlation": -0.3081156153243184,
+          "search_limit_ms": 170,
+          "overlap_samples": 57,
+          "at_search_boundary": true
+        },
+        "derivative": {
+          "lag_ticks_100hz": 11,
+          "lag_ms": 110,
+          "peak_correlation": 0.5853851376683189,
+          "zero_correlation": -0.5102371866391476,
+          "search_limit_ms": 170,
+          "overlap_samples": 57,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 6,
+        "cycle": 226,
+        "speed": "Fast_Speed",
+        "repeat": 1,
+        "path": "Level_Ground/Walking/Fast_Speed/1",
+        "norm": {
+          "lag_ticks_100hz": -12,
+          "lag_ms": -120,
+          "peak_correlation": 0.9388512227024284,
+          "zero_correlation": 0.08489376543801648,
+          "search_limit_ms": 170,
+          "overlap_samples": 53,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": -11,
+          "lag_ms": -110,
+          "peak_correlation": 0.7347717651949157,
+          "zero_correlation": -0.3986752667751931,
+          "search_limit_ms": 170,
+          "overlap_samples": 53,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 6,
+        "cycle": 227,
+        "speed": "Fast_Speed",
+        "repeat": 2,
+        "path": "Level_Ground/Walking/Fast_Speed/2",
+        "norm": {
+          "lag_ticks_100hz": -16,
+          "lag_ms": -160,
+          "peak_correlation": 0.7933708117280813,
+          "zero_correlation": -0.2070505511767412,
+          "search_limit_ms": 170,
+          "overlap_samples": 59,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": -16,
+          "lag_ms": -160,
+          "peak_correlation": 0.5182793430582789,
+          "zero_correlation": -0.40736595631506745,
+          "search_limit_ms": 170,
+          "overlap_samples": 59,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 7,
+        "cycle": 264,
+        "speed": "Self_Selected_Speed",
+        "repeat": 0,
+        "path": "Level_Ground/Walking/Self_Selected_Speed/0",
+        "norm": {
+          "lag_ticks_100hz": 13,
+          "lag_ms": 130,
+          "peak_correlation": 0.25089294295192377,
+          "zero_correlation": -0.33300764786188775,
+          "search_limit_ms": 200,
+          "overlap_samples": 75,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": -5,
+          "lag_ms": -50,
+          "peak_correlation": 0.22870371902183267,
+          "zero_correlation": 0.1156377878165953,
+          "search_limit_ms": 200,
+          "overlap_samples": 75,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 7,
+        "cycle": 265,
+        "speed": "Self_Selected_Speed",
+        "repeat": 1,
+        "path": "Level_Ground/Walking/Self_Selected_Speed/1",
+        "norm": {
+          "lag_ticks_100hz": 10,
+          "lag_ms": 100,
+          "peak_correlation": -0.06574596965569435,
+          "zero_correlation": -0.2789587054653494,
+          "search_limit_ms": 200,
+          "overlap_samples": 70,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": -3,
+          "lag_ms": -30,
+          "peak_correlation": 0.2560031602296855,
+          "zero_correlation": 0.16743975352857418,
+          "search_limit_ms": 200,
+          "overlap_samples": 70,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 7,
+        "cycle": 266,
+        "speed": "Self_Selected_Speed",
+        "repeat": 2,
+        "path": "Level_Ground/Walking/Self_Selected_Speed/2",
+        "norm": {
+          "lag_ticks_100hz": 11,
+          "lag_ms": 110,
+          "peak_correlation": 0.3859210975051213,
+          "zero_correlation": -0.2530243269180311,
+          "search_limit_ms": 200,
+          "overlap_samples": 74,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 5,
+          "lag_ms": 50,
+          "peak_correlation": 0.20078827712420472,
+          "zero_correlation": 0.09895296896272603,
+          "search_limit_ms": 200,
+          "overlap_samples": 74,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 7,
+        "cycle": 267,
+        "speed": "Slow_Speed",
+        "repeat": 0,
+        "path": "Level_Ground/Walking/Slow_Speed/0",
+        "norm": {
+          "lag_ticks_100hz": -20,
+          "lag_ms": -200,
+          "peak_correlation": 0.010154988123658918,
+          "zero_correlation": -0.6914097978077525,
+          "search_limit_ms": 200,
+          "overlap_samples": 93,
+          "at_search_boundary": true
+        },
+        "derivative": {
+          "lag_ticks_100hz": -20,
+          "lag_ms": -200,
+          "peak_correlation": 0.24095683805072937,
+          "zero_correlation": -0.1604861763656291,
+          "search_limit_ms": 200,
+          "overlap_samples": 93,
+          "at_search_boundary": true
+        }
+      },
+      {
+        "subject": 7,
+        "cycle": 268,
+        "speed": "Slow_Speed",
+        "repeat": 1,
+        "path": "Level_Ground/Walking/Slow_Speed/1",
+        "norm": {
+          "lag_ticks_100hz": -20,
+          "lag_ms": -200,
+          "peak_correlation": 0.0015002661554284766,
+          "zero_correlation": -0.6035062262661429,
+          "search_limit_ms": 200,
+          "overlap_samples": 89,
+          "at_search_boundary": true
+        },
+        "derivative": {
+          "lag_ticks_100hz": -20,
+          "lag_ms": -200,
+          "peak_correlation": 0.2494409779885685,
+          "zero_correlation": -0.05043079812629937,
+          "search_limit_ms": 200,
+          "overlap_samples": 89,
+          "at_search_boundary": true
+        }
+      },
+      {
+        "subject": 7,
+        "cycle": 269,
+        "speed": "Slow_Speed",
+        "repeat": 2,
+        "path": "Level_Ground/Walking/Slow_Speed/2",
+        "norm": {
+          "lag_ticks_100hz": 20,
+          "lag_ms": 200,
+          "peak_correlation": -0.27014269124746354,
+          "zero_correlation": -0.5301036509596323,
+          "search_limit_ms": 200,
+          "overlap_samples": 99,
+          "at_search_boundary": true
+        },
+        "derivative": {
+          "lag_ticks_100hz": 20,
+          "lag_ms": 200,
+          "peak_correlation": 0.14628774088855778,
+          "zero_correlation": -0.15164845529520501,
+          "search_limit_ms": 200,
+          "overlap_samples": 99,
+          "at_search_boundary": true
+        }
+      },
+      {
+        "subject": 7,
+        "cycle": 270,
+        "speed": "Fast_Speed",
+        "repeat": 0,
+        "path": "Level_Ground/Walking/Fast_Speed/0",
+        "norm": {
+          "lag_ticks_100hz": -6,
+          "lag_ms": -60,
+          "peak_correlation": 0.42806693275733065,
+          "zero_correlation": 0.11493658296364935,
+          "search_limit_ms": 200,
+          "overlap_samples": 63,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": -5,
+          "lag_ms": -50,
+          "peak_correlation": 0.6317122187743636,
+          "zero_correlation": 0.008449470360239757,
+          "search_limit_ms": 200,
+          "overlap_samples": 63,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 7,
+        "cycle": 271,
+        "speed": "Fast_Speed",
+        "repeat": 1,
+        "path": "Level_Ground/Walking/Fast_Speed/1",
+        "norm": {
+          "lag_ticks_100hz": 1,
+          "lag_ms": 10,
+          "peak_correlation": 0.9506031695516063,
+          "zero_correlation": 0.9415669931440076,
+          "search_limit_ms": 200,
+          "overlap_samples": 62,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 1,
+          "lag_ms": 10,
+          "peak_correlation": 0.8316915515113666,
+          "zero_correlation": 0.7973777432109915,
+          "search_limit_ms": 200,
+          "overlap_samples": 62,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 7,
+        "cycle": 272,
+        "speed": "Fast_Speed",
+        "repeat": 2,
+        "path": "Level_Ground/Walking/Fast_Speed/2",
+        "norm": {
+          "lag_ticks_100hz": 20,
+          "lag_ms": 200,
+          "peak_correlation": 0.09974090228790881,
+          "zero_correlation": -0.3714871562303602,
+          "search_limit_ms": 200,
+          "overlap_samples": 65,
+          "at_search_boundary": true
+        },
+        "derivative": {
+          "lag_ticks_100hz": -14,
+          "lag_ms": -140,
+          "peak_correlation": 0.1472663743723909,
+          "zero_correlation": 0.1039678853845612,
+          "search_limit_ms": 200,
+          "overlap_samples": 65,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 8,
+        "cycle": 309,
+        "speed": "Self_Selected_Speed",
+        "repeat": 0,
+        "path": "Level_Ground/Walking/Self_Selected_Speed/0",
+        "norm": {
+          "lag_ticks_100hz": 15,
+          "lag_ms": 150,
+          "peak_correlation": 0.9455075357879275,
+          "zero_correlation": -0.05817682419765908,
+          "search_limit_ms": 240,
+          "overlap_samples": 91,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 15,
+          "lag_ms": 150,
+          "peak_correlation": 0.8067889702380932,
+          "zero_correlation": -0.5413243830909144,
+          "search_limit_ms": 240,
+          "overlap_samples": 91,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 8,
+        "cycle": 310,
+        "speed": "Self_Selected_Speed",
+        "repeat": 1,
+        "path": "Level_Ground/Walking/Self_Selected_Speed/1",
+        "norm": {
+          "lag_ticks_100hz": 14,
+          "lag_ms": 140,
+          "peak_correlation": 0.9826272813845772,
+          "zero_correlation": -0.11644629693011212,
+          "search_limit_ms": 240,
+          "overlap_samples": 82,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 14,
+          "lag_ms": 140,
+          "peak_correlation": 0.8982390582371758,
+          "zero_correlation": -0.5914552239936982,
+          "search_limit_ms": 240,
+          "overlap_samples": 82,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 8,
+        "cycle": 311,
+        "speed": "Self_Selected_Speed",
+        "repeat": 2,
+        "path": "Level_Ground/Walking/Self_Selected_Speed/2",
+        "norm": {
+          "lag_ticks_100hz": 15,
+          "lag_ms": 150,
+          "peak_correlation": 0.9499186893293718,
+          "zero_correlation": -0.37501090052196195,
+          "search_limit_ms": 240,
+          "overlap_samples": 79,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 14,
+          "lag_ms": 140,
+          "peak_correlation": 0.8382267090709654,
+          "zero_correlation": -0.4332476075196834,
+          "search_limit_ms": 240,
+          "overlap_samples": 79,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 8,
+        "cycle": 312,
+        "speed": "Slow_Speed",
+        "repeat": 0,
+        "path": "Level_Ground/Walking/Slow_Speed/0",
+        "norm": {
+          "lag_ticks_100hz": 15,
+          "lag_ms": 150,
+          "peak_correlation": 0.9765390325547991,
+          "zero_correlation": 0.3109837791645041,
+          "search_limit_ms": 240,
+          "overlap_samples": 108,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 14,
+          "lag_ms": 140,
+          "peak_correlation": 0.8617456280737043,
+          "zero_correlation": -0.3219888097538668,
+          "search_limit_ms": 240,
+          "overlap_samples": 108,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 8,
+        "cycle": 313,
+        "speed": "Slow_Speed",
+        "repeat": 1,
+        "path": "Level_Ground/Walking/Slow_Speed/1",
+        "norm": {
+          "lag_ticks_100hz": 15,
+          "lag_ms": 150,
+          "peak_correlation": 0.9724643541734617,
+          "zero_correlation": 0.19398713846763263,
+          "search_limit_ms": 240,
+          "overlap_samples": 114,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 14,
+          "lag_ms": 140,
+          "peak_correlation": 0.8707054905151946,
+          "zero_correlation": -0.45264630499956743,
+          "search_limit_ms": 240,
+          "overlap_samples": 114,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 8,
+        "cycle": 314,
+        "speed": "Slow_Speed",
+        "repeat": 2,
+        "path": "Level_Ground/Walking/Slow_Speed/2",
+        "norm": {
+          "lag_ticks_100hz": 14,
+          "lag_ms": 140,
+          "peak_correlation": 0.9796963089769443,
+          "zero_correlation": 0.5274968705632929,
+          "search_limit_ms": 240,
+          "overlap_samples": 128,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 14,
+          "lag_ms": 140,
+          "peak_correlation": 0.8238822906959102,
+          "zero_correlation": -0.337700633406022,
+          "search_limit_ms": 240,
+          "overlap_samples": 128,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 8,
+        "cycle": 315,
+        "speed": "Fast_Speed",
+        "repeat": 0,
+        "path": "Level_Ground/Walking/Fast_Speed/0",
+        "norm": {
+          "lag_ticks_100hz": 18,
+          "lag_ms": 180,
+          "peak_correlation": 0.9630886054821043,
+          "zero_correlation": 0.05792425018930628,
+          "search_limit_ms": 240,
+          "overlap_samples": 72,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 18,
+          "lag_ms": 180,
+          "peak_correlation": 0.7936968660698956,
+          "zero_correlation": -0.31755867893269707,
+          "search_limit_ms": 240,
+          "overlap_samples": 72,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 8,
+        "cycle": 316,
+        "speed": "Fast_Speed",
+        "repeat": 1,
+        "path": "Level_Ground/Walking/Fast_Speed/1",
+        "norm": {
+          "lag_ticks_100hz": 16,
+          "lag_ms": 160,
+          "peak_correlation": 0.9572355988048374,
+          "zero_correlation": -0.18698822266839707,
+          "search_limit_ms": 240,
+          "overlap_samples": 72,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 15,
+          "lag_ms": 150,
+          "peak_correlation": 0.8511463889254235,
+          "zero_correlation": -0.47109522507633206,
+          "search_limit_ms": 240,
+          "overlap_samples": 72,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 8,
+        "cycle": 317,
+        "speed": "Fast_Speed",
+        "repeat": 2,
+        "path": "Level_Ground/Walking/Fast_Speed/2",
+        "norm": {
+          "lag_ticks_100hz": 14,
+          "lag_ms": 140,
+          "peak_correlation": 0.9880078209040901,
+          "zero_correlation": -0.17495276346508257,
+          "search_limit_ms": 240,
+          "overlap_samples": 82,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 14,
+          "lag_ms": 140,
+          "peak_correlation": 0.9497149376972902,
+          "zero_correlation": -0.6024392133744269,
+          "search_limit_ms": 240,
+          "overlap_samples": 82,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 9,
+        "cycle": 354,
+        "speed": "Self_Selected_Speed",
+        "repeat": 0,
+        "path": "Level_Ground/Walking/Self_Selected_Speed/0",
+        "norm": {
+          "lag_ticks_100hz": 16,
+          "lag_ms": 160,
+          "peak_correlation": 0.9853416682302367,
+          "zero_correlation": -0.07190015688100909,
+          "search_limit_ms": 190,
+          "overlap_samples": 80,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 16,
+          "lag_ms": 160,
+          "peak_correlation": 0.8024111514388317,
+          "zero_correlation": -0.17104947214873645,
+          "search_limit_ms": 190,
+          "overlap_samples": 80,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 9,
+        "cycle": 355,
+        "speed": "Self_Selected_Speed",
+        "repeat": 1,
+        "path": "Level_Ground/Walking/Self_Selected_Speed/1",
+        "norm": {
+          "lag_ticks_100hz": 15,
+          "lag_ms": 150,
+          "peak_correlation": 0.9612543018956473,
+          "zero_correlation": -0.15584875274439003,
+          "search_limit_ms": 190,
+          "overlap_samples": 76,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 14,
+          "lag_ms": 140,
+          "peak_correlation": 0.8158890470501712,
+          "zero_correlation": -0.29581563311157577,
+          "search_limit_ms": 190,
+          "overlap_samples": 76,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 9,
+        "cycle": 356,
+        "speed": "Self_Selected_Speed",
+        "repeat": 2,
+        "path": "Level_Ground/Walking/Self_Selected_Speed/2",
+        "norm": {
+          "lag_ticks_100hz": 17,
+          "lag_ms": 170,
+          "peak_correlation": 0.9779853377965211,
+          "zero_correlation": -0.09255685595384547,
+          "search_limit_ms": 190,
+          "overlap_samples": 71,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 17,
+          "lag_ms": 170,
+          "peak_correlation": 0.8478083028359092,
+          "zero_correlation": -0.10901599864290784,
+          "search_limit_ms": 190,
+          "overlap_samples": 71,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 9,
+        "cycle": 357,
+        "speed": "Slow_Speed",
+        "repeat": 0,
+        "path": "Level_Ground/Walking/Slow_Speed/0",
+        "norm": {
+          "lag_ticks_100hz": 19,
+          "lag_ms": 190,
+          "peak_correlation": 0.9484146786377371,
+          "zero_correlation": -0.15627757020286911,
+          "search_limit_ms": 190,
+          "overlap_samples": 96,
+          "at_search_boundary": true
+        },
+        "derivative": {
+          "lag_ticks_100hz": 18,
+          "lag_ms": 180,
+          "peak_correlation": 0.741618792277434,
+          "zero_correlation": -0.18245903938324923,
+          "search_limit_ms": 190,
+          "overlap_samples": 96,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 9,
+        "cycle": 358,
+        "speed": "Slow_Speed",
+        "repeat": 1,
+        "path": "Level_Ground/Walking/Slow_Speed/1",
+        "norm": {
+          "lag_ticks_100hz": 16,
+          "lag_ms": 160,
+          "peak_correlation": 0.953490089752819,
+          "zero_correlation": -0.01573663204749519,
+          "search_limit_ms": 190,
+          "overlap_samples": 95,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 15,
+          "lag_ms": 150,
+          "peak_correlation": 0.72110408616959,
+          "zero_correlation": -0.17746362343308741,
+          "search_limit_ms": 190,
+          "overlap_samples": 95,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 9,
+        "cycle": 359,
+        "speed": "Slow_Speed",
+        "repeat": 2,
+        "path": "Level_Ground/Walking/Slow_Speed/2",
+        "norm": {
+          "lag_ticks_100hz": 18,
+          "lag_ms": 180,
+          "peak_correlation": 0.9686302615661847,
+          "zero_correlation": -0.2496356223602129,
+          "search_limit_ms": 190,
+          "overlap_samples": 95,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 17,
+          "lag_ms": 170,
+          "peak_correlation": 0.8105348232302024,
+          "zero_correlation": -0.2581528717614174,
+          "search_limit_ms": 190,
+          "overlap_samples": 95,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 9,
+        "cycle": 360,
+        "speed": "Fast_Speed",
+        "repeat": 0,
+        "path": "Level_Ground/Walking/Fast_Speed/0",
+        "norm": {
+          "lag_ticks_100hz": 15,
+          "lag_ms": 150,
+          "peak_correlation": 0.9477764770318732,
+          "zero_correlation": -0.38012385349763134,
+          "search_limit_ms": 190,
+          "overlap_samples": 64,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 15,
+          "lag_ms": 150,
+          "peak_correlation": 0.781473132459404,
+          "zero_correlation": -0.369301256504519,
+          "search_limit_ms": 190,
+          "overlap_samples": 64,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 9,
+        "cycle": 361,
+        "speed": "Fast_Speed",
+        "repeat": 1,
+        "path": "Level_Ground/Walking/Fast_Speed/1",
+        "norm": {
+          "lag_ticks_100hz": 15,
+          "lag_ms": 150,
+          "peak_correlation": 0.9638597898606891,
+          "zero_correlation": -0.3085040141646023,
+          "search_limit_ms": 190,
+          "overlap_samples": 62,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 15,
+          "lag_ms": 150,
+          "peak_correlation": 0.8565399848151694,
+          "zero_correlation": -0.33005378734690943,
+          "search_limit_ms": 190,
+          "overlap_samples": 62,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 9,
+        "cycle": 362,
+        "speed": "Fast_Speed",
+        "repeat": 2,
+        "path": "Level_Ground/Walking/Fast_Speed/2",
+        "norm": {
+          "lag_ticks_100hz": 15,
+          "lag_ms": 150,
+          "peak_correlation": 0.9892512491203622,
+          "zero_correlation": -0.29932132353407037,
+          "search_limit_ms": 190,
+          "overlap_samples": 60,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 15,
+          "lag_ms": 150,
+          "peak_correlation": 0.9191770600913807,
+          "zero_correlation": -0.24170765279994638,
+          "search_limit_ms": 190,
+          "overlap_samples": 60,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 10,
+        "cycle": 399,
+        "speed": "Self_Selected_Speed",
+        "repeat": 0,
+        "path": "Level_Ground/Walking/Self_Selected_Speed/0",
+        "norm": {
+          "lag_ticks_100hz": 14,
+          "lag_ms": 140,
+          "peak_correlation": 0.9700638726499974,
+          "zero_correlation": -0.14726712786933938,
+          "search_limit_ms": 180,
+          "overlap_samples": 79,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 13,
+          "lag_ms": 130,
+          "peak_correlation": 0.892869797993459,
+          "zero_correlation": -0.241903400366854,
+          "search_limit_ms": 180,
+          "overlap_samples": 79,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 10,
+        "cycle": 400,
+        "speed": "Self_Selected_Speed",
+        "repeat": 1,
+        "path": "Level_Ground/Walking/Self_Selected_Speed/1",
+        "norm": {
+          "lag_ticks_100hz": 16,
+          "lag_ms": 160,
+          "peak_correlation": 0.9667297397476865,
+          "zero_correlation": -0.10671564484538346,
+          "search_limit_ms": 180,
+          "overlap_samples": 76,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 15,
+          "lag_ms": 150,
+          "peak_correlation": 0.8800311449154404,
+          "zero_correlation": -0.20966075780820825,
+          "search_limit_ms": 180,
+          "overlap_samples": 76,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 10,
+        "cycle": 401,
+        "speed": "Self_Selected_Speed",
+        "repeat": 2,
+        "path": "Level_Ground/Walking/Self_Selected_Speed/2",
+        "norm": {
+          "lag_ticks_100hz": 18,
+          "lag_ms": 180,
+          "peak_correlation": 0.012435361337151963,
+          "zero_correlation": -0.4469591358732642,
+          "search_limit_ms": 180,
+          "overlap_samples": 74,
+          "at_search_boundary": true
+        },
+        "derivative": {
+          "lag_ticks_100hz": 8,
+          "lag_ms": 80,
+          "peak_correlation": 0.13053404965888835,
+          "zero_correlation": 0.07654685478351318,
+          "search_limit_ms": 180,
+          "overlap_samples": 74,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 10,
+        "cycle": 402,
+        "speed": "Slow_Speed",
+        "repeat": 0,
+        "path": "Level_Ground/Walking/Slow_Speed/0",
+        "norm": {
+          "lag_ticks_100hz": 18,
+          "lag_ms": 180,
+          "peak_correlation": 0.42799444444952356,
+          "zero_correlation": 0.0947347535784198,
+          "search_limit_ms": 180,
+          "overlap_samples": 168,
+          "at_search_boundary": true
+        },
+        "derivative": {
+          "lag_ticks_100hz": -10,
+          "lag_ms": -100,
+          "peak_correlation": 0.14880963228396946,
+          "zero_correlation": -0.013580451782166882,
+          "search_limit_ms": 180,
+          "overlap_samples": 168,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 10,
+        "cycle": 403,
+        "speed": "Slow_Speed",
+        "repeat": 1,
+        "path": "Level_Ground/Walking/Slow_Speed/1",
+        "norm": {
+          "lag_ticks_100hz": 18,
+          "lag_ms": 180,
+          "peak_correlation": -0.4132970505299898,
+          "zero_correlation": -0.5402542905765325,
+          "search_limit_ms": 180,
+          "overlap_samples": 126,
+          "at_search_boundary": true
+        },
+        "derivative": {
+          "lag_ticks_100hz": -3,
+          "lag_ms": -30,
+          "peak_correlation": 0.10942490169014775,
+          "zero_correlation": 0.05114891392285592,
+          "search_limit_ms": 180,
+          "overlap_samples": 126,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 10,
+        "cycle": 404,
+        "speed": "Slow_Speed",
+        "repeat": 2,
+        "path": "Level_Ground/Walking/Slow_Speed/2",
+        "norm": {
+          "lag_ticks_100hz": -18,
+          "lag_ms": -180,
+          "peak_correlation": -0.30089652606266476,
+          "zero_correlation": -0.47142513831536204,
+          "search_limit_ms": 180,
+          "overlap_samples": 118,
+          "at_search_boundary": true
+        },
+        "derivative": {
+          "lag_ticks_100hz": 4,
+          "lag_ms": 40,
+          "peak_correlation": 0.09018414321225314,
+          "zero_correlation": -0.008009264034220413,
+          "search_limit_ms": 180,
+          "overlap_samples": 118,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 10,
+        "cycle": 405,
+        "speed": "Fast_Speed",
+        "repeat": 0,
+        "path": "Level_Ground/Walking/Fast_Speed/0",
+        "norm": {
+          "lag_ticks_100hz": 14,
+          "lag_ms": 140,
+          "peak_correlation": 0.9424868039800993,
+          "zero_correlation": -0.1632272789234418,
+          "search_limit_ms": 180,
+          "overlap_samples": 63,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 13,
+          "lag_ms": 130,
+          "peak_correlation": 0.8402812779126881,
+          "zero_correlation": -0.3956492584098938,
+          "search_limit_ms": 180,
+          "overlap_samples": 63,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 10,
+        "cycle": 406,
+        "speed": "Fast_Speed",
+        "repeat": 1,
+        "path": "Level_Ground/Walking/Fast_Speed/1",
+        "norm": {
+          "lag_ticks_100hz": 15,
+          "lag_ms": 150,
+          "peak_correlation": 0.9195939528740874,
+          "zero_correlation": -0.21079493528326115,
+          "search_limit_ms": 180,
+          "overlap_samples": 60,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 14,
+          "lag_ms": 140,
+          "peak_correlation": 0.8594297314235906,
+          "zero_correlation": -0.22616045716493768,
+          "search_limit_ms": 180,
+          "overlap_samples": 60,
+          "at_search_boundary": false
+        }
+      },
+      {
+        "subject": 10,
+        "cycle": 407,
+        "speed": "Fast_Speed",
+        "repeat": 2,
+        "path": "Level_Ground/Walking/Fast_Speed/2",
+        "norm": {
+          "lag_ticks_100hz": 17,
+          "lag_ms": 170,
+          "peak_correlation": 0.9643922702120191,
+          "zero_correlation": -0.028078069498647752,
+          "search_limit_ms": 180,
+          "overlap_samples": 55,
+          "at_search_boundary": false
+        },
+        "derivative": {
+          "lag_ticks_100hz": 16,
+          "lag_ms": 160,
+          "peak_correlation": 0.9156396487164673,
+          "zero_correlation": -0.19778374955517278,
+          "search_limit_ms": 180,
+          "overlap_samples": 55,
+          "at_search_boundary": false
+        }
+      }
+    ]
+  },
+  "median_agreement_within_50ms_count": 6,
+  "limitations": "Two criteria on the same traces, not independent reference modalities; maximization can exploit gait periodicity or preprocessing errors. No physical cause established.",
+  "matched_support_ridge_evaluation": {
+    "calibration_cycles": 30,
+    "evaluation_cycles": 60,
+    "calibration_cycle_ids": [
+      0,
+      3,
+      6,
+      42,
+      45,
+      48,
+      87,
+      90,
+      93,
+      132,
+      135,
+      138,
+      174,
+      177,
+      180,
+      219,
+      222,
+      225,
+      264,
+      267,
+      270,
+      309,
+      312,
+      315,
+      354,
+      357,
+      360,
+      399,
+      402,
+      405
+    ],
+    "paired_same_support_within_protocol": true,
+    "folds": [
+      {
+        "subject": 1,
+        "global_training_only_shift_ms": {
+          "Self_Selected_Speed": 160,
+          "Slow_Speed": 160,
+          "Fast_Speed": 120
+        },
+        "calibration_only_personal_shift_ms": {
+          "Self_Selected_Speed": 120,
+          "Slow_Speed": 400,
+          "Fast_Speed": -240
+        },
+        "training_only_shift": {
+          "test_samples": 329,
+          "train_samples": 2422,
+          "uncorrected": {
+            "rmse_deg": 20.714562201887414,
+            "alpha": 1000.0,
+            "training_samples": 2422
+          },
+          "corrected": {
+            "rmse_deg": 19.50280038621434,
+            "alpha": 1000.0,
+            "training_samples": 2422
+          }
+        },
+        "reference_calibrated_shift": {
+          "test_samples": 287,
+          "train_samples": 2232,
+          "uncorrected": {
+            "rmse_deg": 20.626863019937687,
+            "alpha": 1000.0,
+            "training_samples": 2232
+          },
+          "corrected": {
+            "rmse_deg": 18.240229908006615,
+            "alpha": 1000.0,
+            "training_samples": 2232
+          }
+        }
+      },
+      {
+        "subject": 2,
+        "global_training_only_shift_ms": {
+          "Self_Selected_Speed": 160,
+          "Slow_Speed": 160,
+          "Fast_Speed": 100
+        },
+        "calibration_only_personal_shift_ms": {
+          "Self_Selected_Speed": 80,
+          "Slow_Speed": 320,
+          "Fast_Speed": 120
+        },
+        "training_only_shift": {
+          "test_samples": 298,
+          "train_samples": 2468,
+          "uncorrected": {
+            "rmse_deg": 19.56777688598768,
+            "alpha": 1000.0,
+            "training_samples": 2468
+          },
+          "corrected": {
+            "rmse_deg": 20.26683632226594,
+            "alpha": 1000.0,
+            "training_samples": 2468
+          }
+        },
+        "reference_calibrated_shift": {
+          "test_samples": 287,
+          "train_samples": 2232,
+          "uncorrected": {
+            "rmse_deg": 19.456264002522815,
+            "alpha": 1000.0,
+            "training_samples": 2232
+          },
+          "corrected": {
+            "rmse_deg": 22.23629871277409,
+            "alpha": 1000.0,
+            "training_samples": 2232
+          }
+        }
+      },
+      {
+        "subject": 3,
+        "global_training_only_shift_ms": {
+          "Self_Selected_Speed": 140,
+          "Slow_Speed": 200,
+          "Fast_Speed": 100
+        },
+        "calibration_only_personal_shift_ms": {
+          "Self_Selected_Speed": 160,
+          "Slow_Speed": -260,
+          "Fast_Speed": 200
+        },
+        "training_only_shift": {
+          "test_samples": 268,
+          "train_samples": 2478,
+          "uncorrected": {
+            "rmse_deg": 22.470785645007872,
+            "alpha": 1000.0,
+            "training_samples": 2478
+          },
+          "corrected": {
+            "rmse_deg": 21.205216224640804,
+            "alpha": 1000.0,
+            "training_samples": 2478
+          }
+        },
+        "reference_calibrated_shift": {
+          "test_samples": 241,
+          "train_samples": 2278,
+          "uncorrected": {
+            "rmse_deg": 23.9937173154818,
+            "alpha": 1000.0,
+            "training_samples": 2278
+          },
+          "corrected": {
+            "rmse_deg": 24.788574901084207,
+            "alpha": 1000.0,
+            "training_samples": 2278
+          }
+        }
+      },
+      {
+        "subject": 4,
+        "global_training_only_shift_ms": {
+          "Self_Selected_Speed": 160,
+          "Slow_Speed": 160,
+          "Fast_Speed": 120
+        },
+        "calibration_only_personal_shift_ms": {
+          "Self_Selected_Speed": 120,
+          "Slow_Speed": 200,
+          "Fast_Speed": 100
+        },
+        "training_only_shift": {
+          "test_samples": 223,
+          "train_samples": 2528,
+          "uncorrected": {
+            "rmse_deg": 17.907359224246047,
+            "alpha": 1000.0,
+            "training_samples": 2528
+          },
+          "corrected": {
+            "rmse_deg": 19.98964536690234,
+            "alpha": 1000.0,
+            "training_samples": 2528
+          }
+        },
+        "reference_calibrated_shift": {
+          "test_samples": 223,
+          "train_samples": 2296,
+          "uncorrected": {
+            "rmse_deg": 16.123232044723977,
+            "alpha": 1000.0,
+            "training_samples": 2296
+          },
+          "corrected": {
+            "rmse_deg": 15.9218773382045,
+            "alpha": 1000.0,
+            "training_samples": 2296
+          }
+        }
+      },
+      {
+        "subject": 5,
+        "global_training_only_shift_ms": {
+          "Self_Selected_Speed": 140,
+          "Slow_Speed": 160,
+          "Fast_Speed": 120
+        },
+        "calibration_only_personal_shift_ms": {
+          "Self_Selected_Speed": 260,
+          "Slow_Speed": 280,
+          "Fast_Speed": -200
+        },
+        "training_only_shift": {
+          "test_samples": 303,
+          "train_samples": 2468,
+          "uncorrected": {
+            "rmse_deg": 34.06929705546924,
+            "alpha": 1000.0,
+            "training_samples": 2468
+          },
+          "corrected": {
+            "rmse_deg": 30.42775686566649,
+            "alpha": 1000.0,
+            "training_samples": 2468
+          }
+        },
+        "reference_calibrated_shift": {
+          "test_samples": 261,
+          "train_samples": 2258,
+          "uncorrected": {
+            "rmse_deg": 32.00701019456148,
+            "alpha": 1000.0,
+            "training_samples": 2258
+          },
+          "corrected": {
+            "rmse_deg": 24.42612021900444,
+            "alpha": 1000.0,
+            "training_samples": 2258
+          }
+        }
+      },
+      {
+        "subject": 6,
+        "global_training_only_shift_ms": {
+          "Self_Selected_Speed": 160,
+          "Slow_Speed": 200,
+          "Fast_Speed": 120
+        },
+        "calibration_only_personal_shift_ms": {
+          "Self_Selected_Speed": -200,
+          "Slow_Speed": -300,
+          "Fast_Speed": -160
+        },
+        "training_only_shift": {
+          "test_samples": 238,
+          "train_samples": 2473,
+          "uncorrected": {
+            "rmse_deg": 25.649873823659124,
+            "alpha": 1000.0,
+            "training_samples": 2473
+          },
+          "corrected": {
+            "rmse_deg": 25.666744751383053,
+            "alpha": 1000.0,
+            "training_samples": 2473
+          }
+        },
+        "reference_calibrated_shift": {
+          "test_samples": 189,
+          "train_samples": 2330,
+          "uncorrected": {
+            "rmse_deg": 23.99265091483857,
+            "alpha": 1000.0,
+            "training_samples": 2330
+          },
+          "corrected": {
+            "rmse_deg": 22.01051494295507,
+            "alpha": 1000.0,
+            "training_samples": 2330
+          }
+        }
+      },
+      {
+        "subject": 7,
+        "global_training_only_shift_ms": {
+          "Self_Selected_Speed": 140,
+          "Slow_Speed": 200,
+          "Fast_Speed": 120
+        },
+        "calibration_only_personal_shift_ms": {
+          "Self_Selected_Speed": 180,
+          "Slow_Speed": -240,
+          "Fast_Speed": -60
+        },
+        "training_only_shift": {
+          "test_samples": 251,
+          "train_samples": 2480,
+          "uncorrected": {
+            "rmse_deg": 22.60932860066206,
+            "alpha": 1000.0,
+            "training_samples": 2480
+          },
+          "corrected": {
+            "rmse_deg": 23.52523155851838,
+            "alpha": 1000.0,
+            "training_samples": 2480
+          }
+        },
+        "reference_calibrated_shift": {
+          "test_samples": 228,
+          "train_samples": 2291,
+          "uncorrected": {
+            "rmse_deg": 23.51628577237794,
+            "alpha": 1000.0,
+            "training_samples": 2291
+          },
+          "corrected": {
+            "rmse_deg": 29.01526754818207,
+            "alpha": 1000.0,
+            "training_samples": 2291
+          }
+        }
+      },
+      {
+        "subject": 8,
+        "global_training_only_shift_ms": {
+          "Self_Selected_Speed": 140,
+          "Slow_Speed": 200,
+          "Fast_Speed": 100
+        },
+        "calibration_only_personal_shift_ms": {
+          "Self_Selected_Speed": 160,
+          "Slow_Speed": 160,
+          "Fast_Speed": 180
+        },
+        "training_only_shift": {
+          "test_samples": 325,
+          "train_samples": 2421,
+          "uncorrected": {
+            "rmse_deg": 25.81233287526993,
+            "alpha": 1000.0,
+            "training_samples": 2421
+          },
+          "corrected": {
+            "rmse_deg": 26.549015908021286,
+            "alpha": 1000.0,
+            "training_samples": 2421
+          }
+        },
+        "reference_calibrated_shift": {
+          "test_samples": 319,
+          "train_samples": 2200,
+          "uncorrected": {
+            "rmse_deg": 25.566139456746473,
+            "alpha": 1000.0,
+            "training_samples": 2200
+          },
+          "corrected": {
+            "rmse_deg": 23.907427115674995,
+            "alpha": 1000.0,
+            "training_samples": 2200
+          }
+        }
+      },
+      {
+        "subject": 9,
+        "global_training_only_shift_ms": {
+          "Self_Selected_Speed": 140,
+          "Slow_Speed": 200,
+          "Fast_Speed": 100
+        },
+        "calibration_only_personal_shift_ms": {
+          "Self_Selected_Speed": 160,
+          "Slow_Speed": 160,
+          "Fast_Speed": 160
+        },
+        "training_only_shift": {
+          "test_samples": 247,
+          "train_samples": 2499,
+          "uncorrected": {
+            "rmse_deg": 19.718374161086427,
+            "alpha": 1000.0,
+            "training_samples": 2499
+          },
+          "corrected": {
+            "rmse_deg": 21.195309896562502,
+            "alpha": 1000.0,
+            "training_samples": 2499
+          }
+        },
+        "reference_calibrated_shift": {
+          "test_samples": 243,
+          "train_samples": 2276,
+          "uncorrected": {
+            "rmse_deg": 18.981818094883877,
+            "alpha": 1000.0,
+            "training_samples": 2276
+          },
+          "corrected": {
+            "rmse_deg": 15.444751469478742,
+            "alpha": 1000.0,
+            "training_samples": 2276
+          }
+        }
+      },
+      {
+        "subject": 10,
+        "global_training_only_shift_ms": {
+          "Self_Selected_Speed": 160,
+          "Slow_Speed": 160,
+          "Fast_Speed": 100
+        },
+        "calibration_only_personal_shift_ms": {
+          "Self_Selected_Speed": 140,
+          "Slow_Speed": 400,
+          "Fast_Speed": 140
+        },
+        "training_only_shift": {
+          "test_samples": 267,
+          "train_samples": 2499,
+          "uncorrected": {
+            "rmse_deg": 21.06274890516278,
+            "alpha": 1000.0,
+            "training_samples": 2499
+          },
+          "corrected": {
+            "rmse_deg": 21.572127495278814,
+            "alpha": 1000.0,
+            "training_samples": 2499
+          }
+        },
+        "reference_calibrated_shift": {
+          "test_samples": 241,
+          "train_samples": 2278,
+          "uncorrected": {
+            "rmse_deg": 21.08273214982673,
+            "alpha": 1000.0,
+            "training_samples": 2278
+          },
+          "corrected": {
+            "rmse_deg": 19.473978095944467,
+            "alpha": 1000.0,
+            "training_samples": 2278
+          }
+        }
+      }
+    ],
+    "summary": {
+      "training_only_shift": {
+        "uncorrected_mean_rmse_deg": 22.958243937843854,
+        "corrected_mean_rmse_deg": 22.990068477545393,
+        "mean_paired_improvement_deg": -0.03182453970153709,
+        "descriptive_participant_bootstrap_95_percent_interval_deg": [
+          -0.9210820807694561,
+          1.0334517098960456
+        ],
+        "participants_improved": 3
+      },
+      "reference_calibrated_shift": {
+        "uncorrected_mean_rmse_deg": 22.534671296590133,
+        "corrected_mean_rmse_deg": 21.546504025130922,
+        "mean_paired_improvement_deg": 0.9881672714592156,
+        "descriptive_participant_bootstrap_95_percent_interval_deg": [
+          -1.0883501701766625,
+          3.0258363536203277
+        ],
+        "participants_improved": 7
+      }
+    },
+    "limitations": "Retrospective 10-person analysis; reference-calibrated branch uses separate subject-specific reference cycles. Positive lag may require future samples; neither a physical clock repair nor real-time inference."
+  }
+}

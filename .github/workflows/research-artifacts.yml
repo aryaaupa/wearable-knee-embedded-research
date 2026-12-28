@@ -17,6 +17,8 @@ jobs:
         run: python clinical_study/scripts/verify_exported.py
       - name: Streaming inference and sanitizer checks
         run: make test-stream
+      - name: Timing diagnostic synthetic numerical tests
+        run: python clinical_study/tests/test_timing_check.py
       - name: Derived prediction consistency and corruption checks
         run: make audit-derived
 # This job deliberately does not claim a rerun of multi-GB public data analyses,
