@@ -20,6 +20,20 @@ The primary benchmark's physical signal/reference consistency is unresolved. Its
 
 A fitted affine C kernel matched Python on 2,000 held-out inputs and compiled for Cortex-M0+ and Cortex-M4. These are host/compiler results, not measured MCU latency, energy, peak wearable RAM or clinical usefulness. Correct arithmetic and small code do not establish the missing orthopedic/biotechnology capability. See [limitations](LIMITATIONS.md) and [failure log](FAILURE_LOG.md).
 
+## New: streaming estimator and evidence audit
+
+The fixed, provisional ridge model now has a [stateful 50 Hz C inference API](clinical_study/embedded/STREAMING.md) with exact lag extraction, timestamp continuity, warm-up and nonfinite-input/output rejection. It was checked locally on 4,086 synthetic predictions against the independent Python batch model (maximum arithmetic discrepancy 0.000191 degrees and 0.000000617 N m/kg). This is **not** physiological accuracy or a complete sensor acquisition pipeline.
+
+The [derived-artifact audit](clinical_study/DERIVED_AUDIT.md) verifies 152,358 saved prediction rows and reproduces all 60 primary metric rows, with participant-paired baseline sensitivity and a separate reference-diagnostic check. It confirms the primary reference concern remains unresolved.
+
+```bash
+# With Python 3.12, NumPy/pandas/PyArrow and host GCC installed:
+make test-stream
+make audit-derived
+```
+
+[Next physical experiment](clinical_study/BENCH_VALIDATION_PROTOCOL.md): establish independent sensor/reference synchronization, verify causal preprocessing, measure actual board latency and energy, and only then proceed to independent biomechanics validation. No physical work is represented as completed.
+
 ## Reproduce
 
 ```bash

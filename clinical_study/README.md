@@ -16,3 +16,11 @@ Executed evidence:
 Reproduce with `bash clinical_study/reproduce.sh` from a Linux environment. It requires Python 3.12, pinned packages, host GCC/Make, xPack ARM GNU 14.2.1-1.1 at the documented `.toolchains` path, pandoc and XeLaTeX. Allow roughly 8 GB free for downloads/extraction and build products. First use requires legal public network access; links may change. Original archives are ignored and can be re-downloaded after checksum validation; metadata identities are frozen locally. No original archive or full text is uploaded here. Figure-only rebuild: `MPLCONFIGDIR=/tmp/knee-mpl-cache .venv/bin/python clinical_study/scripts/figures.py`.
 
 Seeds are 20261216; model settings/splits are in `PROTOCOL.md` and executable scripts. Data rights/attribution: [provenance](../DATA_PROVENANCE.md) and [ethics/licensing](../ETHICS_AND_LICENSING.md). Full-text caches and raw abstracts stay local. Source-code licence assignment and human author declarations remain pending rather than silently assigning rights. No clinical clearance, ACL-force, measured low-energy system or journal acceptance claim is made.
+
+## 2026-12-28 engineering and evidence extension
+
+- [Streaming estimator API and verification](embedded/STREAMING.md): exact 50 Hz lag extraction, discontinuity/fault handling and independent batch-oracle checks.
+- [Derived output audit](DERIVED_AUDIT.md): all primary prediction rows and participant-level metrics cross-checked; descriptive paired baselines and reference consistency reproduced.
+- [Prospective synchronized bench protocol](BENCH_VALIDATION_PROTOCOL.md): physical reference and real-board evidence still required.
+
+Run `make test-stream audit-derived` from the root with GCC and pinned NumPy, pandas and PyArrow dependencies. Original benchmark, model export and manuscript artifacts are preserved.
