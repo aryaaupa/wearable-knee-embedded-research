@@ -4,7 +4,15 @@
 
 An executed public-data investigation of sparse knee sensing, reference validity and constrained embedded inference. Requested journal: **Nature Biotechnology**. **Current status: a research working draft; scientific and human-review prerequisites remain before submission.** No new participants, clinical trial, patient treatment, journal submission or editor contact occurred.
 
-## Manuscript and research package
+## Latest: independent optical-reference accuracy revision (28 December 2026)
+
+[New manuscript PDF](clinical_study/accuracy_revision/manuscript.pdf) · [Word](clinical_study/accuracy_revision/manuscript.docx) · [Supplement](clinical_study/accuracy_revision/supplementary.pdf) · [Reproduction and results](clinical_study/accuracy_revision/README.md). A new independent 25-person, two-session walking dataset supports a dual-IMU redesign: hybrid participant-average RMSE 4.645° in 12 held-out people, versus 6.37° for raw shank-only boosting. The original reference discrepancy remains unresolved. This is a separate benchmark, not a corrected original result or a validated clinical device.
+
+## Nature Biotechnology Article revision (28 December 2026)
+
+Start with the [new manuscript source](clinical_study/nbt_revision/manuscript.md), [supplement](clinical_study/nbt_revision/supplementary.md), [reproduction instructions](clinical_study/nbt_revision/README.md) and [submission gates](clinical_study/nbt_revision/SUBMISSION_GATE.md). An independent 25-person, 491-trial reference-pair stress test adds 5,401 controlled perturbation/wrong-trial cases. In 12 held-out participants the gate accepted 67.8% of clean shifted pairs and 0.83% of wrong-trial pairs; a simple peak-only threshold gave identical decisions. This is a negative novelty result; not physical synchronization or clinical validation. See the original manuscript and evidence below as a preserved checkpoint.
+
+## Original manuscript and research package
 
 - [Manuscript PDF](clinical_study/manuscript/main.pdf) · [Editable Word](clinical_study/manuscript/main.docx) · [LaTeX](clinical_study/manuscript/main.tex)
 - [Supplement PDF](clinical_study/manuscript/supplementary.pdf) · [Supplement Word](clinical_study/manuscript/supplementary.docx) · [Verified BibTeX](clinical_study/manuscript/references.bib)

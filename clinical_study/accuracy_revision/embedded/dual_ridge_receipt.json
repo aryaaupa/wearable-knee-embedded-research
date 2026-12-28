@@ -1,0 +1,40 @@
+{
+  "features": 72,
+  "parameters": 73,
+  "coefficient_bytes_float32": 292,
+  "host_test_inputs": 4096,
+  "max_abs_C_vs_Python_deg": 2.6542582361344103e-05,
+  "rmse_C_vs_Python_deg": 3.729627796798871e-06,
+  "heldout_participant_mean_RMSE_deg": 6.03170394888966,
+  "training_people": [
+    1,
+    3,
+    5,
+    7,
+    11,
+    13,
+    15,
+    17,
+    19,
+    21,
+    23,
+    25,
+    27
+  ],
+  "heldout_people": [
+    2,
+    4,
+    6,
+    8,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26
+  ],
+  "feature_order": "thigh then shank; for each, lag 0,3,6,12,18,24 ticks; accel XYZ (m/s\u00b2), gyro XYZ (rad/s) in static-gravity/PCA calibrated frames",
+  "limitations": "C affine map only; calibration, buffering, sampling, physical board execution and hybrid tree model are not included in this kernel."
+}

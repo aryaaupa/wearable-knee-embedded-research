@@ -1,0 +1,343 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+  11pt,
+]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+  \setmainfont[]{DejaVu Serif}
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\usepackage[margin=0.85in]{geometry}
+\usepackage{color}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
+% Add ',fontsize=\small' for more characters per line
+\newenvironment{Shaded}{}{}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.49,0.56,0.16}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\BuiltInTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{#1}}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textit{#1}}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.53,0.00,0.00}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.56,0.13,0.00}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.73,0.13,0.13}{\textit{#1}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\ExtensionTok}[1]{#1}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.02,0.16,0.49}{#1}}
+\newcommand{\ImportTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{\textbf{#1}}}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{#1}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.40,0.40,0.40}{#1}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.74,0.48,0.00}{#1}}
+\newcommand{\RegionMarkerTok}[1]{#1}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.73,0.40,0.53}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.10,0.09,0.49}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\makeatletter
+\def\maxwidth{\ifdim\Gin@nat@width>\linewidth\linewidth\else\Gin@nat@width\fi}
+\def\maxheight{\ifdim\Gin@nat@height>\textheight\textheight\else\Gin@nat@height\fi}
+\makeatother
+% Scale images if necessary, so that they will not overflow the page
+% margins by default, and it is still possible to overwrite the defaults
+% using explicit options in \includegraphics[width, height, ...]{}
+\setkeys{Gin}{width=\maxwidth,height=\maxheight,keepaspectratio}
+% Set default figure placement to htbp
+\makeatletter
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={Supplementary Information: Reference-integrity gating for wearable biomechanics and embedded knee inference},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\title{Supplementary Information: Reference-integrity gating for
+wearable biomechanics and embedded knee inference}
+\author{}
+\date{28 December 2026}
+
+\begin{document}
+\maketitle
+
+\subsection{Supplementary Table 1 \textbar{} Study and validation
+units}\label{supplementary-table-1-study-and-validation-units}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2308}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.3077}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2308}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2308}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Evidence source
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Number of independent individuals
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Recording unit
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Analysis role
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Locomotion primary dataset & 10 & 444 right-foot cycles & Provisional
+knee flexion/moment benchmark \\
+Locomotion timing reanalysis & Same 10 & 90 level-walking cycles &
+Candidate lag diagnostics; 30 calibration, 60 evaluation cycles \\
+Bone-mounted dataset & 1 cadaveric limb & 53 movements & Optical--gyro
+calibration and restricted ambiguity illustration \\
+Independent rigid-marker/IMU dataset & 25 & 491 usable trials &
+Reference-pair stress test, 13 development and 12 held-out \\
+Host synthetic stream & Not applicable & 4,086 generated ready outputs &
+Arithmetic and fault behavior, not clinical validation \\
+\end{longtable}
+
+Original raw data and verified hash receipts are linked from the
+manuscript and the repository. No new patients or injury outcomes were
+studied.
+
+\subsection{Supplementary Table 2 \textbar{} Independent stress-test
+outcomes}\label{supplementary-table-2-independent-stress-test-outcomes}
+
+All percentages are averages of participant-specific fractions, not
+pooled perturbation counts. A 20-ms absolute nominal added-index
+tolerance was used for correct-pair cases. A wrong-trial pair is always
+a known wrong pair irrespective of the candidate lag.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1304}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1739}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1739}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1739}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1739}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1739}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Split, condition
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Cases
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Always-return within tolerance (\%)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Gate accepted (\%)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Gate accepted within tolerance (\%)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Gate accepted out of tolerance or wrong (\%)
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Development, clean & 1,265 & 97.95 & 79.47 & 77.81 & 1.66 \\
+Development, noisy & 1,265 & 96.78 & 27.46 & 25.79 & 1.66 \\
+Development, wrong & 253 & Not applicable & 2.77 & Not applicable &
+2.77 \\
+Held-out, clean & 1,190 & 99.58 & 67.76 & 67.35 & 0.42 \\
+Held-out, noisy & 1,190 & 99.58 & 28.49 & 28.07 & 0.42 \\
+Held-out, wrong & 238 & Not applicable & 0.83 & Not applicable & 0.83 \\
+\end{longtable}
+
+The chosen correlation, peak-separation and agreement thresholds were
+0.90, 0.15 and 10 ms; boundary maxima were rejected. In the post-hoc
+correlation-only comparator the threshold selected from the same
+development grid and constraints was 0.90. Its decisions were identical
+on every one of the 5,401 cases (including held-out participants). No
+incremental benefit of the multi-criterion gate is demonstrated.
+
+\subsection{Supplementary Table 3 \textbar{} Timing
+correction}\label{supplementary-table-3-timing-correction}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1304}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1739}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1739}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1739}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1739}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1739}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Held-out protocol
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Mean baseline flexion RMSE
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Mean corrected RMSE
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Mean paired improvement
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Descriptive 95\% participant interval
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Participants improved
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Training-only correction & 22.96° & 22.99° & −0.03° & −0.92 to 1.03° &
+3/10 \\
+Reference-assisted correction & 22.53° & 21.55° & 0.99° & −1.09 to 3.03°
+& 7/10 \\
+\end{longtable}
+
+Identical target-time and history support within each protocol; support
+differs between protocols. No evaluation repeat was used for its own lag
+estimation. Candidate shifts were variable and boundary-limited; no
+physical cause established.
+
+\subsection{Supplementary Figure 1 \textbar{} Restricted identifiability
+and
+calibration}\label{supplementary-figure-1-restricted-identifiability-and-calibration}
+
+\begin{figure}
+\centering
+\includegraphics[width=0.95\textwidth,height=\textheight]{../figures/figure2_identifiability.pdf}
+\caption{Analytical model and one-limb calibration.}
+\end{figure}
+
+\begin{enumerate}
+\def\labelenumi{(\alph{enumi})}
+\tightlist
+\item
+  Four-state ideal planar measurement Jacobian; shank rank two under
+  independent unknown femur/shank drives. (b) Two allowed configurations
+  with the same shank signal and different joint angle. (c) Minimum
+  normalized calibration-information eigenvalue in fixed calibration
+  movements for one cadaveric limb. Neither a universal observability
+  limit nor a population accuracy estimate follows.
+\end{enumerate}
+
+\subsection{Supplementary Figure 2 \textbar{} Task shift and
+participant-level
+uncertainty}\label{supplementary-figure-2-task-shift-and-participant-level-uncertainty}
+
+\begin{figure}
+\centering
+\includegraphics[width=0.95\textwidth,height=\textheight]{../figures/figure4_shift_and_uncertainty.pdf}
+\caption{Shift and uncertainty.}
+\end{figure}
+
+The unseen-stair experiment withheld all stairs from training and the
+test participant. A fixed 15° sensor rotation was simulated.
+Participant-level split-conformal illustration with four calibration
+people used a nominal 80\% simultaneous coverage construction;
+half-widths 74.65° and 1.356 N m/kg. Only one illustrative person was
+tested. These calculations do not establish clinical calibration or
+coverage under shift.
+
+\subsection{Supplementary Figure 3 \textbar{} Descriptive sensing design
+grid}\label{supplementary-figure-3-descriptive-sensing-design-grid}
+
+\begin{figure}
+\centering
+\includegraphics[width=0.95\textwidth,height=\textheight]{../figures/figure5_sensing_grid.pdf}
+\caption{Rate and channel grid.}
+\end{figure}
+
+Rates and channel subsets are compared on the original provisional
+pairings, not after timing correction. Filtered streams and payload
+quantities are offline computational scenarios, not measured radio or
+power performance.
+
+\subsection{Supplementary Figure 4 \textbar{} Original physical
+diagnostic
+traces}\label{supplementary-figure-4-original-physical-diagnostic-traces}
+
+\begin{figure}
+\centering
+\includegraphics[width=0.95\textwidth,height=\textheight]{../figures/supplementary_pairing_traces.pdf}
+\caption{Reference pairing traces.}
+\end{figure}
+
+One fixed self-selected cycle per original participant. A poor zero-lag
+correlation is a signal-level inconsistency, not attribution of its
+physical cause.
+
+\subsection{Reproduction details}\label{reproduction-details}
+
+From the repository root, use the pinned research environment and
+original data acquisition scripts, then run:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\ExtensionTok{python}\NormalTok{ clinical\_study/tests/test\_timing\_check.py}
+\ExtensionTok{python}\NormalTok{ clinical\_study/scripts/timing\_check.py}
+\ExtensionTok{python}\NormalTok{ clinical\_study/tests/test\_reference\_stress.py}
+\ExtensionTok{python}\NormalTok{ clinical\_study/scripts/reference\_stress.py}
+\ExtensionTok{python}\NormalTok{ clinical\_study/scripts/nbt\_revision\_figures.py}
+\FunctionTok{make}\NormalTok{ test{-}stream}
+\FunctionTok{make}\NormalTok{ audit{-}derived}
+\end{Highlighting}
+\end{Shaded}
+
+Acquisition of the complete locomotion and independent marker/gyroscope
+archives is required for the full raw-data scripts; do not commit those
+archives. The exact run receipts include candidate lags, fold results,
+trial-table checksum and participant-level summaries. Original baseline
+figures and files were retained rather than changed in place.
+
+\end{document}

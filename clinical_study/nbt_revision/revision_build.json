@@ -1,0 +1,23 @@
+{
+  "abstract_whitespace_words": 125,
+  "main_text_whitespace_words": 1914,
+  "main_display_items": 5,
+  "format_guidance": "Nature Biotechnology Article initial submission guidance checked 2026-12-28; not editorial or scientific acceptance.",
+  "pdf_render": "Pandoc Word rendered via LibreOffice; editable Word, Markdown and TeX supplied.",
+  "sha256": {
+    "REFERENCE_STRESS_PROTOCOL.md": "efe3ff2780fbf7f09c38d2b4bb5b5ba21c30db82e6fb85bd91447701b95c32dd",
+    "supplementary.docx": "d90e718ef53f22c639f8a0c861b6e4d1238144c2d7d1bea7b08934fda7dca3b8",
+    "manuscript.tex": "63825b3901503dabcabd087e4d13e961258ecc40cf9e231d7509cf3b6515a1ff",
+    "manuscript.docx": "4d1ed9d43a4c0a727bc8a1182e9efa460b9c00f2fe9f41f2b6db82f98874aa57",
+    "manuscript.md": "41ad6c7b24c97e940f0c2360c98903716e2ba1edf6c5287063bd31dd3e0037ac",
+    "supplementary.tex": "6dd97e8f285472e543012fc85cda51b1137a3cc9d78098adb07079547bfba9e2",
+    "manuscript.pdf": "bb54e048f1d9db9af689fba721562d1d5621f85c3155ee8f59c7dac5cef58c47",
+    "reference_stress_participants.csv": "e159f41cbc57c4e0c7b717e894309fa4ff71d7eb6424856157738819db6af797",
+    "additional_references.bib": "6ec3d4c8039897edf3b2940850256ba8a5629a3783c15015307b57ebbfc00f0e",
+    "SUBMISSION_GATE.md": "0ebe2e4cf1d3276ee795fdd369d4b30be293d314d2f0b5af17954391921803ad",
+    "COVER_LETTER_DRAFT.md": "0e1bae671cf174e3688c9b65523757a952d5284cb4b3412dd48ac4bcf8a48cbd",
+    "reference_stress.json": "b13b5f15927334bc042e7a22a9be0695db22a72809f1b0584e9cd7d576298d1d",
+    "supplementary.md": "e66664098b10d44441c52ae1bed46f8afc64aa8d53ac4990c9e3f98c518a0a43",
+    "supplementary.pdf": "a7f0ebaad56a7b4a896f36b7c75a112a631caf91f2dddbb7a148c778087bf66b"
+  }
+}

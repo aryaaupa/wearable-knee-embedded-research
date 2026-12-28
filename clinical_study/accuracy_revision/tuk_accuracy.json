@@ -1,0 +1,318 @@
+{
+  "archive_md5": "f086c39d38bce8bd165b7c19cd7f9e95",
+  "archive_sha256": "5ad7f54d286a5ddd2bc875454b9959a15e9affa027a0acb30763b06704722919",
+  "recordings": 50,
+  "source_samples": 1124952,
+  "timestamp_repairs": {
+    "P12_Retest_6_min_walking_test.h5": 2,
+    "P1_Test_1_6_min_walking_test.h5": 2,
+    "P20_Test_1_6_min_walking_test.h5": 2,
+    "P22_Retest_6_min_walking_test.h5": 1,
+    "P3_Test_1_6_min_walking_test.h5": 1
+  },
+  "evaluation_samples": 546890,
+  "heldout_evaluation_samples": 262246,
+  "development_people": [
+    1,
+    3,
+    5,
+    7,
+    11,
+    13,
+    15,
+    17,
+    19,
+    21,
+    23,
+    25,
+    27
+  ],
+  "heldout_people": [
+    2,
+    4,
+    6,
+    8,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26
+  ],
+  "exclusions": [],
+  "fusion_grid": [
+    {
+      "tau_s": 0.08,
+      "norm_reliability_k": 0.0,
+      "dev_participant_rmse": 13.459815281967433
+    },
+    {
+      "tau_s": 0.08,
+      "norm_reliability_k": 0.15,
+      "dev_participant_rmse": 11.215231249471307
+    },
+    {
+      "tau_s": 0.08,
+      "norm_reliability_k": 0.35,
+      "dev_participant_rmse": 11.833023906308249
+    },
+    {
+      "tau_s": 0.2,
+      "norm_reliability_k": 0.0,
+      "dev_participant_rmse": 9.28690783428403
+    },
+    {
+      "tau_s": 0.2,
+      "norm_reliability_k": 0.15,
+      "dev_participant_rmse": 8.191198896325245
+    },
+    {
+      "tau_s": 0.2,
+      "norm_reliability_k": 0.35,
+      "dev_participant_rmse": 8.539035069932279
+    },
+    {
+      "tau_s": 0.5,
+      "norm_reliability_k": 0.0,
+      "dev_participant_rmse": 6.8221640595418584
+    },
+    {
+      "tau_s": 0.5,
+      "norm_reliability_k": 0.15,
+      "dev_participant_rmse": 7.277854842248126
+    },
+    {
+      "tau_s": 0.5,
+      "norm_reliability_k": 0.35,
+      "dev_participant_rmse": 6.858270368206894
+    },
+    {
+      "tau_s": 1.0,
+      "norm_reliability_k": 0.0,
+      "dev_participant_rmse": 6.5470985503453045
+    },
+    {
+      "tau_s": 1.0,
+      "norm_reliability_k": 0.15,
+      "dev_participant_rmse": 8.695744387893866
+    },
+    {
+      "tau_s": 1.0,
+      "norm_reliability_k": 0.35,
+      "dev_participant_rmse": 7.33293255022097
+    },
+    {
+      "tau_s": 2.0,
+      "norm_reliability_k": 0.0,
+      "dev_participant_rmse": 7.646651577574156
+    },
+    {
+      "tau_s": 2.0,
+      "norm_reliability_k": 0.15,
+      "dev_participant_rmse": 12.894818173490332
+    },
+    {
+      "tau_s": 2.0,
+      "norm_reliability_k": 0.35,
+      "dev_participant_rmse": 9.814685309791182
+    },
+    {
+      "tau_s": 4.0,
+      "norm_reliability_k": 0.0,
+      "dev_participant_rmse": 10.769420280098707
+    },
+    {
+      "tau_s": 4.0,
+      "norm_reliability_k": 0.15,
+      "dev_participant_rmse": 67.51535312098582
+    },
+    {
+      "tau_s": 4.0,
+      "norm_reliability_k": 0.35,
+      "dev_participant_rmse": 15.572344479933992
+    }
+  ],
+  "fixed_selected": [
+    1.0,
+    0.0
+  ],
+  "adaptive_selected": [
+    0.5,
+    0.35
+  ],
+  "heldout_participant_rmse": {
+    "mean": {
+      "mean": 17.609278937991864,
+      "ci95": [
+        16.395322151390943,
+        18.96258100231582
+      ],
+      "n": 12
+    },
+    "physics_fixed": {
+      "mean": 7.11178823641999,
+      "ci95": [
+        5.746931965979783,
+        8.785099847744206
+      ],
+      "n": 12
+    },
+    "physics_adaptive": {
+      "mean": 7.649969530467266,
+      "ci95": [
+        6.363961163233714,
+        9.143971664988698
+      ],
+      "n": 12
+    },
+    "oracle_mount_fixed": {
+      "mean": 6.383573591992003,
+      "ci95": [
+        5.692407763846553,
+        7.125048676047773
+      ],
+      "n": 12
+    },
+    "oracle_mount_adaptive": {
+      "mean": 7.186536926798823,
+      "ci95": [
+        6.131143253865537,
+        8.420267083963695
+      ],
+      "n": 12
+    },
+    "raw_shank_ridge": {
+      "mean": 11.815712299090444,
+      "ci95": [
+        11.118816321762624,
+        12.621352835349194
+      ],
+      "n": 12
+    },
+    "raw_shank_boosting": {
+      "mean": 6.3710745951225505,
+      "ci95": [
+        5.477904566775633,
+        7.424424751902351
+      ],
+      "n": 12
+    },
+    "raw_dual_ridge": {
+      "mean": 7.656221629796794,
+      "ci95": [
+        7.117302834559089,
+        8.237174367317436
+      ],
+      "n": 12
+    },
+    "raw_dual_boosting": {
+      "mean": 5.543572607538617,
+      "ci95": [
+        4.74962361084043,
+        6.5098160955874596
+      ],
+      "n": 12
+    },
+    "canonical_shank_ridge": {
+      "mean": 9.86469348755587,
+      "ci95": [
+        9.20951226738928,
+        10.562327594621195
+      ],
+      "n": 12
+    },
+    "canonical_shank_boosting": {
+      "mean": 6.113254954055989,
+      "ci95": [
+        5.299167523600132,
+        7.032844806774614
+      ],
+      "n": 12
+    },
+    "canonical_dual_ridge": {
+      "mean": 6.03170394888966,
+      "ci95": [
+        5.486088912110824,
+        6.610145814452997
+      ],
+      "n": 12
+    },
+    "canonical_dual_boosting": {
+      "mean": 5.138758197920782,
+      "ci95": [
+        4.32134268358803,
+        6.132575372241678
+      ],
+      "n": 12
+    },
+    "hybrid_residual": {
+      "mean": 4.644592040004301,
+      "ci95": [
+        3.842484590082985,
+        5.775440839022651
+      ],
+      "n": 12
+    }
+  },
+  "paired_rmse_improvements": {
+    "raw_ridge_shank_minus_dual": {
+      "mean": 4.15949066929365,
+      "ci95": [
+        3.592083904670089,
+        4.744698563096155
+      ],
+      "n": 12
+    },
+    "raw_boosting_shank_minus_dual": {
+      "mean": 0.8275019875839335,
+      "ci95": [
+        0.5840358422992901,
+        1.062662341097353
+      ],
+      "n": 12
+    },
+    "canonical_ridge_shank_minus_dual": {
+      "mean": 3.832989538666208,
+      "ci95": [
+        3.282592506814277,
+        4.363696000594389
+      ],
+      "n": 12
+    },
+    "canonical_boosting_shank_minus_dual": {
+      "mean": 0.9744967561352064,
+      "ci95": [
+        0.6459686670602919,
+        1.2532477642854143
+      ],
+      "n": 12
+    },
+    "fixed_minus_adaptive": {
+      "mean": -0.5381812940472778,
+      "ci95": [
+        -1.2315313274751933,
+        0.08225167626788793
+      ],
+      "n": 12
+    }
+  },
+  "signal_diagnostics_means": {
+    "RightLowerLeg": {
+      "gyro_norm_corr": 0.9480798645167919,
+      "gyro_vector_rmse_rad_s": 0.7688767341544185,
+      "static_gyro_norm_rad_s": 0.04143459018667102,
+      "functional_axis_energy_fraction": 0.9365247231761669,
+      "mount_z_dot_canonical_z": 0.9554087190941202
+    },
+    "RightUpperLeg": {
+      "gyro_norm_corr": 0.9464524848010585,
+      "gyro_vector_rmse_rad_s": 0.464466995055883,
+      "static_gyro_norm_rad_s": 0.05214680994161051,
+      "functional_axis_energy_fraction": 0.8435243589279454,
+      "mount_z_dot_canonical_z": 0.9915280341829323
+    }
+  },
+  "interpretation": "New independent healthy six-minute walking cohort; errors for sagittal projected optical angle, not original paper corrected, no clinical validation. Optical-derived mount calibrations designated oracle."
+}
